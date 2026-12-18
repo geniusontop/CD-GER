@@ -1,0 +1,21 @@
+family,n,multiplicity,seed,requests,budget_s,elapsed_s,outcome,peak,lower,certified,independently_certified,numerical_bound,last_stage,first_route_s,worker_rss_kib,distinct_pairs
+uniform grid,144,1,475634,144,2,0.671806931,finished,9,9,True,True,0,overload displacement,0.019620186,188924,144
+shared branches,1024,4,0,672,10,0.262501284,finished,84,84,True,True,0,matching,0.259651123,197260,168
+common sink,256,1,475633,32,2,0.022895739,finished,16,16,True,True,0,matching,0.020153623,180652,32
+shared branches,1024,4,0,672,2,0.389805712,finished,84,84,True,True,0,matching,0.386536155,198988,168
+large grid,512,5,184761,2560,2,2,cutoff,77,75,False,False,0,overload displacement,0.288615191,,512
+uniform grid,64,4,475634,256,2,0.063034201,finished,23,23,True,True,0,overload displacement,0.012663809,186892,64
+shared branches,1024,1,0,168,2,0.227010778,finished,21,21,True,True,0,matching,0.224367532,197632,168
+uniform grid,64,1,475633,64,2,0.222267125,finished,6,6,True,True,0,overload displacement,0.006414305,185400,64
+large grid,1024,2,184761,2048,10,10,cutoff,45,44,False,False,0,overload displacement,0.654727946,,1024
+uniform grid,64,1,475634,64,2,0.012429074,finished,6,6,True,True,0,overload displacement,0.006177462,182092,64
+common sink,256,1,475634,32,2,0.022855653,finished,16,16,True,True,0,matching,0.018980725,181836,32
+uniform grid,64,4,475633,256,2,0.227199397,finished,21,21,True,True,0,overload displacement,0.013390415,186316,64
+uniform grid,144,1,475633,144,10,1.192116714,finished,9,9,True,True,0,overload displacement,0.01369551,189920,144
+uniform grid,144,1,475633,144,2,1.201589329,finished,9,9,True,True,0,overload displacement,0.016490202,189920,144
+uniform sparse,256,1,475634,64,2,0.025759453,finished,5,5,True,True,0,matching,0.023181301,181836,64
+large grid,512,5,184761,2560,10,10,cutoff,77,75,False,False,0,overload displacement,0.301906109,,512
+shared branches,256,4,0,160,2,0.032953131,finished,20,20,True,True,0,matching,0.02977067,182224,40
+shared branches,256,1,0,40,2,0.026494001,finished,5,5,True,True,0,matching,0.023096414,182224,40
+large grid,1024,2,184761,2048,2,2,cutoff,45,44,False,False,0,overload displacement,0.571409255,,1024
+uniform sparse,256,1,475633,64,2,0.030408292,finished,3,3,True,True,0,overload displacement,0.023950112,182680,64

@@ -1,0 +1,513 @@
+cohort,setting,nodes,seed,topology,traffic,method,peak,lower,certified,integer_verified,bound_origin,elapsed_s,outcome,reference_optimum,old_source,old_elapsed_s,optimal_against_common_witness,own_numerical_only
+confirmation,Matching disabled,144,193341,layered,hotspot,Vertex-price routing,6,6,True,True,integer prices,1.23849866,finished,6,matching,0.028386939,True,False
+confirmation,Displacement disabled,144,193341,layered,hotspot,Vertex-price routing,6,6,True,True,matching,0.025637044,finished,6,matching,0.028386939,True,False
+confirmation,Price bound disabled,144,193341,layered,hotspot,Vertex-price routing,6,6,True,True,matching,0.024616334,finished,6,matching,0.028386939,True,False
+confirmation,Complete,144,193341,layered,hotspot,Vertex-price routing,6,6,True,True,matching,0.023932555,finished,6,matching,0.028386939,True,False
+confirmation,Displacement disabled,64,193341,geometric,hotspot,Vertex-price routing,4,4,True,True,integer prices,0.033668246,finished,4,integer prices,0.201585265,True,False
+confirmation,Price bound disabled,64,193341,geometric,hotspot,Vertex-price routing,4,4,True,False,infeasible capped MILP,0.609827451,finished,4,integer prices,0.201585265,True,True
+confirmation,Matching disabled,64,193341,geometric,hotspot,Vertex-price routing,4,4,True,True,integer prices,0.199133104,finished,4,integer prices,0.201585265,True,False
+confirmation,Complete,64,193341,geometric,hotspot,Vertex-price routing,4,4,True,True,integer prices,0.198795725,finished,4,integer prices,0.201585265,True,False
+confirmation,Price bound disabled,144,193343,layered,uniform,Vertex-price routing,6,6,True,True,matching,0.024381402,finished,6,matching,0.038294474,True,False
+confirmation,Complete,144,193343,layered,uniform,Vertex-price routing,6,6,True,True,matching,0.024016329,finished,6,matching,0.038294474,True,False
+confirmation,Displacement disabled,144,193343,layered,uniform,Vertex-price routing,6,6,True,True,matching,0.02482721,finished,6,matching,0.038294474,True,False
+confirmation,Matching disabled,144,193343,layered,uniform,Vertex-price routing,6,4,False,False,average,2.0,cutoff,6,matching,0.038294474,True,False
+confirmation,Complete,64,193343,geometric,uniform,Vertex-price routing,12,12,True,True,matching,0.013333433,finished,12,matching,0.014474381,True,False
+confirmation,Displacement disabled,64,193343,geometric,uniform,Vertex-price routing,12,12,True,True,matching,0.014214322,finished,12,matching,0.014474381,True,False
+confirmation,Price bound disabled,64,193343,geometric,uniform,Vertex-price routing,12,12,True,True,matching,0.014214237,finished,12,matching,0.014474381,True,False
+confirmation,Matching disabled,64,193343,geometric,uniform,Vertex-price routing,12,12,True,True,integer prices,0.030004767,finished,12,matching,0.014474381,True,False
+confirmation,Price bound disabled,64,193343,geometric,hotspot,Vertex-price routing,15,15,True,True,matching,0.009625616,finished,15,matching,0.01203291,True,False
+confirmation,Matching disabled,64,193343,geometric,hotspot,Vertex-price routing,15,15,True,True,integer prices,0.192302361,finished,15,matching,0.01203291,True,False
+confirmation,Displacement disabled,64,193343,geometric,hotspot,Vertex-price routing,15,15,True,True,matching,0.011064446,finished,15,matching,0.01203291,True,False
+confirmation,Complete,64,193343,geometric,hotspot,Vertex-price routing,15,15,True,True,matching,0.009676044,finished,15,matching,0.01203291,True,False
+confirmation,Displacement disabled,144,193341,layered,uniform,Vertex-price routing,6,6,True,True,matching,0.024819139,finished,6,matching,0.0252258,True,False
+confirmation,Price bound disabled,144,193341,layered,uniform,Vertex-price routing,6,6,True,True,matching,0.024278062,finished,6,matching,0.0252258,True,False
+confirmation,Complete,144,193341,layered,uniform,Vertex-price routing,6,6,True,True,matching,0.026342275,finished,6,matching,0.0252258,True,False
+confirmation,Matching disabled,144,193341,layered,uniform,Vertex-price routing,6,4,False,False,average,2.0,cutoff,6,matching,0.0252258,True,False
+confirmation,Matching disabled,64,193342,layered,uniform,Vertex-price routing,4,4,True,True,integer prices,0.263355176,finished,4,matching,0.010381046,True,False
+confirmation,Displacement disabled,64,193342,layered,uniform,Vertex-price routing,4,4,True,True,matching,0.010854906,finished,4,matching,0.010381046,True,False
+confirmation,Complete,64,193342,layered,uniform,Vertex-price routing,4,4,True,True,matching,0.010114181,finished,4,matching,0.010381046,True,False
+confirmation,Price bound disabled,64,193342,layered,uniform,Vertex-price routing,4,4,True,True,matching,0.010672498,finished,4,matching,0.010381046,True,False
+confirmation,Complete,144,193341,sparse,hotspot,Vertex-price routing,16,16,True,True,matching,0.020098296,finished,16,matching,0.016100415,True,False
+confirmation,Price bound disabled,144,193341,sparse,hotspot,Vertex-price routing,16,16,True,True,matching,0.019813888,finished,16,matching,0.016100415,True,False
+confirmation,Matching disabled,144,193341,sparse,hotspot,Vertex-price routing,16,16,True,True,integer prices,0.208353595,finished,16,matching,0.016100415,True,False
+confirmation,Displacement disabled,144,193341,sparse,hotspot,Vertex-price routing,16,16,True,True,matching,0.018303243,finished,16,matching,0.016100415,True,False
+confirmation,Matching disabled,64,193341,sparse,hotspot,Vertex-price routing,7,7,True,True,integer prices,0.192208327,finished,7,integer prices,0.18833711,True,False
+confirmation,Displacement disabled,64,193341,sparse,hotspot,Vertex-price routing,7,7,True,True,integer prices,0.035444507,finished,7,integer prices,0.18833711,True,False
+confirmation,Price bound disabled,64,193341,sparse,hotspot,Vertex-price routing,7,7,True,False,infeasible capped MILP,0.587439598,finished,7,integer prices,0.18833711,True,True
+confirmation,Complete,64,193341,sparse,hotspot,Vertex-price routing,7,7,True,True,integer prices,0.195216997,finished,7,integer prices,0.18833711,True,False
+confirmation,Displacement disabled,144,193343,geometric,hotspot,Vertex-price routing,14,14,True,True,matching,0.030777887,finished,14,matching,0.030867474,True,False
+confirmation,Complete,144,193343,geometric,hotspot,Vertex-price routing,14,14,True,True,matching,0.029782614,finished,14,matching,0.030867474,True,False
+confirmation,Price bound disabled,144,193343,geometric,hotspot,Vertex-price routing,14,14,True,True,matching,0.032149967,finished,14,matching,0.030867474,True,False
+confirmation,Matching disabled,144,193343,geometric,hotspot,Vertex-price routing,14,14,True,True,integer prices,0.067467518,finished,14,matching,0.030867474,True,False
+confirmation,Displacement disabled,144,193340,sparse,hotspot,Vertex-price routing,15,15,True,True,matching,0.019016761,finished,15,matching,0.017309373,True,False
+confirmation,Matching disabled,144,193340,sparse,hotspot,Vertex-price routing,15,15,True,True,integer prices,0.203048499,finished,15,matching,0.017309373,True,False
+confirmation,Price bound disabled,144,193340,sparse,hotspot,Vertex-price routing,15,15,True,True,matching,0.016838286,finished,15,matching,0.017309373,True,False
+confirmation,Complete,144,193340,sparse,hotspot,Vertex-price routing,15,15,True,True,matching,0.017300387,finished,15,matching,0.017309373,True,False
+confirmation,Matching disabled,144,193343,sparse,uniform,Vertex-price routing,13,13,True,True,integer prices,0.212756862,finished,13,matching,0.019128637,True,False
+confirmation,Displacement disabled,144,193343,sparse,uniform,Vertex-price routing,13,13,True,True,matching,0.017009747,finished,13,matching,0.019128637,True,False
+confirmation,Complete,144,193343,sparse,uniform,Vertex-price routing,13,13,True,True,matching,0.016851428,finished,13,matching,0.019128637,True,False
+confirmation,Price bound disabled,144,193343,sparse,uniform,Vertex-price routing,13,13,True,True,matching,0.017565172,finished,13,matching,0.019128637,True,False
+confirmation,Complete,144,193343,grid,hotspot,Vertex-price routing,9,9,True,True,matching,0.032421288,finished,9,matching,0.031907959,True,False
+confirmation,Matching disabled,144,193343,grid,hotspot,Vertex-price routing,9,9,True,True,integer prices,0.323433482,finished,9,matching,0.031907959,True,False
+confirmation,Displacement disabled,144,193343,grid,hotspot,Vertex-price routing,9,9,True,True,matching,0.030448862,finished,9,matching,0.031907959,True,False
+confirmation,Price bound disabled,144,193343,grid,hotspot,Vertex-price routing,9,9,True,True,matching,0.030799996,finished,9,matching,0.031907959,True,False
+confirmation,Price bound disabled,144,193340,geometric,hotspot,Vertex-price routing,11,11,True,True,matching,0.031081633,finished,11,matching,0.029988013,True,False
+confirmation,Displacement disabled,144,193340,geometric,hotspot,Vertex-price routing,11,11,True,True,matching,0.031053609,finished,11,matching,0.029988013,True,False
+confirmation,Complete,144,193340,geometric,hotspot,Vertex-price routing,11,11,True,True,matching,0.029348379,finished,11,matching,0.029988013,True,False
+confirmation,Matching disabled,144,193340,geometric,hotspot,Vertex-price routing,11,11,True,True,integer prices,0.077219605,finished,11,matching,0.029988013,True,False
+confirmation,Complete,64,193343,layered,uniform,Vertex-price routing,3,3,True,True,matching,0.011533484,finished,3,matching,0.010278665,True,False
+confirmation,Price bound disabled,64,193343,layered,uniform,Vertex-price routing,3,3,True,True,matching,0.009832844,finished,3,matching,0.010278665,True,False
+confirmation,Matching disabled,64,193343,layered,uniform,Vertex-price routing,3,3,True,True,integer prices,0.276139137,finished,3,matching,0.010278665,True,False
+confirmation,Displacement disabled,64,193343,layered,uniform,Vertex-price routing,3,3,True,True,matching,0.010983643,finished,3,matching,0.010278665,True,False
+confirmation,Price bound disabled,144,193342,geometric,uniform,Vertex-price routing,10,10,True,False,infeasible capped MILP,0.801160382,finished,10,integer prices,0.276219643,True,True
+confirmation,Displacement disabled,144,193342,geometric,uniform,Vertex-price routing,10,10,True,True,integer prices,0.118690067,finished,10,integer prices,0.276219643,True,False
+confirmation,Matching disabled,144,193342,geometric,uniform,Vertex-price routing,10,10,True,True,integer prices,0.12587434,finished,10,integer prices,0.276219643,True,False
+confirmation,Complete,144,193342,geometric,uniform,Vertex-price routing,10,10,True,True,integer prices,0.280279904,finished,10,integer prices,0.276219643,True,False
+confirmation,Price bound disabled,144,193343,geometric,uniform,Vertex-price routing,13,13,True,True,matching,0.022645164,finished,13,matching,0.024398896,True,False
+confirmation,Matching disabled,144,193343,geometric,uniform,Vertex-price routing,13,13,True,True,integer prices,0.268756154,finished,13,matching,0.024398896,True,False
+confirmation,Complete,144,193343,geometric,uniform,Vertex-price routing,13,13,True,True,matching,0.023351141,finished,13,matching,0.024398896,True,False
+confirmation,Displacement disabled,144,193343,geometric,uniform,Vertex-price routing,13,13,True,True,matching,0.025036004,finished,13,matching,0.024398896,True,False
+confirmation,Complete,144,193342,grid,hotspot,Vertex-price routing,9,9,True,True,matching,0.051738035,finished,9,matching,0.042653835,True,False
+confirmation,Price bound disabled,144,193342,grid,hotspot,Vertex-price routing,9,9,True,True,matching,0.045090223,finished,9,matching,0.042653835,True,False
+confirmation,Matching disabled,144,193342,grid,hotspot,Vertex-price routing,9,9,True,True,integer prices,0.433055278,finished,9,matching,0.042653835,True,False
+confirmation,Displacement disabled,144,193342,grid,hotspot,Vertex-price routing,9,9,True,True,matching,0.483553516,finished,9,matching,0.042653835,True,False
+confirmation,Displacement disabled,144,193341,grid,uniform,Vertex-price routing,8,8,True,True,matching,0.411495886,finished,8,matching,0.034054302,True,False
+confirmation,Complete,144,193341,grid,uniform,Vertex-price routing,8,8,True,True,matching,0.031918805,finished,8,matching,0.034054302,True,False
+confirmation,Price bound disabled,144,193341,grid,uniform,Vertex-price routing,8,8,True,True,matching,0.031887195,finished,8,matching,0.034054302,True,False
+confirmation,Matching disabled,144,193341,grid,uniform,Vertex-price routing,8,8,True,True,integer prices,0.393378264,finished,8,matching,0.034054302,True,False
+confirmation,Displacement disabled,64,193342,sparse,uniform,Vertex-price routing,9,9,True,True,matching,0.010507951,finished,9,matching,0.009827388,True,False
+confirmation,Matching disabled,64,193342,sparse,uniform,Vertex-price routing,9,9,True,True,integer prices,0.189924295,finished,9,matching,0.009827388,True,False
+confirmation,Price bound disabled,64,193342,sparse,uniform,Vertex-price routing,9,9,True,True,matching,0.009489162,finished,9,matching,0.009827388,True,False
+confirmation,Complete,64,193342,sparse,uniform,Vertex-price routing,9,9,True,True,matching,0.009271939,finished,9,matching,0.009827388,True,False
+confirmation,Complete,144,193342,sparse,hotspot,Vertex-price routing,12,12,True,True,matching,0.017727586,finished,12,matching,0.016486612,True,False
+confirmation,Matching disabled,144,193342,sparse,hotspot,Vertex-price routing,12,12,True,True,integer prices,0.202148815,finished,12,matching,0.016486612,True,False
+confirmation,Displacement disabled,144,193342,sparse,hotspot,Vertex-price routing,12,12,True,True,matching,0.016209344,finished,12,matching,0.016486612,True,False
+confirmation,Price bound disabled,144,193342,sparse,hotspot,Vertex-price routing,12,12,True,True,matching,0.015845832,finished,12,matching,0.016486612,True,False
+confirmation,Displacement disabled,64,193342,sparse,hotspot,Vertex-price routing,12,12,True,True,matching,0.00868613,finished,12,matching,0.010641676,True,False
+confirmation,Matching disabled,64,193342,sparse,hotspot,Vertex-price routing,12,12,True,True,integer prices,0.185647318,finished,12,matching,0.010641676,True,False
+confirmation,Price bound disabled,64,193342,sparse,hotspot,Vertex-price routing,12,12,True,True,matching,0.009929426,finished,12,matching,0.010641676,True,False
+confirmation,Complete,64,193342,sparse,hotspot,Vertex-price routing,12,12,True,True,matching,0.009526337,finished,12,matching,0.010641676,True,False
+confirmation,Price bound disabled,144,193341,geometric,uniform,Vertex-price routing,15,15,True,True,matching,0.03009863,finished,15,matching,0.03709571,True,False
+confirmation,Matching disabled,144,193341,geometric,uniform,Vertex-price routing,15,15,True,True,integer prices,0.090117953,finished,15,matching,0.03709571,True,False
+confirmation,Complete,144,193341,geometric,uniform,Vertex-price routing,15,15,True,True,matching,0.03025058,finished,15,matching,0.03709571,True,False
+confirmation,Displacement disabled,144,193341,geometric,uniform,Vertex-price routing,15,15,True,True,matching,0.10152572,finished,15,matching,0.03709571,True,False
+confirmation,Price bound disabled,64,193340,layered,uniform,Vertex-price routing,4,4,True,True,matching,0.012354708,finished,4,matching,0.013113534,True,False
+confirmation,Matching disabled,64,193340,layered,uniform,Vertex-price routing,4,4,True,True,integer prices,0.376269319,finished,4,matching,0.013113534,True,False
+confirmation,Complete,64,193340,layered,uniform,Vertex-price routing,4,4,True,True,matching,0.010639295,finished,4,matching,0.013113534,True,False
+confirmation,Displacement disabled,64,193340,layered,uniform,Vertex-price routing,4,4,True,True,matching,0.010789346,finished,4,matching,0.013113534,True,False
+confirmation,Displacement disabled,64,193342,grid,uniform,Vertex-price routing,6,6,True,True,matching,0.008652423,finished,6,matching,0.009854054,True,False
+confirmation,Complete,64,193342,grid,uniform,Vertex-price routing,6,6,True,True,matching,0.009993269,finished,6,matching,0.009854054,True,False
+confirmation,Matching disabled,64,193342,grid,uniform,Vertex-price routing,6,6,True,True,integer prices,0.221713897,finished,6,matching,0.009854054,True,False
+confirmation,Price bound disabled,64,193342,grid,uniform,Vertex-price routing,6,6,True,True,matching,0.010297285,finished,6,matching,0.009854054,True,False
+confirmation,Complete,64,193343,grid,uniform,Vertex-price routing,6,6,True,True,matching,0.013841739,finished,6,matching,0.027784194,True,False
+confirmation,Matching disabled,64,193343,grid,uniform,Vertex-price routing,6,6,True,True,integer prices,0.038784367,finished,6,matching,0.027784194,True,False
+confirmation,Price bound disabled,64,193343,grid,uniform,Vertex-price routing,6,6,True,True,matching,0.014654085,finished,6,matching,0.027784194,True,False
+confirmation,Displacement disabled,64,193343,grid,uniform,Vertex-price routing,6,6,True,True,matching,0.046130797,finished,6,matching,0.027784194,True,False
+confirmation,Price bound disabled,144,193343,grid,uniform,Vertex-price routing,9,8,False,False,matching,1.912899633,finished,9,integer prices,0.64442981,True,False
+confirmation,Matching disabled,144,193343,grid,uniform,Vertex-price routing,9,9,True,True,integer prices,0.613731894,finished,9,integer prices,0.64442981,True,False
+confirmation,Complete,144,193343,grid,uniform,Vertex-price routing,9,9,True,True,integer prices,0.619812204,finished,9,integer prices,0.64442981,True,False
+confirmation,Displacement disabled,144,193343,grid,uniform,Vertex-price routing,9,9,True,True,integer prices,0.465347954,finished,9,integer prices,0.64442981,True,False
+confirmation,Matching disabled,64,193340,sparse,hotspot,Vertex-price routing,7,7,True,True,integer prices,0.187590639,finished,7,matching,0.010492717,True,False
+confirmation,Displacement disabled,64,193340,sparse,hotspot,Vertex-price routing,7,7,True,True,matching,0.009459076,finished,7,matching,0.010492717,True,False
+confirmation,Complete,64,193340,sparse,hotspot,Vertex-price routing,7,7,True,True,matching,0.008794897,finished,7,matching,0.010492717,True,False
+confirmation,Price bound disabled,64,193340,sparse,hotspot,Vertex-price routing,7,7,True,True,matching,0.00849406,finished,7,matching,0.010492717,True,False
+confirmation,Displacement disabled,64,193343,layered,hotspot,Vertex-price routing,3,3,True,True,matching,0.010299534,finished,3,matching,0.010845079,True,False
+confirmation,Complete,64,193343,layered,hotspot,Vertex-price routing,3,3,True,True,matching,0.009272888,finished,3,matching,0.010845079,True,False
+confirmation,Matching disabled,64,193343,layered,hotspot,Vertex-price routing,3,3,True,True,integer prices,0.225723571,finished,3,matching,0.010845079,True,False
+confirmation,Price bound disabled,64,193343,layered,hotspot,Vertex-price routing,3,3,True,True,matching,0.012413412,finished,3,matching,0.010845079,True,False
+confirmation,Matching disabled,64,193341,layered,uniform,Vertex-price routing,3,3,True,True,integer prices,0.250021271,finished,3,matching,0.011275644,True,False
+confirmation,Price bound disabled,64,193341,layered,uniform,Vertex-price routing,3,3,True,True,matching,0.011223394,finished,3,matching,0.011275644,True,False
+confirmation,Complete,64,193341,layered,uniform,Vertex-price routing,3,3,True,True,matching,0.01150416,finished,3,matching,0.011275644,True,False
+confirmation,Displacement disabled,64,193341,layered,uniform,Vertex-price routing,3,3,True,True,matching,0.009685794,finished,3,matching,0.011275644,True,False
+confirmation,Matching disabled,64,193340,grid,uniform,Vertex-price routing,6,6,True,True,integer prices,0.212614407,finished,6,matching,0.011766377,True,False
+confirmation,Displacement disabled,64,193340,grid,uniform,Vertex-price routing,6,6,True,True,matching,0.009296783,finished,6,matching,0.011766377,True,False
+confirmation,Price bound disabled,64,193340,grid,uniform,Vertex-price routing,6,6,True,True,matching,0.010914452,finished,6,matching,0.011766377,True,False
+confirmation,Complete,64,193340,grid,uniform,Vertex-price routing,6,6,True,True,matching,0.009302462,finished,6,matching,0.011766377,True,False
+confirmation,Price bound disabled,64,193343,sparse,uniform,Vertex-price routing,8,8,True,True,matching,0.009495735,finished,8,matching,0.00915173,True,False
+confirmation,Matching disabled,64,193343,sparse,uniform,Vertex-price routing,8,8,True,True,integer prices,0.18828517,finished,8,matching,0.00915173,True,False
+confirmation,Complete,64,193343,sparse,uniform,Vertex-price routing,8,8,True,True,matching,0.009317527,finished,8,matching,0.00915173,True,False
+confirmation,Displacement disabled,64,193343,sparse,uniform,Vertex-price routing,8,8,True,True,matching,0.009347664,finished,8,matching,0.00915173,True,False
+confirmation,Displacement disabled,64,193342,geometric,hotspot,Vertex-price routing,35,35,True,True,matching,0.009659747,finished,35,matching,0.00952745,True,False
+confirmation,Complete,64,193342,geometric,hotspot,Vertex-price routing,35,35,True,True,matching,0.010229701,finished,35,matching,0.00952745,True,False
+confirmation,Price bound disabled,64,193342,geometric,hotspot,Vertex-price routing,35,35,True,True,matching,0.009380186,finished,35,matching,0.00952745,True,False
+confirmation,Matching disabled,64,193342,geometric,hotspot,Vertex-price routing,35,35,True,True,integer prices,0.188704909,finished,35,matching,0.00952745,True,False
+confirmation,Displacement disabled,64,193342,layered,hotspot,Vertex-price routing,5,5,True,True,matching,0.010596691,finished,5,matching,0.011052235,True,False
+confirmation,Matching disabled,64,193342,layered,hotspot,Vertex-price routing,5,5,True,True,integer prices,0.255909985,finished,5,matching,0.011052235,True,False
+confirmation,Complete,64,193342,layered,hotspot,Vertex-price routing,5,5,True,True,matching,0.009890004,finished,5,matching,0.011052235,True,False
+confirmation,Price bound disabled,64,193342,layered,hotspot,Vertex-price routing,5,5,True,True,matching,0.010447156,finished,5,matching,0.011052235,True,False
+confirmation,Price bound disabled,144,193340,layered,uniform,Vertex-price routing,5,5,True,True,matching,0.024494546,finished,5,matching,0.022797915,True,False
+confirmation,Complete,144,193340,layered,uniform,Vertex-price routing,5,5,True,True,matching,0.023366953,finished,5,matching,0.022797915,True,False
+confirmation,Displacement disabled,144,193340,layered,uniform,Vertex-price routing,5,5,True,True,matching,0.024524961,finished,5,matching,0.022797915,True,False
+confirmation,Matching disabled,144,193340,layered,uniform,Vertex-price routing,5,4,False,False,average,2.0,cutoff,5,matching,0.022797915,True,False
+confirmation,Price bound disabled,144,193343,layered,hotspot,Vertex-price routing,6,6,True,True,matching,0.02464124,finished,6,matching,0.024368649,True,False
+confirmation,Complete,144,193343,layered,hotspot,Vertex-price routing,6,6,True,True,matching,0.025140637,finished,6,matching,0.024368649,True,False
+confirmation,Matching disabled,144,193343,layered,hotspot,Vertex-price routing,6,6,True,True,integer prices,1.559440902,finished,6,matching,0.024368649,True,False
+confirmation,Displacement disabled,144,193343,layered,hotspot,Vertex-price routing,6,6,True,True,matching,0.022942834,finished,6,matching,0.024368649,True,False
+confirmation,Matching disabled,64,193340,geometric,hotspot,Vertex-price routing,11,11,True,True,integer prices,0.022187987,finished,11,matching,0.01482285,True,False
+confirmation,Price bound disabled,64,193340,geometric,hotspot,Vertex-price routing,11,11,True,True,matching,0.014026204,finished,11,matching,0.01482285,True,False
+confirmation,Complete,64,193340,geometric,hotspot,Vertex-price routing,11,11,True,True,matching,0.012651398,finished,11,matching,0.01482285,True,False
+confirmation,Displacement disabled,64,193340,geometric,hotspot,Vertex-price routing,11,11,True,True,matching,0.013934092,finished,11,matching,0.01482285,True,False
+confirmation,Price bound disabled,64,193341,sparse,uniform,Vertex-price routing,9,9,True,True,matching,0.009986478,finished,9,matching,0.009553984,True,False
+confirmation,Matching disabled,64,193341,sparse,uniform,Vertex-price routing,9,9,True,True,integer prices,0.189395431,finished,9,matching,0.009553984,True,False
+confirmation,Displacement disabled,64,193341,sparse,uniform,Vertex-price routing,9,9,True,True,matching,0.00962296,finished,9,matching,0.009553984,True,False
+confirmation,Complete,64,193341,sparse,uniform,Vertex-price routing,9,9,True,True,matching,0.008241891,finished,9,matching,0.009553984,True,False
+confirmation,Displacement disabled,144,193340,layered,hotspot,Vertex-price routing,5,5,True,True,matching,0.028347988,finished,5,matching,0.023397535,True,False
+confirmation,Complete,144,193340,layered,hotspot,Vertex-price routing,5,5,True,True,matching,0.026318713,finished,5,matching,0.023397535,True,False
+confirmation,Matching disabled,144,193340,layered,hotspot,Vertex-price routing,5,4,False,False,average,2.0,cutoff,5,matching,0.023397535,True,False
+confirmation,Price bound disabled,144,193340,layered,hotspot,Vertex-price routing,5,5,True,True,matching,0.024533848,finished,5,matching,0.023397535,True,False
+confirmation,Matching disabled,144,193340,sparse,uniform,Vertex-price routing,10,10,True,True,integer prices,0.214396415,finished,10,integer prices,0.237210935,True,False
+confirmation,Displacement disabled,144,193340,sparse,uniform,Vertex-price routing,10,10,True,True,integer prices,0.054129382,finished,10,integer prices,0.237210935,True,False
+confirmation,Complete,144,193340,sparse,uniform,Vertex-price routing,10,10,True,True,integer prices,0.221093305,finished,10,integer prices,0.237210935,True,False
+confirmation,Price bound disabled,144,193340,sparse,uniform,Vertex-price routing,10,10,True,False,infeasible capped MILP,0.654133459,finished,10,integer prices,0.237210935,True,True
+confirmation,Matching disabled,144,193342,grid,uniform,Vertex-price routing,8,8,True,True,integer prices,0.557050948,finished,8,matching,0.028417492,True,False
+confirmation,Complete,144,193342,grid,uniform,Vertex-price routing,8,8,True,True,matching,0.027981089,finished,8,matching,0.028417492,True,False
+confirmation,Price bound disabled,144,193342,grid,uniform,Vertex-price routing,8,8,True,True,matching,0.028199734,finished,8,matching,0.028417492,True,False
+confirmation,Displacement disabled,144,193342,grid,uniform,Vertex-price routing,8,8,True,True,matching,0.029974496,finished,8,matching,0.028417492,True,False
+confirmation,Displacement disabled,64,193340,layered,hotspot,Vertex-price routing,4,4,True,True,matching,0.011665413,finished,4,matching,0.010721434,True,False
+confirmation,Price bound disabled,64,193340,layered,hotspot,Vertex-price routing,4,4,True,True,matching,0.01117112,finished,4,matching,0.010721434,True,False
+confirmation,Matching disabled,64,193340,layered,hotspot,Vertex-price routing,4,4,True,True,integer prices,0.241043365,finished,4,matching,0.010721434,True,False
+confirmation,Complete,64,193340,layered,hotspot,Vertex-price routing,4,4,True,True,matching,0.011194299,finished,4,matching,0.010721434,True,False
+confirmation,Matching disabled,144,193342,layered,hotspot,Vertex-price routing,6,6,True,True,integer prices,1.636411208,finished,6,matching,0.024763361,True,False
+confirmation,Price bound disabled,144,193342,layered,hotspot,Vertex-price routing,6,6,True,True,matching,0.026066218,finished,6,matching,0.024763361,True,False
+confirmation,Displacement disabled,144,193342,layered,hotspot,Vertex-price routing,6,6,True,True,matching,0.025406719,finished,6,matching,0.024763361,True,False
+confirmation,Complete,144,193342,layered,hotspot,Vertex-price routing,6,6,True,True,matching,0.028774656,finished,6,matching,0.024763361,True,False
+confirmation,Displacement disabled,144,193341,sparse,uniform,Vertex-price routing,8,8,True,True,matching,0.023859338,finished,8,matching,0.021556142,True,False
+confirmation,Price bound disabled,144,193341,sparse,uniform,Vertex-price routing,8,8,True,True,matching,0.024649753,finished,8,matching,0.021556142,True,False
+confirmation,Complete,144,193341,sparse,uniform,Vertex-price routing,8,8,True,True,matching,0.023762498,finished,8,matching,0.021556142,True,False
+confirmation,Matching disabled,144,193341,sparse,uniform,Vertex-price routing,8,8,True,True,integer prices,0.052071187,finished,8,matching,0.021556142,True,False
+confirmation,Matching disabled,64,193343,grid,hotspot,Vertex-price routing,7,7,True,True,integer prices,0.03251359,finished,7,integer prices,0.20325645,True,False
+confirmation,Displacement disabled,64,193343,grid,hotspot,Vertex-price routing,7,7,True,True,integer prices,0.035041452,finished,7,integer prices,0.20325645,True,False
+confirmation,Complete,64,193343,grid,hotspot,Vertex-price routing,7,7,True,True,integer prices,0.203403377,finished,7,integer prices,0.20325645,True,False
+confirmation,Price bound disabled,64,193343,grid,hotspot,Vertex-price routing,7,7,True,False,infeasible capped MILP,0.612620527,finished,7,integer prices,0.20325645,True,True
+confirmation,Displacement disabled,64,193342,geometric,uniform,Vertex-price routing,27,27,True,True,matching,0.010280627,finished,27,matching,0.010785164,True,False
+confirmation,Price bound disabled,64,193342,geometric,uniform,Vertex-price routing,27,27,True,True,matching,0.009645702,finished,27,matching,0.010785164,True,False
+confirmation,Matching disabled,64,193342,geometric,uniform,Vertex-price routing,27,27,True,True,integer prices,0.198213884,finished,27,matching,0.010785164,True,False
+confirmation,Complete,64,193342,geometric,uniform,Vertex-price routing,27,27,True,True,matching,0.010285214,finished,27,matching,0.010785164,True,False
+confirmation,Price bound disabled,144,193342,layered,uniform,Vertex-price routing,6,6,True,True,matching,0.025003196,finished,6,matching,0.133309795,True,False
+confirmation,Matching disabled,144,193342,layered,uniform,Vertex-price routing,6,4,False,False,average,2.0,cutoff,6,matching,0.133309795,True,False
+confirmation,Displacement disabled,144,193342,layered,uniform,Vertex-price routing,6,6,True,True,matching,0.025098778,finished,6,matching,0.133309795,True,False
+confirmation,Complete,144,193342,layered,uniform,Vertex-price routing,6,6,True,True,matching,0.024591767,finished,6,matching,0.133309795,True,False
+confirmation,Displacement disabled,64,193343,sparse,hotspot,Vertex-price routing,15,15,True,True,matching,0.008489441,finished,15,matching,0.010764021,True,False
+confirmation,Complete,64,193343,sparse,hotspot,Vertex-price routing,15,15,True,True,matching,0.008552958,finished,15,matching,0.010764021,True,False
+confirmation,Matching disabled,64,193343,sparse,hotspot,Vertex-price routing,15,15,True,True,integer prices,0.184763007,finished,15,matching,0.010764021,True,False
+confirmation,Price bound disabled,64,193343,sparse,hotspot,Vertex-price routing,15,15,True,True,matching,0.008939675,finished,15,matching,0.010764021,True,False
+confirmation,Matching disabled,64,193340,grid,hotspot,Vertex-price routing,7,7,True,True,integer prices,0.203268166,finished,7,integer prices,0.208136221,True,False
+confirmation,Displacement disabled,64,193340,grid,hotspot,Vertex-price routing,7,7,True,True,integer prices,0.038671229,finished,7,integer prices,0.208136221,True,False
+confirmation,Complete,64,193340,grid,hotspot,Vertex-price routing,7,7,True,True,integer prices,0.207541403,finished,7,integer prices,0.208136221,True,False
+confirmation,Price bound disabled,64,193340,grid,hotspot,Vertex-price routing,7,7,True,False,infeasible capped MILP,0.630507701,finished,7,integer prices,0.208136221,True,True
+confirmation,Price bound disabled,144,193340,grid,hotspot,Vertex-price routing,9,9,True,True,matching,0.035473076,finished,9,matching,0.032023342,True,False
+confirmation,Complete,144,193340,grid,hotspot,Vertex-price routing,9,9,True,True,matching,0.034908921,finished,9,matching,0.032023342,True,False
+confirmation,Matching disabled,144,193340,grid,hotspot,Vertex-price routing,9,9,True,True,integer prices,0.248319745,finished,9,matching,0.032023342,True,False
+confirmation,Displacement disabled,144,193340,grid,hotspot,Vertex-price routing,9,9,True,True,matching,0.278407925,finished,9,matching,0.032023342,True,False
+confirmation,Matching disabled,144,193340,grid,uniform,Vertex-price routing,8,8,True,True,average,0.025558948,finished,8,average,0.041921728,True,False
+confirmation,Price bound disabled,144,193340,grid,uniform,Vertex-price routing,8,8,True,True,average,0.036659715,finished,8,average,0.041921728,True,False
+confirmation,Displacement disabled,144,193340,grid,uniform,Vertex-price routing,8,8,True,True,average,0.820684946,finished,8,average,0.041921728,True,False
+confirmation,Complete,144,193340,grid,uniform,Vertex-price routing,8,8,True,True,average,0.039213115,finished,8,average,0.041921728,True,False
+confirmation,Price bound disabled,144,193343,sparse,hotspot,Vertex-price routing,17,17,True,True,matching,0.017922318,finished,17,matching,0.016532253,True,False
+confirmation,Complete,144,193343,sparse,hotspot,Vertex-price routing,17,17,True,True,matching,0.017763497,finished,17,matching,0.016532253,True,False
+confirmation,Displacement disabled,144,193343,sparse,hotspot,Vertex-price routing,17,17,True,True,matching,0.018205705,finished,17,matching,0.016532253,True,False
+confirmation,Matching disabled,144,193343,sparse,hotspot,Vertex-price routing,17,17,True,True,integer prices,0.203261364,finished,17,matching,0.016532253,True,False
+confirmation,Complete,144,193341,geometric,hotspot,Vertex-price routing,17,17,True,True,matching,0.027162578,finished,17,matching,0.030348857,True,False
+confirmation,Displacement disabled,144,193341,geometric,hotspot,Vertex-price routing,17,17,True,True,matching,0.026464729,finished,17,matching,0.030348857,True,False
+confirmation,Price bound disabled,144,193341,geometric,hotspot,Vertex-price routing,17,17,True,True,matching,0.025409501,finished,17,matching,0.030348857,True,False
+confirmation,Matching disabled,144,193341,geometric,hotspot,Vertex-price routing,17,17,True,True,integer prices,0.061523028,finished,17,matching,0.030348857,True,False
+confirmation,Matching disabled,64,193341,geometric,uniform,Vertex-price routing,4,4,True,True,integer prices,0.199291639,finished,4,integer prices,0.202850486,True,False
+confirmation,Complete,64,193341,geometric,uniform,Vertex-price routing,4,4,True,True,integer prices,0.208890141,finished,4,integer prices,0.202850486,True,False
+confirmation,Price bound disabled,64,193341,geometric,uniform,Vertex-price routing,4,4,True,False,infeasible capped MILP,0.604433114,finished,4,integer prices,0.202850486,True,True
+confirmation,Displacement disabled,64,193341,geometric,uniform,Vertex-price routing,4,4,True,True,integer prices,0.039089112,finished,4,integer prices,0.202850486,True,False
+confirmation,Displacement disabled,64,193341,layered,hotspot,Vertex-price routing,3,3,True,True,matching,0.011024369,finished,3,matching,0.010657346,True,False
+confirmation,Complete,64,193341,layered,hotspot,Vertex-price routing,3,3,True,True,matching,0.009787467,finished,3,matching,0.010657346,True,False
+confirmation,Matching disabled,64,193341,layered,hotspot,Vertex-price routing,3,3,True,True,integer prices,0.222847992,finished,3,matching,0.010657346,True,False
+confirmation,Price bound disabled,64,193341,layered,hotspot,Vertex-price routing,3,3,True,True,matching,0.010373799,finished,3,matching,0.010657346,True,False
+confirmation,Complete,64,193341,grid,hotspot,Vertex-price routing,6,6,True,True,matching,0.013175708,finished,6,matching,0.015536723,True,False
+confirmation,Price bound disabled,64,193341,grid,hotspot,Vertex-price routing,6,6,True,True,matching,0.014467183,finished,6,matching,0.015536723,True,False
+confirmation,Displacement disabled,64,193341,grid,hotspot,Vertex-price routing,6,6,True,True,matching,0.032485737,finished,6,matching,0.015536723,True,False
+confirmation,Matching disabled,64,193341,grid,hotspot,Vertex-price routing,6,6,True,True,integer prices,0.025511594,finished,6,matching,0.015536723,True,False
+confirmation,Price bound disabled,144,193342,sparse,uniform,Vertex-price routing,10,10,True,True,matching,0.023183908,finished,10,matching,0.024026973,True,False
+confirmation,Displacement disabled,144,193342,sparse,uniform,Vertex-price routing,10,10,True,True,matching,0.022383744,finished,10,matching,0.024026973,True,False
+confirmation,Matching disabled,144,193342,sparse,uniform,Vertex-price routing,10,10,True,True,integer prices,0.047885663,finished,10,matching,0.024026973,True,False
+confirmation,Complete,144,193342,sparse,uniform,Vertex-price routing,10,10,True,True,matching,0.023254268,finished,10,matching,0.024026973,True,False
+confirmation,Displacement disabled,64,193341,grid,uniform,Vertex-price routing,6,6,True,True,matching,0.009208761,finished,6,matching,0.009350939,True,False
+confirmation,Price bound disabled,64,193341,grid,uniform,Vertex-price routing,6,6,True,True,matching,0.008622547,finished,6,matching,0.009350939,True,False
+confirmation,Matching disabled,64,193341,grid,uniform,Vertex-price routing,6,6,True,True,integer prices,0.217683008,finished,6,matching,0.009350939,True,False
+confirmation,Complete,64,193341,grid,uniform,Vertex-price routing,6,6,True,True,matching,0.009485289,finished,6,matching,0.009350939,True,False
+confirmation,Complete,144,193340,geometric,uniform,Vertex-price routing,12,12,True,True,matching,0.021945665,finished,12,matching,0.024704259,True,False
+confirmation,Displacement disabled,144,193340,geometric,uniform,Vertex-price routing,12,12,True,True,matching,0.021771019,finished,12,matching,0.024704259,True,False
+confirmation,Price bound disabled,144,193340,geometric,uniform,Vertex-price routing,12,12,True,True,matching,0.022521456,finished,12,matching,0.024704259,True,False
+confirmation,Matching disabled,144,193340,geometric,uniform,Vertex-price routing,12,12,True,True,integer prices,0.246307491,finished,12,matching,0.024704259,True,False
+confirmation,Complete,144,193342,geometric,hotspot,Vertex-price routing,19,19,True,True,integer prices,0.247136487,finished,19,integer prices,0.255790745,True,False
+confirmation,Price bound disabled,144,193342,geometric,hotspot,Vertex-price routing,19,19,True,False,infeasible capped MILP,0.791976854,finished,19,integer prices,0.255790745,True,True
+confirmation,Matching disabled,144,193342,geometric,hotspot,Vertex-price routing,19,19,True,True,integer prices,0.076879089,finished,19,integer prices,0.255790745,True,False
+confirmation,Displacement disabled,144,193342,geometric,hotspot,Vertex-price routing,19,19,True,True,integer prices,0.08419762,finished,19,integer prices,0.255790745,True,False
+confirmation,Price bound disabled,144,193341,grid,hotspot,Vertex-price routing,10,10,True,False,infeasible capped MILP,1.063272924,finished,10,integer prices,0.201477125,True,True
+confirmation,Displacement disabled,144,193341,grid,hotspot,Vertex-price routing,10,10,True,True,integer prices,0.198683401,finished,10,integer prices,0.201477125,True,False
+confirmation,Complete,144,193341,grid,hotspot,Vertex-price routing,10,10,True,True,integer prices,0.195023748,finished,10,integer prices,0.201477125,True,False
+confirmation,Matching disabled,144,193341,grid,hotspot,Vertex-price routing,10,10,True,True,integer prices,0.183247881,finished,10,integer prices,0.201477125,True,False
+confirmation,Displacement disabled,64,193340,sparse,uniform,Vertex-price routing,7,7,True,True,matching,0.009235237,finished,7,matching,0.010883093,True,False
+confirmation,Price bound disabled,64,193340,sparse,uniform,Vertex-price routing,7,7,True,True,matching,0.009458833,finished,7,matching,0.010883093,True,False
+confirmation,Complete,64,193340,sparse,uniform,Vertex-price routing,7,7,True,True,matching,0.008911729,finished,7,matching,0.010883093,True,False
+confirmation,Matching disabled,64,193340,sparse,uniform,Vertex-price routing,7,7,True,True,integer prices,0.189495326,finished,7,matching,0.010883093,True,False
+confirmation,Complete,64,193340,geometric,uniform,Vertex-price routing,9,9,True,True,matching,0.009200223,finished,9,matching,0.011640245,True,False
+confirmation,Matching disabled,64,193340,geometric,uniform,Vertex-price routing,9,9,True,True,integer prices,0.19408249,finished,9,matching,0.011640245,True,False
+confirmation,Price bound disabled,64,193340,geometric,uniform,Vertex-price routing,9,9,True,True,matching,0.010831318,finished,9,matching,0.011640245,True,False
+confirmation,Displacement disabled,64,193340,geometric,uniform,Vertex-price routing,9,9,True,True,matching,0.009443687,finished,9,matching,0.011640245,True,False
+confirmation,Complete,64,193342,grid,hotspot,Vertex-price routing,8,8,True,True,integer prices,0.203262109,finished,8,integer prices,0.200592896,True,False
+confirmation,Price bound disabled,64,193342,grid,hotspot,Vertex-price routing,8,8,True,False,infeasible capped MILP,0.598061302,finished,8,integer prices,0.200592896,True,True
+confirmation,Matching disabled,64,193342,grid,hotspot,Vertex-price routing,8,8,True,True,integer prices,0.029505269,finished,8,integer prices,0.200592896,True,False
+confirmation,Displacement disabled,64,193342,grid,hotspot,Vertex-price routing,8,8,True,True,integer prices,0.033872368,finished,8,integer prices,0.200592896,True,False
+primary,Complete,64,137303,sparse,uniform,Vertex-price routing,9,9,True,True,integer prices,0.192022568,finished,9,integer prices,0.195024966,True,False
+primary,Matching disabled,64,137303,sparse,uniform,Vertex-price routing,9,9,True,True,integer prices,0.186858422,finished,9,integer prices,0.195024966,True,False
+primary,Displacement disabled,64,137303,sparse,uniform,Vertex-price routing,9,9,True,True,integer prices,0.024441282,finished,9,integer prices,0.195024966,True,False
+primary,Price bound disabled,64,137303,sparse,uniform,Vertex-price routing,9,9,True,False,infeasible capped MILP,0.562323648,finished,9,integer prices,0.195024966,True,True
+primary,Price bound disabled,64,137302,sparse,hotspot,Vertex-price routing,10,10,True,True,matching,0.009675451,finished,10,matching,0.008998073,True,False
+primary,Displacement disabled,64,137302,sparse,hotspot,Vertex-price routing,10,10,True,True,matching,0.009380035,finished,10,matching,0.008998073,True,False
+primary,Complete,64,137302,sparse,hotspot,Vertex-price routing,10,10,True,True,matching,0.009925477,finished,10,matching,0.008998073,True,False
+primary,Matching disabled,64,137302,sparse,hotspot,Vertex-price routing,10,10,True,True,integer prices,0.186011581,finished,10,matching,0.008998073,True,False
+primary,Price bound disabled,144,137303,sparse,hotspot,Vertex-price routing,13,13,True,True,matching,0.02029989,finished,13,matching,0.016832037,True,False
+primary,Complete,144,137303,sparse,hotspot,Vertex-price routing,13,13,True,True,matching,0.02095381,finished,13,matching,0.016832037,True,False
+primary,Matching disabled,144,137303,sparse,hotspot,Vertex-price routing,13,13,True,True,integer prices,0.204480047,finished,13,matching,0.016832037,True,False
+primary,Displacement disabled,144,137303,sparse,hotspot,Vertex-price routing,13,13,True,True,matching,0.020427047,finished,13,matching,0.016832037,True,False
+primary,Displacement disabled,64,137301,layered,hotspot,Vertex-price routing,3,3,True,True,matching,0.01176067,finished,3,matching,0.010728838,True,False
+primary,Matching disabled,64,137301,layered,hotspot,Vertex-price routing,3,3,True,True,integer prices,0.227013378,finished,3,matching,0.010728838,True,False
+primary,Complete,64,137301,layered,hotspot,Vertex-price routing,3,3,True,True,matching,0.011225819,finished,3,matching,0.010728838,True,False
+primary,Price bound disabled,64,137301,layered,hotspot,Vertex-price routing,3,3,True,True,matching,0.011644186,finished,3,matching,0.010728838,True,False
+primary,Complete,64,137302,layered,uniform,Vertex-price routing,4,4,True,True,matching,0.01069537,finished,4,matching,0.010782585,True,False
+primary,Price bound disabled,64,137302,layered,uniform,Vertex-price routing,4,4,True,True,matching,0.01136785,finished,4,matching,0.010782585,True,False
+primary,Displacement disabled,64,137302,layered,uniform,Vertex-price routing,4,4,True,True,matching,0.010257336,finished,4,matching,0.010782585,True,False
+primary,Matching disabled,64,137302,layered,uniform,Vertex-price routing,4,4,True,True,integer prices,0.303206949,finished,4,matching,0.010782585,True,False
+primary,Complete,64,137302,layered,hotspot,Vertex-price routing,5,5,True,True,matching,0.010748847,finished,5,matching,0.011016766,True,False
+primary,Price bound disabled,64,137302,layered,hotspot,Vertex-price routing,5,5,True,True,matching,0.010265546,finished,5,matching,0.011016766,True,False
+primary,Displacement disabled,64,137302,layered,hotspot,Vertex-price routing,5,5,True,True,matching,0.010957696,finished,5,matching,0.011016766,True,False
+primary,Matching disabled,64,137302,layered,hotspot,Vertex-price routing,5,5,True,True,integer prices,0.231061899,finished,5,matching,0.011016766,True,False
+primary,Matching disabled,64,137303,geometric,uniform,Vertex-price routing,6,6,True,True,integer prices,0.199600914,finished,6,integer prices,0.200857084,True,False
+primary,Complete,64,137303,geometric,uniform,Vertex-price routing,6,6,True,True,integer prices,0.203017339,finished,6,integer prices,0.200857084,True,False
+primary,Displacement disabled,64,137303,geometric,uniform,Vertex-price routing,6,6,True,True,integer prices,0.034868947,finished,6,integer prices,0.200857084,True,False
+primary,Price bound disabled,64,137303,geometric,uniform,Vertex-price routing,6,6,True,False,infeasible capped MILP,0.59907055,finished,6,integer prices,0.200857084,True,True
+primary,Displacement disabled,64,137302,grid,uniform,Vertex-price routing,6,6,True,True,integer prices,0.049429837,finished,6,integer prices,0.216510205,True,False
+primary,Price bound disabled,64,137302,grid,uniform,Vertex-price routing,6,6,True,False,infeasible capped MILP,0.644679828,finished,6,integer prices,0.216510205,True,True
+primary,Complete,64,137302,grid,uniform,Vertex-price routing,6,6,True,True,integer prices,0.217061164,finished,6,integer prices,0.216510205,True,False
+primary,Matching disabled,64,137302,grid,uniform,Vertex-price routing,6,6,True,True,integer prices,0.215616337,finished,6,integer prices,0.216510205,True,False
+primary,Matching disabled,144,137301,layered,hotspot,Vertex-price routing,5,5,True,True,integer prices,1.587171584,finished,5,matching,0.025962349,True,False
+primary,Complete,144,137301,layered,hotspot,Vertex-price routing,5,5,True,True,matching,0.025815426,finished,5,matching,0.025962349,True,False
+primary,Price bound disabled,144,137301,layered,hotspot,Vertex-price routing,5,5,True,True,matching,0.026198825,finished,5,matching,0.025962349,True,False
+primary,Displacement disabled,144,137301,layered,hotspot,Vertex-price routing,5,5,True,True,matching,0.025649198,finished,5,matching,0.025962349,True,False
+primary,Displacement disabled,144,137300,layered,hotspot,Vertex-price routing,6,6,True,True,matching,0.027110221,finished,6,matching,0.024907247,True,False
+primary,Matching disabled,144,137300,layered,hotspot,Vertex-price routing,6,4,False,False,average,2.0,cutoff,6,matching,0.024907247,True,False
+primary,Complete,144,137300,layered,hotspot,Vertex-price routing,6,6,True,True,matching,0.026033131,finished,6,matching,0.024907247,True,False
+primary,Price bound disabled,144,137300,layered,hotspot,Vertex-price routing,6,6,True,True,matching,0.026164437,finished,6,matching,0.024907247,True,False
+primary,Matching disabled,144,137302,layered,uniform,Vertex-price routing,5,4,False,False,average,2.0,cutoff,5,matching,0.02240678,True,False
+primary,Displacement disabled,144,137302,layered,uniform,Vertex-price routing,5,5,True,True,matching,0.024031049,finished,5,matching,0.02240678,True,False
+primary,Price bound disabled,144,137302,layered,uniform,Vertex-price routing,5,5,True,True,matching,0.024643722,finished,5,matching,0.02240678,True,False
+primary,Complete,144,137302,layered,uniform,Vertex-price routing,5,5,True,True,matching,0.02501074,finished,5,matching,0.02240678,True,False
+primary,Displacement disabled,144,137301,sparse,hotspot,Vertex-price routing,15,15,True,True,matching,0.018689901,finished,15,matching,0.018284638,True,False
+primary,Complete,144,137301,sparse,hotspot,Vertex-price routing,15,15,True,True,matching,0.018584801,finished,15,matching,0.018284638,True,False
+primary,Price bound disabled,144,137301,sparse,hotspot,Vertex-price routing,15,15,True,True,matching,0.018341399,finished,15,matching,0.018284638,True,False
+primary,Matching disabled,144,137301,sparse,hotspot,Vertex-price routing,15,15,True,True,integer prices,0.20383686,finished,15,matching,0.018284638,True,False
+primary,Matching disabled,64,137303,sparse,hotspot,Vertex-price routing,9,9,True,True,integer prices,0.185219892,finished,9,matching,0.011681119,True,False
+primary,Displacement disabled,64,137303,sparse,hotspot,Vertex-price routing,9,9,True,True,matching,0.00891252,finished,9,matching,0.011681119,True,False
+primary,Price bound disabled,64,137303,sparse,hotspot,Vertex-price routing,9,9,True,True,matching,0.009022622,finished,9,matching,0.011681119,True,False
+primary,Complete,64,137303,sparse,hotspot,Vertex-price routing,9,9,True,True,matching,0.009959569,finished,9,matching,0.011681119,True,False
+primary,Complete,144,137303,geometric,hotspot,Vertex-price routing,14,14,True,True,integer prices,0.083562606,finished,14,integer prices,0.09324813,True,False
+primary,Price bound disabled,144,137303,geometric,hotspot,Vertex-price routing,14,14,True,False,infeasible capped MILP,0.660248075,finished,14,integer prices,0.09324813,True,True
+primary,Matching disabled,144,137303,geometric,hotspot,Vertex-price routing,14,14,True,True,integer prices,0.075888339,finished,14,integer prices,0.09324813,True,False
+primary,Displacement disabled,144,137303,geometric,hotspot,Vertex-price routing,14,14,True,True,integer prices,0.103314301,finished,14,integer prices,0.09324813,True,False
+primary,Price bound disabled,64,137301,geometric,uniform,Vertex-price routing,8,8,True,True,matching,0.012229201,finished,8,matching,0.010748195,True,False
+primary,Complete,64,137301,geometric,uniform,Vertex-price routing,8,8,True,True,matching,0.011421942,finished,8,matching,0.010748195,True,False
+primary,Displacement disabled,64,137301,geometric,uniform,Vertex-price routing,8,8,True,True,matching,0.01156185,finished,8,matching,0.010748195,True,False
+primary,Matching disabled,64,137301,geometric,uniform,Vertex-price routing,8,8,True,True,integer prices,0.198806582,finished,8,matching,0.010748195,True,False
+primary,Displacement disabled,144,137303,layered,uniform,Vertex-price routing,6,6,True,True,matching,0.028670376,finished,6,matching,0.025385368,True,False
+primary,Matching disabled,144,137303,layered,uniform,Vertex-price routing,6,4,False,False,average,2.0,cutoff,6,matching,0.025385368,True,False
+primary,Price bound disabled,144,137303,layered,uniform,Vertex-price routing,6,6,True,True,matching,0.026077052,finished,6,matching,0.025385368,True,False
+primary,Complete,144,137303,layered,uniform,Vertex-price routing,6,6,True,True,matching,0.027683417,finished,6,matching,0.025385368,True,False
+primary,Price bound disabled,64,137300,sparse,hotspot,Vertex-price routing,9,9,True,False,infeasible capped MILP,0.565498881,finished,9,integer prices,0.188729169,True,True
+primary,Displacement disabled,64,137300,sparse,hotspot,Vertex-price routing,9,9,True,True,integer prices,0.022889271,finished,9,integer prices,0.188729169,True,False
+primary,Matching disabled,64,137300,sparse,hotspot,Vertex-price routing,9,9,True,True,integer prices,0.020314179,finished,9,integer prices,0.188729169,True,False
+primary,Complete,64,137300,sparse,hotspot,Vertex-price routing,9,9,True,True,integer prices,0.190110707,finished,9,integer prices,0.188729169,True,False
+primary,Price bound disabled,144,137303,grid,uniform,Vertex-price routing,9,8,False,False,matching,1.91187867,finished,9,integer prices,0.332165039,True,False
+primary,Complete,144,137303,grid,uniform,Vertex-price routing,9,9,True,True,integer prices,0.349721545,finished,9,integer prices,0.332165039,True,False
+primary,Matching disabled,144,137303,grid,uniform,Vertex-price routing,9,9,True,True,integer prices,0.340094872,finished,9,integer prices,0.332165039,True,False
+primary,Displacement disabled,144,137303,grid,uniform,Vertex-price routing,9,9,True,True,integer prices,0.357604306,finished,9,integer prices,0.332165039,True,False
+primary,Matching disabled,64,137300,geometric,uniform,Vertex-price routing,9,9,True,True,integer prices,0.195943202,finished,9,matching,0.01066162,True,False
+primary,Price bound disabled,64,137300,geometric,uniform,Vertex-price routing,9,9,True,True,matching,0.011709845,finished,9,matching,0.01066162,True,False
+primary,Complete,64,137300,geometric,uniform,Vertex-price routing,9,9,True,True,matching,0.010740826,finished,9,matching,0.01066162,True,False
+primary,Displacement disabled,64,137300,geometric,uniform,Vertex-price routing,9,9,True,True,matching,0.011742647,finished,9,matching,0.01066162,True,False
+primary,Price bound disabled,144,137302,sparse,hotspot,Vertex-price routing,13,13,True,True,matching,0.025300313,finished,13,matching,0.024049164,True,False
+primary,Complete,144,137302,sparse,hotspot,Vertex-price routing,13,13,True,True,matching,0.024478476,finished,13,matching,0.024049164,True,False
+primary,Matching disabled,144,137302,sparse,hotspot,Vertex-price routing,13,13,True,True,integer prices,0.041820301,finished,13,matching,0.024049164,True,False
+primary,Displacement disabled,144,137302,sparse,hotspot,Vertex-price routing,13,13,True,True,matching,0.027391553,finished,13,matching,0.024049164,True,False
+primary,Complete,144,137303,grid,hotspot,Vertex-price routing,8,8,True,True,matching,0.036751202,finished,8,matching,0.047662318,True,False
+primary,Matching disabled,144,137303,grid,hotspot,Vertex-price routing,8,8,True,True,integer prices,0.427212936,finished,8,matching,0.047662318,True,False
+primary,Price bound disabled,144,137303,grid,hotspot,Vertex-price routing,8,8,True,True,matching,0.036584858,finished,8,matching,0.047662318,True,False
+primary,Displacement disabled,144,137303,grid,hotspot,Vertex-price routing,8,8,True,True,matching,0.461551143,finished,8,matching,0.047662318,True,False
+primary,Price bound disabled,144,137301,geometric,hotspot,Vertex-price routing,35,35,True,True,matching,0.022615704,finished,35,matching,0.022743432,True,False
+primary,Complete,144,137301,geometric,hotspot,Vertex-price routing,35,35,True,True,matching,0.022305008,finished,35,matching,0.022743432,True,False
+primary,Displacement disabled,144,137301,geometric,hotspot,Vertex-price routing,35,35,True,True,matching,0.022468438,finished,35,matching,0.022743432,True,False
+primary,Matching disabled,144,137301,geometric,hotspot,Vertex-price routing,35,35,True,True,integer prices,0.229512383,finished,35,matching,0.022743432,True,False
+primary,Matching disabled,144,137302,grid,hotspot,Vertex-price routing,9,9,True,True,integer prices,0.299786218,finished,9,matching,0.035455344,True,False
+primary,Displacement disabled,144,137302,grid,hotspot,Vertex-price routing,9,9,True,True,matching,0.321080335,finished,9,matching,0.035455344,True,False
+primary,Complete,144,137302,grid,hotspot,Vertex-price routing,9,9,True,True,matching,0.033063396,finished,9,matching,0.035455344,True,False
+primary,Price bound disabled,144,137302,grid,hotspot,Vertex-price routing,9,9,True,True,matching,0.033112871,finished,9,matching,0.035455344,True,False
+primary,Displacement disabled,64,137302,grid,hotspot,Vertex-price routing,7,7,True,True,integer prices,0.039531114,finished,7,integer prices,0.206981493,True,False
+primary,Matching disabled,64,137302,grid,hotspot,Vertex-price routing,7,7,True,True,integer prices,0.201166512,finished,7,integer prices,0.206981493,True,False
+primary,Price bound disabled,64,137302,grid,hotspot,Vertex-price routing,7,7,True,False,infeasible capped MILP,0.618137319,finished,7,integer prices,0.206981493,True,True
+primary,Complete,64,137302,grid,hotspot,Vertex-price routing,7,7,True,True,integer prices,0.206781748,finished,7,integer prices,0.206981493,True,False
+primary,Displacement disabled,144,137303,layered,hotspot,Vertex-price routing,6,6,True,True,matching,0.024980771,finished,6,matching,0.025481864,True,False
+primary,Price bound disabled,144,137303,layered,hotspot,Vertex-price routing,6,6,True,True,matching,0.024058122,finished,6,matching,0.025481864,True,False
+primary,Complete,144,137303,layered,hotspot,Vertex-price routing,6,6,True,True,matching,0.023588024,finished,6,matching,0.025481864,True,False
+primary,Matching disabled,144,137303,layered,hotspot,Vertex-price routing,6,6,True,True,integer prices,1.968528975,finished,6,matching,0.025481864,True,False
+primary,Complete,64,137300,grid,hotspot,Vertex-price routing,6,6,True,True,matching,0.015444483,finished,6,matching,0.015560172,True,False
+primary,Displacement disabled,64,137300,grid,hotspot,Vertex-price routing,6,6,True,True,matching,0.04324475,finished,6,matching,0.015560172,True,False
+primary,Price bound disabled,64,137300,grid,hotspot,Vertex-price routing,6,6,True,True,matching,0.015399723,finished,6,matching,0.015560172,True,False
+primary,Matching disabled,64,137300,grid,hotspot,Vertex-price routing,6,6,True,True,integer prices,0.036932972,finished,6,matching,0.015560172,True,False
+primary,Complete,64,137302,geometric,uniform,Vertex-price routing,7,7,True,True,integer prices,0.201496235,finished,7,integer prices,0.197907199,True,False
+primary,Displacement disabled,64,137302,geometric,uniform,Vertex-price routing,7,7,True,True,integer prices,0.033726042,finished,7,integer prices,0.197907199,True,False
+primary,Matching disabled,64,137302,geometric,uniform,Vertex-price routing,7,7,True,True,integer prices,0.030302119,finished,7,integer prices,0.197907199,True,False
+primary,Price bound disabled,64,137302,geometric,uniform,Vertex-price routing,7,7,True,False,infeasible capped MILP,0.589776114,finished,7,integer prices,0.197907199,True,True
+primary,Complete,64,137302,sparse,uniform,Vertex-price routing,10,10,True,True,matching,0.00919101,finished,10,matching,0.01035128,True,False
+primary,Matching disabled,64,137302,sparse,uniform,Vertex-price routing,10,10,True,True,integer prices,0.188189737,finished,10,matching,0.01035128,True,False
+primary,Price bound disabled,64,137302,sparse,uniform,Vertex-price routing,10,10,True,True,matching,0.01209303,finished,10,matching,0.01035128,True,False
+primary,Displacement disabled,64,137302,sparse,uniform,Vertex-price routing,10,10,True,True,matching,0.00836283,finished,10,matching,0.01035128,True,False
+primary,Complete,64,137303,geometric,hotspot,Vertex-price routing,7,7,True,True,matching,0.015072538,finished,7,matching,0.01465486,True,False
+primary,Price bound disabled,64,137303,geometric,hotspot,Vertex-price routing,7,7,True,True,matching,0.014388639,finished,7,matching,0.01465486,True,False
+primary,Matching disabled,64,137303,geometric,hotspot,Vertex-price routing,7,7,True,True,integer prices,0.028297738,finished,7,matching,0.01465486,True,False
+primary,Displacement disabled,64,137303,geometric,hotspot,Vertex-price routing,7,7,True,True,matching,0.014725309,finished,7,matching,0.01465486,True,False
+primary,Complete,64,137301,geometric,hotspot,Vertex-price routing,11,11,True,True,integer prices,0.032427134,finished,11,integer prices,0.028724789,True,False
+primary,Matching disabled,64,137301,geometric,hotspot,Vertex-price routing,11,11,True,True,integer prices,0.029643911,finished,11,integer prices,0.028724789,True,False
+primary,Displacement disabled,64,137301,geometric,hotspot,Vertex-price routing,11,11,True,True,integer prices,0.03543963,finished,11,integer prices,0.028724789,True,False
+primary,Price bound disabled,64,137301,geometric,hotspot,Vertex-price routing,11,11,True,False,infeasible capped MILP,0.423136964,finished,11,integer prices,0.028724789,True,True
+primary,Complete,144,137302,sparse,uniform,Vertex-price routing,17,17,True,True,matching,0.01743564,finished,17,matching,0.016613509,True,False
+primary,Displacement disabled,144,137302,sparse,uniform,Vertex-price routing,17,17,True,True,matching,0.01762519,finished,17,matching,0.016613509,True,False
+primary,Price bound disabled,144,137302,sparse,uniform,Vertex-price routing,17,17,True,True,matching,0.016659933,finished,17,matching,0.016613509,True,False
+primary,Matching disabled,144,137302,sparse,uniform,Vertex-price routing,17,17,True,True,integer prices,0.214005381,finished,17,matching,0.016613509,True,False
+primary,Matching disabled,64,137303,grid,hotspot,Vertex-price routing,7,7,True,True,integer prices,0.028660926,finished,7,matching,0.014980907,True,False
+primary,Displacement disabled,64,137303,grid,hotspot,Vertex-price routing,7,7,True,True,matching,0.034117716,finished,7,matching,0.014980907,True,False
+primary,Price bound disabled,64,137303,grid,hotspot,Vertex-price routing,7,7,True,True,matching,0.01453487,finished,7,matching,0.014980907,True,False
+primary,Complete,64,137303,grid,hotspot,Vertex-price routing,7,7,True,True,matching,0.014682374,finished,7,matching,0.014980907,True,False
+primary,Matching disabled,144,137301,layered,uniform,Vertex-price routing,5,3,False,False,average,2.0,cutoff,5,matching,0.022329083,True,False
+primary,Price bound disabled,144,137301,layered,uniform,Vertex-price routing,5,5,True,True,matching,0.026299224,finished,5,matching,0.022329083,True,False
+primary,Displacement disabled,144,137301,layered,uniform,Vertex-price routing,5,5,True,True,matching,0.028073116,finished,5,matching,0.022329083,True,False
+primary,Complete,144,137301,layered,uniform,Vertex-price routing,5,5,True,True,matching,0.026671702,finished,5,matching,0.022329083,True,False
+primary,Complete,64,137301,grid,hotspot,Vertex-price routing,6,6,True,True,matching,0.015776939,finished,6,matching,0.01859903,True,False
+primary,Price bound disabled,64,137301,grid,hotspot,Vertex-price routing,6,6,True,True,matching,0.016169822,finished,6,matching,0.01859903,True,False
+primary,Matching disabled,64,137301,grid,hotspot,Vertex-price routing,6,6,True,True,integer prices,0.034858276,finished,6,matching,0.01859903,True,False
+primary,Displacement disabled,64,137301,grid,hotspot,Vertex-price routing,6,6,True,True,matching,0.040377296,finished,6,matching,0.01859903,True,False
+primary,Price bound disabled,144,137303,sparse,uniform,Vertex-price routing,8,8,True,True,matching,0.025425918,finished,8,matching,0.025053529,True,False
+primary,Displacement disabled,144,137303,sparse,uniform,Vertex-price routing,8,8,True,True,matching,0.022817042,finished,8,matching,0.025053529,True,False
+primary,Matching disabled,144,137303,sparse,uniform,Vertex-price routing,8,8,True,True,integer prices,0.046214856,finished,8,matching,0.025053529,True,False
+primary,Complete,144,137303,sparse,uniform,Vertex-price routing,8,8,True,True,matching,0.021899196,finished,8,matching,0.025053529,True,False
+primary,Complete,144,137301,sparse,uniform,Vertex-price routing,13,13,True,True,matching,0.019748992,finished,13,matching,0.017333093,True,False
+primary,Matching disabled,144,137301,sparse,uniform,Vertex-price routing,13,13,True,True,integer prices,0.215467721,finished,13,matching,0.017333093,True,False
+primary,Displacement disabled,144,137301,sparse,uniform,Vertex-price routing,13,13,True,True,matching,0.01750841,finished,13,matching,0.017333093,True,False
+primary,Price bound disabled,144,137301,sparse,uniform,Vertex-price routing,13,13,True,True,matching,0.018322726,finished,13,matching,0.017333093,True,False
+primary,Price bound disabled,144,137300,geometric,hotspot,Vertex-price routing,10,10,True,False,infeasible capped MILP,0.80489212,finished,10,integer prices,0.265150393,True,True
+primary,Matching disabled,144,137300,geometric,hotspot,Vertex-price routing,10,10,True,True,integer prices,0.0828068,finished,10,integer prices,0.265150393,True,False
+primary,Displacement disabled,144,137300,geometric,hotspot,Vertex-price routing,10,10,True,True,integer prices,0.088581896,finished,10,integer prices,0.265150393,True,False
+primary,Complete,144,137300,geometric,hotspot,Vertex-price routing,10,10,True,True,integer prices,0.261441156,finished,10,integer prices,0.265150393,True,False
+primary,Displacement disabled,144,137300,grid,hotspot,Vertex-price routing,9,9,True,True,matching,0.18595854,finished,9,matching,0.034459603,True,False
+primary,Matching disabled,144,137300,grid,hotspot,Vertex-price routing,9,9,True,True,integer prices,0.169713333,finished,9,matching,0.034459603,True,False
+primary,Price bound disabled,144,137300,grid,hotspot,Vertex-price routing,9,9,True,True,matching,0.035040808,finished,9,matching,0.034459603,True,False
+primary,Complete,144,137300,grid,hotspot,Vertex-price routing,9,9,True,True,matching,0.036329024,finished,9,matching,0.034459603,True,False
+primary,Price bound disabled,144,137303,geometric,uniform,Vertex-price routing,16,16,True,False,infeasible capped MILP,0.796647067,finished,16,integer prices,0.263617343,True,True
+primary,Complete,144,137303,geometric,uniform,Vertex-price routing,16,16,True,True,integer prices,0.274553056,finished,16,integer prices,0.263617343,True,False
+primary,Displacement disabled,144,137303,geometric,uniform,Vertex-price routing,16,16,True,True,integer prices,0.101181626,finished,16,integer prices,0.263617343,True,False
+primary,Matching disabled,144,137303,geometric,uniform,Vertex-price routing,16,16,True,True,integer prices,0.103819197,finished,16,integer prices,0.263617343,True,False
+primary,Complete,64,137300,grid,uniform,Vertex-price routing,6,6,True,True,matching,0.010713771,finished,6,matching,0.010577414,True,False
+primary,Price bound disabled,64,137300,grid,uniform,Vertex-price routing,6,6,True,True,matching,0.009956062,finished,6,matching,0.010577414,True,False
+primary,Matching disabled,64,137300,grid,uniform,Vertex-price routing,6,6,True,True,integer prices,0.213723957,finished,6,matching,0.010577414,True,False
+primary,Displacement disabled,64,137300,grid,uniform,Vertex-price routing,6,6,True,True,matching,0.009609555,finished,6,matching,0.010577414,True,False
+primary,Price bound disabled,144,137302,grid,uniform,Vertex-price routing,8,8,True,True,matching,0.031367578,finished,8,matching,0.027048501,True,False
+primary,Matching disabled,144,137302,grid,uniform,Vertex-price routing,8,8,True,True,integer prices,0.417908122,finished,8,matching,0.027048501,True,False
+primary,Displacement disabled,144,137302,grid,uniform,Vertex-price routing,8,8,True,True,matching,0.030245609,finished,8,matching,0.027048501,True,False
+primary,Complete,144,137302,grid,uniform,Vertex-price routing,8,8,True,True,matching,0.027358929,finished,8,matching,0.027048501,True,False
+primary,Matching disabled,144,137302,geometric,uniform,Vertex-price routing,14,14,True,True,integer prices,0.257830586,finished,14,matching,0.021350054,True,False
+primary,Price bound disabled,144,137302,geometric,uniform,Vertex-price routing,14,14,True,True,matching,0.024077429,finished,14,matching,0.021350054,True,False
+primary,Displacement disabled,144,137302,geometric,uniform,Vertex-price routing,14,14,True,True,matching,0.023392737,finished,14,matching,0.021350054,True,False
+primary,Complete,144,137302,geometric,uniform,Vertex-price routing,14,14,True,True,matching,0.02201193,finished,14,matching,0.021350054,True,False
+primary,Price bound disabled,64,137300,layered,uniform,Vertex-price routing,4,4,True,True,matching,0.010134386,finished,4,matching,0.010276512,True,False
+primary,Displacement disabled,64,137300,layered,uniform,Vertex-price routing,4,4,True,True,matching,0.011391629,finished,4,matching,0.010276512,True,False
+primary,Matching disabled,64,137300,layered,uniform,Vertex-price routing,4,4,True,True,integer prices,0.247916115,finished,4,matching,0.010276512,True,False
+primary,Complete,64,137300,layered,uniform,Vertex-price routing,4,4,True,True,matching,0.011531587,finished,4,matching,0.010276512,True,False
+primary,Complete,64,137301,grid,uniform,Vertex-price routing,6,6,True,True,matching,0.015147254,finished,6,matching,0.014381062,True,False
+primary,Matching disabled,64,137301,grid,uniform,Vertex-price routing,6,6,True,True,integer prices,0.045257037,finished,6,matching,0.014381062,True,False
+primary,Price bound disabled,64,137301,grid,uniform,Vertex-price routing,6,6,True,True,matching,0.015015222,finished,6,matching,0.014381062,True,False
+primary,Displacement disabled,64,137301,grid,uniform,Vertex-price routing,6,6,True,True,matching,0.049158624,finished,6,matching,0.014381062,True,False
+primary,Matching disabled,144,137300,layered,uniform,Vertex-price routing,7,4,False,False,average,2.0,cutoff,7,matching,0.024948872,True,False
+primary,Displacement disabled,144,137300,layered,uniform,Vertex-price routing,7,7,True,True,matching,0.027046062,finished,7,matching,0.024948872,True,False
+primary,Price bound disabled,144,137300,layered,uniform,Vertex-price routing,7,7,True,True,matching,0.025681299,finished,7,matching,0.024948872,True,False
+primary,Complete,144,137300,layered,uniform,Vertex-price routing,7,7,True,True,matching,0.02666602,finished,7,matching,0.024948872,True,False
+primary,Price bound disabled,64,137300,geometric,hotspot,Vertex-price routing,14,14,True,True,matching,0.011050613,finished,14,matching,0.008936162,True,False
+primary,Matching disabled,64,137300,geometric,hotspot,Vertex-price routing,14,14,True,True,integer prices,0.190849805,finished,14,matching,0.008936162,True,False
+primary,Complete,64,137300,geometric,hotspot,Vertex-price routing,14,14,True,True,matching,0.010854509,finished,14,matching,0.008936162,True,False
+primary,Displacement disabled,64,137300,geometric,hotspot,Vertex-price routing,14,14,True,True,matching,0.010773088,finished,14,matching,0.008936162,True,False
+primary,Price bound disabled,64,137301,sparse,hotspot,Vertex-price routing,15,15,True,True,matching,0.010295605,finished,15,matching,0.009052948,True,False
+primary,Displacement disabled,64,137301,sparse,hotspot,Vertex-price routing,15,15,True,True,matching,0.010474808,finished,15,matching,0.009052948,True,False
+primary,Matching disabled,64,137301,sparse,hotspot,Vertex-price routing,15,15,True,True,integer prices,0.190134248,finished,15,matching,0.009052948,True,False
+primary,Complete,64,137301,sparse,hotspot,Vertex-price routing,15,15,True,True,matching,0.010155507,finished,15,matching,0.009052948,True,False
+primary,Complete,64,137301,layered,uniform,Vertex-price routing,3,3,True,True,matching,0.010751,finished,3,matching,0.011777102,True,False
+primary,Matching disabled,64,137301,layered,uniform,Vertex-price routing,3,3,True,True,integer prices,0.249577544,finished,3,matching,0.011777102,True,False
+primary,Price bound disabled,64,137301,layered,uniform,Vertex-price routing,3,3,True,True,matching,0.011005683,finished,3,matching,0.011777102,True,False
+primary,Displacement disabled,64,137301,layered,uniform,Vertex-price routing,3,3,True,True,matching,0.012483428,finished,3,matching,0.011777102,True,False
+primary,Matching disabled,64,137303,layered,hotspot,Vertex-price routing,4,4,True,True,integer prices,0.219970077,finished,4,matching,0.012242776,True,False
+primary,Displacement disabled,64,137303,layered,hotspot,Vertex-price routing,4,4,True,True,matching,0.0107104,finished,4,matching,0.012242776,True,False
+primary,Price bound disabled,64,137303,layered,hotspot,Vertex-price routing,4,4,True,True,matching,0.011755337,finished,4,matching,0.012242776,True,False
+primary,Complete,64,137303,layered,hotspot,Vertex-price routing,4,4,True,True,matching,0.010872101,finished,4,matching,0.012242776,True,False
+primary,Complete,64,137303,grid,uniform,Vertex-price routing,5,5,True,True,average,0.014755475,finished,5,average,0.013988072,True,False
+primary,Matching disabled,64,137303,grid,uniform,Vertex-price routing,5,5,True,True,average,0.010864569,finished,5,average,0.013988072,True,False
+primary,Displacement disabled,64,137303,grid,uniform,Vertex-price routing,5,5,True,True,average,0.0516035,finished,5,average,0.013988072,True,False
+primary,Price bound disabled,64,137303,grid,uniform,Vertex-price routing,5,5,True,True,average,0.014279095,finished,5,average,0.013988072,True,False
+primary,Price bound disabled,144,137302,geometric,hotspot,Vertex-price routing,24,24,True,True,matching,0.022784698,finished,24,matching,0.022815017,True,False
+primary,Complete,144,137302,geometric,hotspot,Vertex-price routing,24,24,True,True,matching,0.021285873,finished,24,matching,0.022815017,True,False
+primary,Matching disabled,144,137302,geometric,hotspot,Vertex-price routing,24,24,True,True,integer prices,0.233309593,finished,24,matching,0.022815017,True,False
+primary,Displacement disabled,144,137302,geometric,hotspot,Vertex-price routing,24,24,True,True,matching,0.020620803,finished,24,matching,0.022815017,True,False
+primary,Displacement disabled,144,137300,grid,uniform,Vertex-price routing,9,8,False,False,average,1.91410239,finished,8,average,0.047566833,False,False
+primary,Complete,144,137300,grid,uniform,Vertex-price routing,8,8,True,True,average,0.04511382,finished,8,average,0.047566833,True,False
+primary,Matching disabled,144,137300,grid,uniform,Vertex-price routing,8,8,True,True,average,0.034359876,finished,8,average,0.047566833,True,False
+primary,Price bound disabled,144,137300,grid,uniform,Vertex-price routing,8,8,True,True,average,0.045874448,finished,8,average,0.047566833,True,False
+primary,Price bound disabled,144,137300,sparse,hotspot,Vertex-price routing,12,12,True,True,matching,0.027521356,finished,12,matching,0.028779874,True,False
+primary,Displacement disabled,144,137300,sparse,hotspot,Vertex-price routing,12,12,True,True,matching,0.046788572,finished,12,matching,0.028779874,True,False
+primary,Complete,144,137300,sparse,hotspot,Vertex-price routing,12,12,True,True,matching,0.027172918,finished,12,matching,0.028779874,True,False
+primary,Matching disabled,144,137300,sparse,hotspot,Vertex-price routing,12,12,True,True,integer prices,0.040248088,finished,12,matching,0.028779874,True,False
+primary,Matching disabled,144,137301,geometric,uniform,Vertex-price routing,30,30,True,True,integer prices,0.085844348,finished,30,matching,0.028810509,True,False
+primary,Complete,144,137301,geometric,uniform,Vertex-price routing,30,30,True,True,matching,0.03161962,finished,30,matching,0.028810509,True,False
+primary,Displacement disabled,144,137301,geometric,uniform,Vertex-price routing,30,30,True,True,matching,0.029419616,finished,30,matching,0.028810509,True,False
+primary,Price bound disabled,144,137301,geometric,uniform,Vertex-price routing,30,30,True,True,matching,0.028976668,finished,30,matching,0.028810509,True,False
+primary,Price bound disabled,144,137300,geometric,uniform,Vertex-price routing,13,13,True,False,infeasible capped MILP,0.79650139,finished,13,integer prices,0.270299505,True,True
+primary,Displacement disabled,144,137300,geometric,uniform,Vertex-price routing,13,13,True,True,integer prices,0.108496194,finished,13,integer prices,0.270299505,True,False
+primary,Matching disabled,144,137300,geometric,uniform,Vertex-price routing,13,13,True,True,integer prices,0.099011345,finished,13,integer prices,0.270299505,True,False
+primary,Complete,144,137300,geometric,uniform,Vertex-price routing,13,13,True,True,integer prices,0.275777924,finished,13,integer prices,0.270299505,True,False
+primary,Matching disabled,64,137300,sparse,uniform,Vertex-price routing,8,8,True,True,integer prices,0.189145415,finished,8,integer prices,0.192390451,True,False
+primary,Complete,64,137300,sparse,uniform,Vertex-price routing,8,8,True,True,integer prices,0.192948547,finished,8,integer prices,0.192390451,True,False
+primary,Displacement disabled,64,137300,sparse,uniform,Vertex-price routing,8,8,True,True,integer prices,0.023908221,finished,8,integer prices,0.192390451,True,False
+primary,Price bound disabled,64,137300,sparse,uniform,Vertex-price routing,8,8,True,False,infeasible capped MILP,0.565981617,finished,8,integer prices,0.192390451,True,True
+primary,Complete,64,137301,sparse,uniform,Vertex-price routing,7,7,True,True,matching,0.009491991,finished,7,matching,0.008763243,True,False
+primary,Price bound disabled,64,137301,sparse,uniform,Vertex-price routing,7,7,True,True,matching,0.008758131,finished,7,matching,0.008763243,True,False
+primary,Displacement disabled,64,137301,sparse,uniform,Vertex-price routing,7,7,True,True,matching,0.00872872,finished,7,matching,0.008763243,True,False
+primary,Matching disabled,64,137301,sparse,uniform,Vertex-price routing,7,7,True,True,integer prices,0.188740627,finished,7,matching,0.008763243,True,False
+primary,Price bound disabled,64,137303,layered,uniform,Vertex-price routing,3,3,True,True,matching,0.011183486,finished,3,matching,0.010361256,True,False
+primary,Matching disabled,64,137303,layered,uniform,Vertex-price routing,3,3,True,True,integer prices,0.262413317,finished,3,matching,0.010361256,True,False
+primary,Displacement disabled,64,137303,layered,uniform,Vertex-price routing,3,3,True,True,matching,0.012240586,finished,3,matching,0.010361256,True,False
+primary,Complete,64,137303,layered,uniform,Vertex-price routing,3,3,True,True,matching,0.011926528,finished,3,matching,0.010361256,True,False
+primary,Price bound disabled,64,137302,geometric,hotspot,Vertex-price routing,7,7,True,True,matching,0.009772808,finished,7,matching,0.009731876,True,False
+primary,Displacement disabled,64,137302,geometric,hotspot,Vertex-price routing,7,7,True,True,matching,0.010730867,finished,7,matching,0.009731876,True,False
+primary,Complete,64,137302,geometric,hotspot,Vertex-price routing,7,7,True,True,matching,0.011646174,finished,7,matching,0.009731876,True,False
+primary,Matching disabled,64,137302,geometric,hotspot,Vertex-price routing,7,7,True,True,integer prices,0.192118572,finished,7,matching,0.009731876,True,False
+primary,Complete,144,137301,grid,hotspot,Vertex-price routing,8,8,True,True,matching,0.831754498,finished,8,matching,0.854650873,True,False
+primary,Price bound disabled,144,137301,grid,hotspot,Vertex-price routing,8,8,True,True,matching,0.784481055,finished,8,matching,0.854650873,True,False
+primary,Displacement disabled,144,137301,grid,hotspot,Vertex-price routing,9,8,False,False,matching,2.0,cutoff,8,matching,0.854650873,False,False
+primary,Matching disabled,144,137301,grid,hotspot,Vertex-price routing,8,8,True,True,integer prices,0.802849391,finished,8,matching,0.854650873,True,False
+primary,Displacement disabled,144,137302,layered,hotspot,Vertex-price routing,6,6,True,True,matching,0.024685047,finished,6,matching,0.023805468,True,False
+primary,Matching disabled,144,137302,layered,hotspot,Vertex-price routing,6,6,True,True,integer prices,1.602628717,finished,6,matching,0.023805468,True,False
+primary,Complete,144,137302,layered,hotspot,Vertex-price routing,6,6,True,True,matching,0.026638589,finished,6,matching,0.023805468,True,False
+primary,Price bound disabled,144,137302,layered,hotspot,Vertex-price routing,6,6,True,True,matching,0.024685142,finished,6,matching,0.023805468,True,False
+primary,Price bound disabled,144,137301,grid,uniform,Vertex-price routing,8,8,True,True,matching,0.038077407,finished,8,matching,0.037902454,True,False
+primary,Matching disabled,144,137301,grid,uniform,Vertex-price routing,8,8,True,True,integer prices,0.535823227,finished,8,matching,0.037902454,True,False
+primary,Complete,144,137301,grid,uniform,Vertex-price routing,8,8,True,True,matching,0.038733512,finished,8,matching,0.037902454,True,False
+primary,Displacement disabled,144,137301,grid,uniform,Vertex-price routing,8,8,True,True,matching,0.59436459,finished,8,matching,0.037902454,True,False
+primary,Displacement disabled,144,137300,sparse,uniform,Vertex-price routing,16,16,True,True,matching,0.018412342,finished,16,matching,0.019616078,True,False
+primary,Complete,144,137300,sparse,uniform,Vertex-price routing,16,16,True,True,matching,0.018196136,finished,16,matching,0.019616078,True,False
+primary,Price bound disabled,144,137300,sparse,uniform,Vertex-price routing,16,16,True,True,matching,0.018188919,finished,16,matching,0.019616078,True,False
+primary,Matching disabled,144,137300,sparse,uniform,Vertex-price routing,16,16,True,True,integer prices,0.217586653,finished,16,matching,0.019616078,True,False
+primary,Complete,64,137300,layered,hotspot,Vertex-price routing,3,3,True,True,matching,0.010065553,finished,3,matching,0.011482539,True,False
+primary,Price bound disabled,64,137300,layered,hotspot,Vertex-price routing,3,3,True,True,matching,0.012308203,finished,3,matching,0.011482539,True,False
+primary,Matching disabled,64,137300,layered,hotspot,Vertex-price routing,3,3,True,True,integer prices,0.212491019,finished,3,matching,0.011482539,True,False
+primary,Displacement disabled,64,137300,layered,hotspot,Vertex-price routing,3,3,True,True,matching,0.011602603,finished,3,matching,0.011482539,True,False

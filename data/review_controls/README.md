@@ -1,0 +1,22 @@
+# Certificate-equipped controls and confirmation structure
+
+The original 64 confirmation workloads are reused in this follow-up comparison. The five methods ran together in a new session, once per workload, on logical CPU 0. The schedule in `protocol.json` fixes case order and method order, the two-second total deadline, the frozen study code and the input archive by hash. Worker startup and JIT warm-up on separate inputs precede the clock. Case preprocessing, routing, the capacity or price calculation, route validation and transmission to the supervisor are charged to it. The recorded wall-clock times are descriptive. Cases were already known from the earlier study when this comparison was designed.
+
+The per-demand LP-with-prices condition runs the existing LP rounding control, including its solver limit, early exit and four rounding attempts. After an optimal LP solve it extracts the marginal values of the vertex-capacity constraints, negates them, truncates negative prices at zero, and rounds after multiplying by one million. The same integer shortest-path sweep used in vertex-price routing evaluates the result. The witness and recomputed bound must reach the supervisor before the deadline. The greedy-with-matching condition runs ordinary greedy with local search, computes the usual capacitated matching bound on its incumbent, and discards the matching assignment. The method returns its original greedy paths.
+
+The plain and equipped LP controls attained the same peak on all 64 inputs. All 54 cases closed numerically by the plain LP control received an integer witness from its equipped counterpart. The two greedy conditions also produced identical peaks on all 64 inputs. Matching certified 37 of the 43 optimal greedy routings. In the same session, the full planner attained and certified all 64 optima. Its certificate sources were the rounded average in one case, a Hall set in 52, and integer prices in 11. All 320 runs delivered routes. The eight LP solver time-limit statuses for the price-equipped control occurred within the outer clock.
+
+## Replay and regenerate
+
+Run these commands from the repository root with the pinned dependencies installed and Python assertions enabled.
+
+```bash
+python diagnostics/certified_controls.py --out regenerated-controls
+python diagnostics/confirmation_structure.py --out regenerated-controls
+```
+
+The first command checks the frozen source and data hashes. It independently reconstructs the original optimum and verifies the returned routes, Hall witnesses and integer-price scores in `runs.jsonl.gz`. It writes two CSVs. `certification_runs.csv` contains method-level exact and reported lower bounds for all 320 histories, and `certification_summary.csv` reports route/proof counts and observed wall times. Independent validation of archived events occurs outside the clock. To collect a new timing session, supply a fresh directory and a logical CPU available to your process, for example `python diagnostics/certified_controls.py --cpu 0 --record my-records --out my-results`.
+
+The second command writes `structure_by_workload.csv`, `structure_by_group.csv` and `archived_times_by_group.csv`. The last table uses the **original** seven-method confirmation timings, with nearest-rank 75th and 95th percentiles. Eight workloads occur in each family-size group, so the nearest-rank 95th percentile there equals its maximum. Grouped type counts sum per-workload counts, retaining each instance's own vertex labels. An occurrence is an indexed block traversal. An ordered type is repeated if it appears at least twice within the workload. A reversal pair comprises two different ordered signatures that are each other's reverse and both occur. Each such pair saves one type when pooling. `qualifying_multilayer` counts workloads with both a multilayer block and the shared-entrance property.
+
+The layer bound is computed by exact integer max-flow tests. Its minimality is checked at the bound and at the preceding integer. Every optimal peak in this cohort was certified by a ceiling of a lower bound on the *fractional* optimum (average, Hall or independently verified prices). The integral routes supply the opposite bound. These two checks determine the rounded fractional optimum exactly in this cohort. A zero rounded gap permits a nonintegral unrounded fractional optimum. The per-workload rows identify which evidence supports the rounding argument.

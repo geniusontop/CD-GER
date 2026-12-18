@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering\scriptsize
+\caption{Two contrasting workloads at a two-second solver limit. Columns include the peak variable. Time in seconds includes building and solving the model. Peak is recomputed from the returned shortest paths. Bold marks column minima within each workload, including ties.}\label{tab:directexamples}
+\begin{tabular}{lrrrrr}\toprule
+Formulation & Columns & Rows & Nonzeros & Time (s) & Peak \\ \midrule
+\multicolumn{6}{l}{\emph{Grid, 256 vertices, 32 requests to one destination}} \\
+\textbf{Per-demand} & 5168 & 3103 & 15638 & 0.177 & \textbf{16} \\
+\textbf{Destination} & \textbf{467} & \textbf{503} & \textbf{1650} & \textbf{0.036} & \textbf{16} \\
+\textbf{Ordered block} & 5167 & 3102 & 15624 & 0.193 & \textbf{16} \\
+\textbf{Reversible block} & 5167 & 3102 & 15624 & 0.161 & \textbf{16} \\
+\midrule
+\multicolumn{6}{l}{\emph{Shared middle layers, 1,024 vertices, 672 requests}} \\
+Per-demand & 29569 & 15136 & 87040 & 2.218 & 112 \\
+\textbf{Destination} & 7057 & 4216 & 19504 & 0.608 & \textbf{84} \\
+\textbf{Ordered block} & 721 & 1394 & 2480 & \textbf{0.017} & \textbf{84} \\
+\textbf{Reversible block} & \textbf{697} & \textbf{1377} & \textbf{2424} & 0.022 & \textbf{84} \\
+\bottomrule\end{tabular}
+\end{table}

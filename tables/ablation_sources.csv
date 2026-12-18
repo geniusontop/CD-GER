@@ -1,0 +1,23 @@
+cohort,setting,source,count
+confirmation,Complete,average,1
+confirmation,Complete,integer prices,11
+confirmation,Complete,matching,52
+confirmation,Displacement disabled,average,1
+confirmation,Displacement disabled,integer prices,11
+confirmation,Displacement disabled,matching,52
+confirmation,Matching disabled,average,1
+confirmation,Matching disabled,integer prices,58
+confirmation,Price bound disabled,average,1
+confirmation,Price bound disabled,infeasible capped MILP,10
+confirmation,Price bound disabled,matching,52
+primary,Complete,average,2
+primary,Complete,integer prices,13
+primary,Complete,matching,49
+primary,Displacement disabled,average,1
+primary,Displacement disabled,integer prices,13
+primary,Displacement disabled,matching,48
+primary,Matching disabled,average,2
+primary,Matching disabled,integer prices,57
+primary,Price bound disabled,average,2
+primary,Price bound disabled,infeasible capped MILP,12
+primary,Price bound disabled,matching,49

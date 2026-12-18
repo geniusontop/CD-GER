@@ -1,0 +1,31 @@
+case,vertices,demands,seconds,matrix,lower,peak,exact_certificate,numerical_lower,known,elapsed_s,outcome,model_columns,solver_statuses
+all-pairs-36,36,1260,2,Ordered block,114,114,True,0,,0.708596696,finished,13733,0
+grid-900,900,2700,2,Destination,62,64,False,0,,2,cutoff,,
+sparse-512,512,1536,2,Destination,48,48,True,0,,0.252407207,finished,,
+sparse-1024,1024,3072,6,Destination,75,75,True,0,,0.540564268,finished,,
+all-pairs-64,64,4032,6,Destination,295,295,True,0,,2.197781579,finished,6945,0
+grid-900,900,2700,6,Destination,62,64,False,0,,6,cutoff,176811,
+sparse-512,512,1536,6,Destination,48,48,True,0,,0.258776094,finished,,
+gap-24,192,144,2,Destination,4,4,False,4,4,0.665201699,finished,193,0/2
+gap-24,192,144,2,Ordered block,4,4,False,4,4,0.647184237,finished,289,0/2
+overlap-8,104,32,2,Destination,2,2,True,0,2,0.191667966,finished,89,0
+reversed,56,64,6,Destination,32,32,True,0,32,0.011168826,finished,,
+grid-400,400,1200,6,Destination,40,41,False,0,,6,cutoff,35299,1
+gap-24,192,144,6,Destination,4,4,False,4,4,0.649825206,finished,193,0/2
+grid-400,400,1200,2,Destination,40,41,False,0,,2,cutoff,35299,1
+reversed,56,64,2,Destination,32,32,True,0,32,0.009353386,finished,,
+grid-400,400,1200,2,Reversible block,40,41,False,0,,2,cutoff,40394,1
+all-pairs-36,36,1260,6,Destination,114,114,True,0,,0.265777121,finished,2041,0
+gap-4,32,8,2,Destination,2,2,False,2,2,0.54292805,finished,33,0/2
+overlap-8,104,32,2,Ordered block,2,2,True,0,2,0.189116077,finished,129,0
+grid-400,400,1200,2,Ordered block,40,41,False,0,,2,cutoff,40411,1
+gap-4,32,8,6,Destination,2,2,False,2,2,0.538856442,finished,33,0/2
+sparse-512,512,1536,2,Ordered block,48,48,True,0,,0.263347174,finished,,
+overlap-8,104,32,6,Destination,2,2,True,0,2,0.188047618,finished,89,0
+sparse-512,512,1536,2,Reversible block,48,48,True,0,,0.264091794,finished,,
+all-pairs-36,36,1260,2,Destination,114,114,True,0,,0.235267192,finished,2041,0
+sparse-1024,1024,3072,2,Destination,75,75,True,0,,0.53864572,finished,,
+gap-24,192,144,2,Reversible block,4,4,False,4,4,0.650979759,finished,289,0/2
+all-pairs-64,64,4032,2,Destination,294,295,False,0,,2,cutoff,6945,1
+all-pairs-36,36,1260,2,Reversible block,114,114,True,0,,0.320208457,finished,6933,0
+overlap-8,104,32,2,Reversible block,2,2,True,0,2,0.194299485,finished,129,0

@@ -1,0 +1,16 @@
+cohort,method,source,count
+confirmation,Destination MILP,integer solver,49
+confirmation,LP + rounding,optimal LP,54
+confirmation,Raw MILP,integer solver,51
+confirmation,Vertex-price routing,average,1
+confirmation,Vertex-price routing,integer prices,11
+confirmation,Vertex-price routing,matching,52
+primary,Destination MILP,average,1
+primary,Destination MILP,integer solver,48
+primary,LP + rounding,average,1
+primary,LP + rounding,optimal LP,51
+primary,Raw MILP,average,1
+primary,Raw MILP,integer solver,50
+primary,Vertex-price routing,average,2
+primary,Vertex-price routing,integer prices,13
+primary,Vertex-price routing,matching,49

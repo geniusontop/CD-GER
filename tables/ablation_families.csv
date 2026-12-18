@@ -1,0 +1,33 @@
+cohort,setting,topology,cases,optimal_routes,own_exact,own_numerical_only
+confirmation,Complete,geometric,16,16,16,0
+confirmation,Complete,grid,16,16,16,0
+confirmation,Complete,layered,16,16,16,0
+confirmation,Complete,sparse,16,16,16,0
+confirmation,Displacement disabled,geometric,16,16,16,0
+confirmation,Displacement disabled,grid,16,16,16,0
+confirmation,Displacement disabled,layered,16,16,16,0
+confirmation,Displacement disabled,sparse,16,16,16,0
+confirmation,Matching disabled,geometric,16,16,16,0
+confirmation,Matching disabled,grid,16,16,16,0
+confirmation,Matching disabled,layered,16,16,11,0
+confirmation,Matching disabled,sparse,16,16,16,0
+confirmation,Price bound disabled,geometric,16,16,12,4
+confirmation,Price bound disabled,grid,16,16,11,4
+confirmation,Price bound disabled,layered,16,16,16,0
+confirmation,Price bound disabled,sparse,16,16,14,2
+primary,Complete,geometric,16,16,16,0
+primary,Complete,grid,16,16,16,0
+primary,Complete,layered,16,16,16,0
+primary,Complete,sparse,16,16,16,0
+primary,Displacement disabled,geometric,16,16,16,0
+primary,Displacement disabled,grid,16,14,14,0
+primary,Displacement disabled,layered,16,16,16,0
+primary,Displacement disabled,sparse,16,16,16,0
+primary,Matching disabled,geometric,16,16,16,0
+primary,Matching disabled,grid,16,16,16,0
+primary,Matching disabled,layered,16,16,11,0
+primary,Matching disabled,sparse,16,16,16,0
+primary,Price bound disabled,geometric,16,16,9,7
+primary,Price bound disabled,grid,16,16,13,2
+primary,Price bound disabled,layered,16,16,16,0
+primary,Price bound disabled,sparse,16,16,13,3

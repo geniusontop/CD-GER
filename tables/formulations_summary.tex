@@ -1,0 +1,11 @@
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{5pt}
+\caption{Direct formulation comparison on 14 workloads with a two-second solver limit. Feasible counts independently checked incumbents. Optimal counts runs with both such an incumbent and optimal solver status. Times are medians in milliseconds. Total includes input construction, preprocessing, assembly, solution and route checking. Bold indicates the highest counts and lowest displayed times, including ties.}\label{tab:directsummary}
+\begin{tabular}{lrrrrr}\toprule
+Formulation & Feasible & Optimal & Build & Solve & Total \\ \midrule
+\textbf{Per-demand} & \textbf{14} & 11 & 9.7 & 252.1 & 385.4 \\
+\textbf{Destination} & \textbf{14} & \textbf{13} & 4.5 & \textbf{101.2} & \textbf{158.8} \\
+\textbf{Ordered block} & \textbf{14} & 12 & 4.0 & 110.0 & 295.3 \\
+\textbf{Reversible block} & \textbf{14} & 12 & \textbf{3.9} & 160.1 & 275.3 \\
+\bottomrule\end{tabular}
+\end{table}

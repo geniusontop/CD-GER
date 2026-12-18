@@ -1,0 +1,175 @@
+{
+  "cpu": 2,
+  "schedule": [
+    [
+      "all-pairs-36",
+      2,
+      "Ordered block"
+    ],
+    [
+      "grid-900",
+      2,
+      "Destination"
+    ],
+    [
+      "sparse-512",
+      2,
+      "Destination"
+    ],
+    [
+      "sparse-1024",
+      6,
+      "Destination"
+    ],
+    [
+      "all-pairs-64",
+      6,
+      "Destination"
+    ],
+    [
+      "grid-900",
+      6,
+      "Destination"
+    ],
+    [
+      "sparse-512",
+      6,
+      "Destination"
+    ],
+    [
+      "gap-24",
+      2,
+      "Destination"
+    ],
+    [
+      "gap-24",
+      2,
+      "Ordered block"
+    ],
+    [
+      "overlap-8",
+      2,
+      "Destination"
+    ],
+    [
+      "reversed",
+      6,
+      "Destination"
+    ],
+    [
+      "grid-400",
+      6,
+      "Destination"
+    ],
+    [
+      "gap-24",
+      6,
+      "Destination"
+    ],
+    [
+      "grid-400",
+      2,
+      "Destination"
+    ],
+    [
+      "reversed",
+      2,
+      "Destination"
+    ],
+    [
+      "grid-400",
+      2,
+      "Reversible block"
+    ],
+    [
+      "all-pairs-36",
+      6,
+      "Destination"
+    ],
+    [
+      "gap-4",
+      2,
+      "Destination"
+    ],
+    [
+      "overlap-8",
+      2,
+      "Ordered block"
+    ],
+    [
+      "grid-400",
+      2,
+      "Ordered block"
+    ],
+    [
+      "gap-4",
+      6,
+      "Destination"
+    ],
+    [
+      "sparse-512",
+      2,
+      "Ordered block"
+    ],
+    [
+      "overlap-8",
+      6,
+      "Destination"
+    ],
+    [
+      "sparse-512",
+      2,
+      "Reversible block"
+    ],
+    [
+      "all-pairs-36",
+      2,
+      "Destination"
+    ],
+    [
+      "sparse-1024",
+      2,
+      "Destination"
+    ],
+    [
+      "gap-24",
+      2,
+      "Reversible block"
+    ],
+    [
+      "all-pairs-64",
+      2,
+      "Destination"
+    ],
+    [
+      "all-pairs-36",
+      2,
+      "Reversible block"
+    ],
+    [
+      "overlap-8",
+      2,
+      "Reversible block"
+    ]
+  ],
+  "sources": {
+    "diagnostics/stress_routing.py": "4f32d93de362aecbe3f8ad0ea6875dd8395100abcba0bbc00e66f82d1e1448b2",
+    "diagnostics/stress_cases.py": "101461cfc4883a21ed3f702fad957223c73483d9a040af474385dc7a1c15295c",
+    "diagnostics/scale.py": "4990d9ac9dd76cd7a13592822c4fed92844962b42ada54a46f1dd2b77346569e",
+    "diagnostics/formulations.py": "81cda984e9c62c08a0c3831c67f7f983334f491334561ae675dce82d182a57b7",
+    "verify_structure.py": "d4de4b6e1185b7f2db3efe8b8085e3216bbcb3974191c7273c101592dcb82eb5",
+    "vertex_forwarding/__init__.py": "ac370cef419a63dc8f62d67e85261c2ae38b1f0f597d4488fce4ebddc74978e0",
+    "vertex_forwarding/audit.py": "f2b84abc28f72f9cfe6f65975bd6613af1468bc84cb7dd26e2b80268e531513f",
+    "vertex_forwarding/core.py": "d15b85dba15de1c0b9f9fd5b826aeb254ec3772562bf083367a5753a1639a102",
+    "vertex_forwarding/formulations.py": "fe3faebc0e802a4a745ca857164a59ca258a5f2116ec1483c0814ea9fb9dac25",
+    "vertex_forwarding/planner.py": "24ee4ddb45513d09fe3b2069b0790402661dd1db930cca9ed2033cf6bc3109c9",
+    "vertex_forwarding/prices.py": "93e40d643845e7227ebdf303f443ba3627264a3b7593ebce0d2f7b3702aa9872",
+    "vertex_forwarding/residual.py": "df77c1cde30ff1aa5f25e753a6be74102c35d50d2e1605b24881c1608274cf86",
+    "vertex_forwarding/runtime.py": "9fd2451f585f57c5057402082259394552c872009ceec4d73d2ac53df4c9b981",
+    "vertex_forwarding/search.py": "d36dff79dce7309d59139d8bb921dfebadf57c1476e484d5de07e379fdff52e2"
+  },
+  "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "networkx": "3.4.2"
+}

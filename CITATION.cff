@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite this software and the accompanying manuscript, Exact aggregation and load-vector characterizations for shortest-path vertex forwarding."
+title: "Vertex-price routing for shortest paths with minimum peak vertex congestion"
+type: software
+authors:
+  - family-names: Butt
+    given-names: Bilal Abid
+    affiliation: National Centre for Physics
+license: MIT
+version: "1.0"
+repository-code: "https://github.com/geniusontop/vertex-price-routing"
+url: "https://github.com/geniusontop/vertex-price-routing/tree/vertex-price-routing-v1.0"

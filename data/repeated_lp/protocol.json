@@ -1,0 +1,2716 @@
+{
+  "cpu": 0,
+  "seconds": 2.0,
+  "repeats": 3,
+  "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+  "scipy": "1.15.3",
+  "networkx": "3.4.2",
+  "numpy": "2.2.6",
+  "numba": "0.65.1",
+  "sources": {
+    "confirm.py": "0ba34427d45fd43104088a786f9f33c38e41151f87761b701affecb9ac175bd3",
+    "vertex_forwarding/formulations.py": "fe3faebc0e802a4a745ca857164a59ca258a5f2116ec1483c0814ea9fb9dac25",
+    "vertex_forwarding/__init__.py": "ac370cef419a63dc8f62d67e85261c2ae38b1f0f597d4488fce4ebddc74978e0",
+    "vertex_forwarding/audit.py": "f2b84abc28f72f9cfe6f65975bd6613af1468bc84cb7dd26e2b80268e531513f",
+    "vertex_forwarding/core.py": "d15b85dba15de1c0b9f9fd5b826aeb254ec3772562bf083367a5753a1639a102",
+    "vertex_forwarding/prices.py": "93e40d643845e7227ebdf303f443ba3627264a3b7593ebce0d2f7b3702aa9872",
+    "vertex_forwarding/planner.py": "24ee4ddb45513d09fe3b2069b0790402661dd1db930cca9ed2033cf6bc3109c9",
+    "vertex_forwarding/runtime.py": "9fd2451f585f57c5057402082259394552c872009ceec4d73d2ac53df4c9b981",
+    "vertex_forwarding/residual.py": "df77c1cde30ff1aa5f25e753a6be74102c35d50d2e1605b24881c1608274cf86",
+    "vertex_forwarding/search.py": "d36dff79dce7309d59139d8bb921dfebadf57c1476e484d5de07e379fdff52e2",
+    "diagnostics/destination_lp.py": "4085c12df82ea5059b728a6fab6649166cbc27b2a6c5735d60eaa9577f8cbe18",
+    "diagnostics/certified_controls.py": "72750caf89cf040aec60a8b813f72173d55d9a7980c4bfe98e6a801fc01a2a10",
+    "data/confirmation.jsonl.gz": "788559fe37e4597b2d06605df9c046a21847f22cedcd70da2491b342455d4812"
+  },
+  "schedule": [
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193343,
+        "nodes": 64,
+        "topology": "layered",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193343,
+        "nodes": 64,
+        "topology": "geometric",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193343,
+        "nodes": 144,
+        "topology": "geometric",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193341,
+        "nodes": 64,
+        "topology": "sparse",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193342,
+        "nodes": 64,
+        "topology": "geometric",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193341,
+        "nodes": 64,
+        "topology": "layered",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193343,
+        "nodes": 64,
+        "topology": "grid",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193342,
+        "nodes": 144,
+        "topology": "grid",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193340,
+        "nodes": 144,
+        "topology": "layered",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193343,
+        "nodes": 64,
+        "topology": "geometric",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193342,
+        "nodes": 64,
+        "topology": "geometric",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193340,
+        "nodes": 144,
+        "topology": "grid",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193343,
+        "nodes": 144,
+        "topology": "layered",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193343,
+        "nodes": 144,
+        "topology": "grid",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193341,
+        "nodes": 144,
+        "topology": "layered",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193341,
+        "nodes": 64,
+        "topology": "sparse",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193343,
+        "nodes": 64,
+        "topology": "sparse",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193342,
+        "nodes": 144,
+        "topology": "geometric",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193342,
+        "nodes": 64,
+        "topology": "grid",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193342,
+        "nodes": 144,
+        "topology": "layered",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193341,
+        "nodes": 64,
+        "topology": "grid",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193340,
+        "nodes": 64,
+        "topology": "layered",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193343,
+        "nodes": 144,
+        "topology": "geometric",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193341,
+        "nodes": 144,
+        "topology": "grid",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193341,
+        "nodes": 144,
+        "topology": "sparse",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193342,
+        "nodes": 144,
+        "topology": "layered",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193342,
+        "nodes": 144,
+        "topology": "geometric",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193340,
+        "nodes": 64,
+        "topology": "grid",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193343,
+        "nodes": 144,
+        "topology": "grid",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193342,
+        "nodes": 64,
+        "topology": "sparse",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193340,
+        "nodes": 144,
+        "topology": "sparse",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193343,
+        "nodes": 144,
+        "topology": "sparse",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193341,
+        "nodes": 144,
+        "topology": "grid",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193340,
+        "nodes": 64,
+        "topology": "geometric",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193343,
+        "nodes": 64,
+        "topology": "sparse",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193340,
+        "nodes": 144,
+        "topology": "geometric",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193341,
+        "nodes": 64,
+        "topology": "geometric",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193342,
+        "nodes": 144,
+        "topology": "sparse",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193340,
+        "nodes": 64,
+        "topology": "layered",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193342,
+        "nodes": 64,
+        "topology": "grid",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193340,
+        "nodes": 64,
+        "topology": "grid",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193340,
+        "nodes": 64,
+        "topology": "sparse",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193340,
+        "nodes": 64,
+        "topology": "geometric",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193343,
+        "nodes": 144,
+        "topology": "sparse",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193343,
+        "nodes": 144,
+        "topology": "layered",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193342,
+        "nodes": 64,
+        "topology": "layered",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193342,
+        "nodes": 64,
+        "topology": "sparse",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193341,
+        "nodes": 144,
+        "topology": "layered",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193343,
+        "nodes": 64,
+        "topology": "layered",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193340,
+        "nodes": 64,
+        "topology": "sparse",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193343,
+        "nodes": 64,
+        "topology": "grid",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193342,
+        "nodes": 144,
+        "topology": "sparse",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193340,
+        "nodes": 144,
+        "topology": "layered",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193341,
+        "nodes": 64,
+        "topology": "geometric",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193340,
+        "nodes": 144,
+        "topology": "sparse",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193341,
+        "nodes": 64,
+        "topology": "grid",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193342,
+        "nodes": 64,
+        "topology": "layered",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193341,
+        "nodes": 64,
+        "topology": "layered",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193340,
+        "nodes": 144,
+        "topology": "geometric",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193341,
+        "nodes": 144,
+        "topology": "geometric",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193340,
+        "nodes": 144,
+        "topology": "grid",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193342,
+        "nodes": 144,
+        "topology": "grid",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193341,
+        "nodes": 144,
+        "topology": "geometric",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 1,
+      "workload": {
+        "seed": 193341,
+        "nodes": 144,
+        "topology": "sparse",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193341,
+        "nodes": 64,
+        "topology": "grid",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193342,
+        "nodes": 64,
+        "topology": "geometric",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193342,
+        "nodes": 64,
+        "topology": "sparse",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193340,
+        "nodes": 144,
+        "topology": "grid",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193343,
+        "nodes": 144,
+        "topology": "geometric",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193340,
+        "nodes": 64,
+        "topology": "layered",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193342,
+        "nodes": 144,
+        "topology": "grid",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193341,
+        "nodes": 144,
+        "topology": "grid",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193343,
+        "nodes": 144,
+        "topology": "sparse",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193341,
+        "nodes": 144,
+        "topology": "layered",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193343,
+        "nodes": 64,
+        "topology": "geometric",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193343,
+        "nodes": 64,
+        "topology": "sparse",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193340,
+        "nodes": 144,
+        "topology": "layered",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193341,
+        "nodes": 144,
+        "topology": "geometric",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193341,
+        "nodes": 144,
+        "topology": "sparse",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193340,
+        "nodes": 144,
+        "topology": "geometric",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193342,
+        "nodes": 64,
+        "topology": "layered",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193341,
+        "nodes": 144,
+        "topology": "grid",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193341,
+        "nodes": 64,
+        "topology": "layered",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193342,
+        "nodes": 144,
+        "topology": "geometric",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193343,
+        "nodes": 64,
+        "topology": "grid",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193342,
+        "nodes": 144,
+        "topology": "geometric",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193343,
+        "nodes": 144,
+        "topology": "geometric",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193340,
+        "nodes": 64,
+        "topology": "sparse",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193343,
+        "nodes": 144,
+        "topology": "grid",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193342,
+        "nodes": 144,
+        "topology": "layered",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193340,
+        "nodes": 64,
+        "topology": "geometric",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193340,
+        "nodes": 64,
+        "topology": "grid",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193343,
+        "nodes": 64,
+        "topology": "layered",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193340,
+        "nodes": 64,
+        "topology": "layered",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193342,
+        "nodes": 144,
+        "topology": "layered",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193340,
+        "nodes": 144,
+        "topology": "geometric",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193342,
+        "nodes": 64,
+        "topology": "grid",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193340,
+        "nodes": 64,
+        "topology": "grid",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193341,
+        "nodes": 64,
+        "topology": "sparse",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193340,
+        "nodes": 64,
+        "topology": "sparse",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193341,
+        "nodes": 64,
+        "topology": "geometric",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193342,
+        "nodes": 144,
+        "topology": "grid",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193341,
+        "nodes": 144,
+        "topology": "layered",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193342,
+        "nodes": 64,
+        "topology": "layered",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193343,
+        "nodes": 144,
+        "topology": "grid",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193340,
+        "nodes": 144,
+        "topology": "sparse",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193340,
+        "nodes": 144,
+        "topology": "sparse",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193341,
+        "nodes": 144,
+        "topology": "sparse",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193343,
+        "nodes": 64,
+        "topology": "sparse",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193342,
+        "nodes": 144,
+        "topology": "sparse",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193341,
+        "nodes": 64,
+        "topology": "layered",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193343,
+        "nodes": 144,
+        "topology": "layered",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193342,
+        "nodes": 64,
+        "topology": "grid",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193343,
+        "nodes": 64,
+        "topology": "layered",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193341,
+        "nodes": 144,
+        "topology": "geometric",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193340,
+        "nodes": 64,
+        "topology": "geometric",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193343,
+        "nodes": 64,
+        "topology": "geometric",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193343,
+        "nodes": 144,
+        "topology": "layered",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193340,
+        "nodes": 144,
+        "topology": "layered",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193343,
+        "nodes": 144,
+        "topology": "sparse",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193342,
+        "nodes": 64,
+        "topology": "geometric",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193341,
+        "nodes": 64,
+        "topology": "grid",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193341,
+        "nodes": 64,
+        "topology": "geometric",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193343,
+        "nodes": 64,
+        "topology": "grid",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193342,
+        "nodes": 144,
+        "topology": "sparse",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193340,
+        "nodes": 144,
+        "topology": "grid",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193341,
+        "nodes": 64,
+        "topology": "sparse",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 2,
+      "workload": {
+        "seed": 193342,
+        "nodes": 64,
+        "topology": "sparse",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193343,
+        "nodes": 144,
+        "topology": "grid",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193340,
+        "nodes": 64,
+        "topology": "grid",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193343,
+        "nodes": 144,
+        "topology": "layered",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193343,
+        "nodes": 144,
+        "topology": "sparse",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193343,
+        "nodes": 64,
+        "topology": "layered",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193342,
+        "nodes": 64,
+        "topology": "geometric",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193342,
+        "nodes": 144,
+        "topology": "layered",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193343,
+        "nodes": 64,
+        "topology": "sparse",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193340,
+        "nodes": 144,
+        "topology": "grid",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193342,
+        "nodes": 64,
+        "topology": "sparse",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193340,
+        "nodes": 64,
+        "topology": "geometric",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193342,
+        "nodes": 144,
+        "topology": "grid",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193341,
+        "nodes": 144,
+        "topology": "grid",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193342,
+        "nodes": 144,
+        "topology": "geometric",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193342,
+        "nodes": 64,
+        "topology": "layered",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193340,
+        "nodes": 144,
+        "topology": "grid",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193340,
+        "nodes": 64,
+        "topology": "geometric",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193343,
+        "nodes": 64,
+        "topology": "grid",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193342,
+        "nodes": 64,
+        "topology": "sparse",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193343,
+        "nodes": 64,
+        "topology": "geometric",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193341,
+        "nodes": 64,
+        "topology": "grid",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193343,
+        "nodes": 64,
+        "topology": "grid",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193342,
+        "nodes": 64,
+        "topology": "grid",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193342,
+        "nodes": 64,
+        "topology": "grid",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193342,
+        "nodes": 64,
+        "topology": "layered",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193340,
+        "nodes": 64,
+        "topology": "layered",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193343,
+        "nodes": 64,
+        "topology": "geometric",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193340,
+        "nodes": 64,
+        "topology": "layered",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193341,
+        "nodes": 144,
+        "topology": "layered",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193343,
+        "nodes": 64,
+        "topology": "layered",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193341,
+        "nodes": 64,
+        "topology": "geometric",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193341,
+        "nodes": 64,
+        "topology": "sparse",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193340,
+        "nodes": 144,
+        "topology": "layered",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193341,
+        "nodes": 64,
+        "topology": "layered",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193341,
+        "nodes": 64,
+        "topology": "geometric",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193340,
+        "nodes": 144,
+        "topology": "layered",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193340,
+        "nodes": 144,
+        "topology": "geometric",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193340,
+        "nodes": 144,
+        "topology": "geometric",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193343,
+        "nodes": 144,
+        "topology": "grid",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193342,
+        "nodes": 144,
+        "topology": "layered",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193342,
+        "nodes": 64,
+        "topology": "geometric",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193343,
+        "nodes": 64,
+        "topology": "sparse",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193341,
+        "nodes": 64,
+        "topology": "sparse",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193340,
+        "nodes": 64,
+        "topology": "grid",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193340,
+        "nodes": 64,
+        "topology": "sparse",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193343,
+        "nodes": 144,
+        "topology": "geometric",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193341,
+        "nodes": 144,
+        "topology": "geometric",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193341,
+        "nodes": 144,
+        "topology": "layered",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193342,
+        "nodes": 144,
+        "topology": "geometric",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193340,
+        "nodes": 64,
+        "topology": "sparse",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193343,
+        "nodes": 144,
+        "topology": "layered",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193343,
+        "nodes": 144,
+        "topology": "sparse",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193341,
+        "nodes": 144,
+        "topology": "sparse",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193341,
+        "nodes": 64,
+        "topology": "layered",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices",
+        "Vertex-price routing"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193340,
+        "nodes": 144,
+        "topology": "sparse",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193341,
+        "nodes": 64,
+        "topology": "grid",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193343,
+        "nodes": 144,
+        "topology": "geometric",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193341,
+        "nodes": 144,
+        "topology": "sparse",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "LP rounding with integer prices",
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193341,
+        "nodes": 144,
+        "topology": "grid",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193341,
+        "nodes": 144,
+        "topology": "geometric",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193342,
+        "nodes": 144,
+        "topology": "sparse",
+        "traffic": "hotspot"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193342,
+        "nodes": 144,
+        "topology": "grid",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Destination LP rounding with integer prices",
+        "Vertex-price routing",
+        "LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193342,
+        "nodes": 144,
+        "topology": "sparse",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "LP rounding with integer prices",
+        "Destination LP rounding with integer prices"
+      ]
+    },
+    {
+      "repeat": 3,
+      "workload": {
+        "seed": 193340,
+        "nodes": 144,
+        "topology": "sparse",
+        "traffic": "uniform"
+      },
+      "methods": [
+        "Vertex-price routing",
+        "Destination LP rounding with integer prices",
+        "LP rounding with integer prices"
+      ]
+    }
+  ]
+}

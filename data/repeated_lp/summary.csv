@@ -1,0 +1,4 @@
+method,trials,optimal,exact,numerical_only,cutoff,optimal_every_repeat,exact_every_repeat,median_of_case_medians_s,q25_s,q75_s,p95_s,median_within_case_range_s
+Vertex-price routing,192,192,192,0,0,64,64,0.021643762,0.010612001,0.031825186,0.225244393,0.0025747895000000007
+LP rounding with integer prices,192,186,162,0,1,62,54,0.069307617,0.031411211,0.340686462,1.958563996,0.00453514699999991
+Destination LP rounding with integer prices,192,183,167,0,0,61,55,0.0611949575,0.034445982,0.120785815,1.941640854,0.005327085000000016

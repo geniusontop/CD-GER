@@ -1,0 +1,5 @@
+n,requests,distinct_pairs,multiplicity,budget_s,first_route_s,peak,lower,certified,outcome
+512,2560,512,5,2,0.288615191,77,75,False,cutoff
+512,2560,512,5,10,0.301906109,77,75,False,cutoff
+1024,2048,1024,2,2,0.571409255,45,44,False,cutoff
+1024,2048,1024,2,10,0.654727946,45,44,False,cutoff

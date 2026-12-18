@@ -1,0 +1,21 @@
+# Shared entrances beyond one-layer blocks
+
+The coverage study enumerates every set of **two distinct unordered terminal pairs** on each graph. Each pair requests one unit. Within a request, reversing the terminals preserves all undirected vertex loads and its canonical block signatures. Writing pairs in ascending vertex order counts each of these workloads once. The older census on graphs of orders 2–5 used multisets of directed pairs and has a different denominator.
+
+The graph inputs are all 112 connected six-vertex and 853 connected seven-vertex NetworkX atlas graphs, plus three unweighted recorded topologies distributed with NetworkX 3.4.2. These are Zachary's karate club (34 vertices, 78 edges), the Davis–Gardner–Gardner affiliation network (32 vertices, 89 edges), and the Florentine families network (15 vertices, 20 edges). On these last three graphs the edges come from published data and the two-request workloads are generated. Vertex labels are relabeled in sorted order. Node attributes and edge weights play no role in hop distance. NetworkX documents the original sources in its [social network collection](https://networkx.org/documentation/stable/_modules/networkx/generators/social.html).
+
+[Coverage counts](coverage.csv) distinguish repeated multilayer signatures across the two distinct requests from the shared-entrance condition on *distinct* canonical types. A workload in `qualifies_shared_multilayer` satisfies the condition and has a multilayer type sharing a physical vertex with another type. In `qualifies_two_shared_multilayers`, both sharing types have at least two layers. For the three recorded topologies, 4,518 of 285,300 workloads meet this latter test. Across the same workloads there are 1,116 instances of the separate event that the two requests contain the same multilayer type.
+
+[Witness cases](exact_checks.csv) check fractional and integer optima in two strata. The first stratum has two distinct overlapping multilayer types. The second has a qualifying multilayer type sharing with a one-layer type and no pair in the first stratum. Within each graph collection and each nonempty stratum, choose up to eight pair lists with the smallest SHA-256 of the graph identifier and ordered list of terminal pairs. Each of the 58 selected pair lists is checked with multiplicities (1,1) and (3,2). These 116 checks illustrate the cases encountered in the census. The selected cases do not estimate average runtime.
+
+For each witness case, rational bisection of the split-network capacities gives a candidate exact fractional optimum. A cut just below that value supplies a candidate binary price set. The program independently enumerates the original shortest paths of both requests, verifies the price sum exactly, and decomposes an integer-scaled flow into full paths whose fractional loads attain the value. It separately reconstructs an integral routing at its ceiling. The same rational-capacity calculation on the independent one-layer relaxation gives its fractional peak and the matching bound after rounding. Four of the 116 checked workloads, all on the Davis graph, had a strictly smaller fractional layer peak. The matching bound equaled the integer optimum in all 116. The CSV records both pairs of exact values and the unit-price witness vertices for the full routing problem.
+
+[Recognition checks](recognition.csv) compare the predecessor-set criterion with direct interval enumeration for each root of every connected atlas graph of orders 2–7. The tests agree on all 6,780 rooted graphs, and 870 of the 995 graphs have complete interfaces for every root. The script also constructs the two private-terminal examples in the manuscript. Direct shortest-path enumeration verifies the equal 0–1 visit profiles of the first pair of block types. For the second example, enumerating all subsets gives maximum forced-block density 2/3, while a rational routing attains the average-load lower bound 3/4.
+
+From the release root, the following command regenerates the counts and exact witnesses in memory and compares them with all three CSVs.
+
+```sh
+python diagnostics/entrance_study.py
+```
+
+Use `python diagnostics/entrance_study.py --out regenerated-entrances` to write a separate copy of the results.

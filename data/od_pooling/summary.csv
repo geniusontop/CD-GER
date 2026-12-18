@@ -1,0 +1,7 @@
+case,vertices,edges,requests,directed_pairs,unordered_pairs,shared_types,shared_multilayer_types,Per-demand columns,Directed OD columns,Unordered OD columns,Destination columns,Ordered block columns,Reversible block columns,Directed OD solver status,Directed OD returned peak,Unordered OD solver status,Unordered OD returned peak
+common-sink,256,480,32,32,32,0,0,5168,5168,5168,467,5167,5167,0,16,0,16
+shared-1024,1024,6056,672,168,168,1,1,29569,7393,7393,7057,721,697,0,84,0,84
+reversed,56,86,64,16,16,1,1,1665,417,417,385,53,27,0,32,0,32
+all-pairs-36,36,60,1260,1260,630,32,0,14425,14425,7213,2041,13733,6933,1,115,0,114
+air-single,745,4618,745,745,745,161,13,11383,11383,11383,9131,7933,7651,0,266,0,266
+air-return,745,4618,1490,1490,745,161,13,22765,22765,11383,17414,13922,7651,0,532,0,532

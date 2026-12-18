@@ -1,0 +1,88 @@
+{
+  "sources": {
+    "diagnostics/od_pooling.py": "6a04820f5d70cb6f75316e7699d629f84bbc66aa6655863e63f72cb4a05d93d3",
+    "diagnostics/stress_formulations.py": "cb558f5eda0f9ebd9d297d8ddf38d0a9fba1e14f7c4ae8faaa870a3d9b30106a",
+    "diagnostics/formulations.py": "81cda984e9c62c08a0c3831c67f7f983334f491334561ae675dce82d182a57b7",
+    "diagnostics/stress_cases.py": "101461cfc4883a21ed3f702fad957223c73483d9a040af474385dc7a1c15295c",
+    "vertex_forwarding/formulations.py": "fe3faebc0e802a4a745ca857164a59ca258a5f2116ec1483c0814ea9fb9dac25",
+    "vertex_forwarding/core.py": "d15b85dba15de1c0b9f9fd5b826aeb254ec3772562bf083367a5753a1639a102",
+    "vertex_forwarding/runtime.py": "9fd2451f585f57c5057402082259394552c872009ceec4d73d2ac53df4c9b981",
+    "verify_structure.py": "d4de4b6e1185b7f2db3efe8b8085e3216bbcb3974191c7273c101592dcb82eb5",
+    "data/od_pooling/us_airports_dec2010.csv": "192697a4a2bd491790d1e2fb289c24a7d769b4e635b836a6778c228241b6cd4d"
+  },
+  "schedule": [
+    [
+      "shared-1024",
+      [
+        "Directed OD",
+        "Unordered OD",
+        "Ordered block",
+        "Reversible block",
+        "Destination",
+        "Per-demand"
+      ]
+    ],
+    [
+      "air-single",
+      [
+        "Reversible block",
+        "Unordered OD",
+        "Per-demand",
+        "Directed OD",
+        "Destination",
+        "Ordered block"
+      ]
+    ],
+    [
+      "common-sink",
+      [
+        "Destination",
+        "Unordered OD",
+        "Directed OD",
+        "Reversible block",
+        "Ordered block",
+        "Per-demand"
+      ]
+    ],
+    [
+      "air-return",
+      [
+        "Destination",
+        "Ordered block",
+        "Unordered OD",
+        "Reversible block",
+        "Directed OD",
+        "Per-demand"
+      ]
+    ],
+    [
+      "all-pairs-36",
+      [
+        "Directed OD",
+        "Ordered block",
+        "Reversible block",
+        "Destination",
+        "Unordered OD",
+        "Per-demand"
+      ]
+    ],
+    [
+      "reversed",
+      [
+        "Ordered block",
+        "Per-demand",
+        "Destination",
+        "Reversible block",
+        "Unordered OD",
+        "Directed OD"
+      ]
+    ]
+  ],
+  "solver_seconds": 2.0,
+  "cpu": 2,
+  "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "scipy": "1.15.3",
+  "numpy": "2.2.6",
+  "networkx": "3.4.2",
+  "air_seed": 731419
+}

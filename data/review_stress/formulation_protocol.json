@@ -1,0 +1,277 @@
+{
+  "order": [
+    [
+      "overlap-8",
+      "Destination",
+      "LP"
+    ],
+    [
+      "gap-24",
+      "Ordered block",
+      "Capped integer"
+    ],
+    [
+      "overlap-8",
+      "Ordered block",
+      "LP"
+    ],
+    [
+      "gap-24",
+      "Ordered block",
+      "LP"
+    ],
+    [
+      "reversed",
+      "Ordered block",
+      "Capped integer"
+    ],
+    [
+      "gap-24",
+      "Destination",
+      "Capped integer"
+    ],
+    [
+      "reversed",
+      "Per-demand",
+      "Capped integer"
+    ],
+    [
+      "common-sink",
+      "Destination",
+      "LP"
+    ],
+    [
+      "shared-1024",
+      "Per-demand",
+      "LP"
+    ],
+    [
+      "overlap-8",
+      "Directed OD",
+      "LP"
+    ],
+    [
+      "shared-1024",
+      "Reversible block",
+      "LP"
+    ],
+    [
+      "gap-24",
+      "Reversible block",
+      "LP"
+    ],
+    [
+      "shared-1024",
+      "Directed OD",
+      "LP"
+    ],
+    [
+      "overlap-8",
+      "Per-demand",
+      "LP"
+    ],
+    [
+      "common-sink",
+      "Ordered block",
+      "LP"
+    ],
+    [
+      "common-sink",
+      "Reversible block",
+      "Capped integer"
+    ],
+    [
+      "gap-24",
+      "Destination",
+      "LP"
+    ],
+    [
+      "common-sink",
+      "Reversible block",
+      "LP"
+    ],
+    [
+      "reversed",
+      "Per-demand",
+      "LP"
+    ],
+    [
+      "gap-24",
+      "Directed OD",
+      "LP"
+    ],
+    [
+      "common-sink",
+      "Per-demand",
+      "LP"
+    ],
+    [
+      "reversed",
+      "Reversible block",
+      "Capped integer"
+    ],
+    [
+      "overlap-8",
+      "Per-demand",
+      "Capped integer"
+    ],
+    [
+      "shared-1024",
+      "Reversible block",
+      "Capped integer"
+    ],
+    [
+      "overlap-8",
+      "Destination",
+      "Capped integer"
+    ],
+    [
+      "common-sink",
+      "Ordered block",
+      "Capped integer"
+    ],
+    [
+      "reversed",
+      "Ordered block",
+      "LP"
+    ],
+    [
+      "reversed",
+      "Directed OD",
+      "Capped integer"
+    ],
+    [
+      "common-sink",
+      "Per-demand",
+      "Capped integer"
+    ],
+    [
+      "overlap-8",
+      "Reversible block",
+      "Capped integer"
+    ],
+    [
+      "gap-24",
+      "Directed OD",
+      "Capped integer"
+    ],
+    [
+      "shared-1024",
+      "Ordered block",
+      "LP"
+    ],
+    [
+      "shared-1024",
+      "Destination",
+      "Capped integer"
+    ],
+    [
+      "shared-1024",
+      "Directed OD",
+      "Capped integer"
+    ],
+    [
+      "reversed",
+      "Destination",
+      "Capped integer"
+    ],
+    [
+      "reversed",
+      "Destination",
+      "LP"
+    ],
+    [
+      "common-sink",
+      "Directed OD",
+      "Capped integer"
+    ],
+    [
+      "gap-24",
+      "Reversible block",
+      "Capped integer"
+    ],
+    [
+      "overlap-8",
+      "Directed OD",
+      "Capped integer"
+    ],
+    [
+      "reversed",
+      "Reversible block",
+      "LP"
+    ],
+    [
+      "shared-1024",
+      "Per-demand",
+      "Capped integer"
+    ],
+    [
+      "common-sink",
+      "Destination",
+      "Capped integer"
+    ],
+    [
+      "common-sink",
+      "Directed OD",
+      "LP"
+    ],
+    [
+      "shared-1024",
+      "Destination",
+      "LP"
+    ],
+    [
+      "gap-24",
+      "Per-demand",
+      "LP"
+    ],
+    [
+      "overlap-8",
+      "Ordered block",
+      "Capped integer"
+    ],
+    [
+      "reversed",
+      "Directed OD",
+      "LP"
+    ],
+    [
+      "gap-24",
+      "Per-demand",
+      "Capped integer"
+    ],
+    [
+      "shared-1024",
+      "Ordered block",
+      "Capped integer"
+    ],
+    [
+      "overlap-8",
+      "Reversible block",
+      "LP"
+    ]
+  ],
+  "sources": {
+    "diagnostics/stress_formulations.py": "cb558f5eda0f9ebd9d297d8ddf38d0a9fba1e14f7c4ae8faaa870a3d9b30106a",
+    "diagnostics/stress_cases.py": "101461cfc4883a21ed3f702fad957223c73483d9a040af474385dc7a1c15295c",
+    "diagnostics/formulations.py": "81cda984e9c62c08a0c3831c67f7f983334f491334561ae675dce82d182a57b7",
+    "vertex_forwarding/core.py": "d15b85dba15de1c0b9f9fd5b826aeb254ec3772562bf083367a5753a1639a102",
+    "vertex_forwarding/formulations.py": "fe3faebc0e802a4a745ca857164a59ca258a5f2116ec1483c0814ea9fb9dac25",
+    "vertex_forwarding/prices.py": "93e40d643845e7227ebdf303f443ba3627264a3b7593ebce0d2f7b3702aa9872",
+    "vertex_forwarding/runtime.py": "9fd2451f585f57c5057402082259394552c872009ceec4d73d2ac53df4c9b981",
+    "verify_structure.py": "d4de4b6e1185b7f2db3efe8b8085e3216bbcb3974191c7273c101592dcb82eb5"
+  },
+  "cpu": 2,
+  "solver_seconds": 2.0,
+  "caps": {
+    "common-sink": 16,
+    "shared-1024": 84,
+    "reversed": 32,
+    "gap-24": 3,
+    "overlap-8": 2
+  },
+  "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "scipy": "1.15.3",
+  "numpy": "2.2.6",
+  "networkx": "3.4.2"
+}

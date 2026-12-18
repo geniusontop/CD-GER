@@ -1,0 +1,577 @@
+seed,nodes,topology,traffic,method,repeat,optimum,peak,lower,optimal,exact,numerical_only,cutoff,elapsed_s
+193343,64,layered,hotspot,Vertex-price routing,1,3,3,3,1,1,0,0,0.014838434
+193343,64,layered,hotspot,LP rounding with integer prices,1,3,3,3,1,1,0,0,0.14916892
+193343,64,layered,hotspot,Destination LP rounding with integer prices,1,3,3,3,1,1,0,0,0.055995285
+193343,64,geometric,uniform,LP rounding with integer prices,1,12,12,12,1,1,0,0,0.031411211
+193343,64,geometric,uniform,Vertex-price routing,1,12,12,12,1,1,0,0,0.01413591
+193343,64,geometric,uniform,Destination LP rounding with integer prices,1,12,12,12,1,1,0,0,0.039981341
+193343,144,geometric,hotspot,Destination LP rounding with integer prices,1,14,14,14,1,1,0,0,0.090078858
+193343,144,geometric,hotspot,Vertex-price routing,1,14,14,14,1,1,0,0,0.029440585
+193343,144,geometric,hotspot,LP rounding with integer prices,1,14,14,14,1,1,0,0,0.083399236
+193341,64,sparse,hotspot,Destination LP rounding with integer prices,1,7,7,7,1,1,0,0,0.017099843
+193341,64,sparse,hotspot,Vertex-price routing,1,7,7,7,1,1,0,0,0.187266023
+193341,64,sparse,hotspot,LP rounding with integer prices,1,7,7,7,1,1,0,0,0.01681214
+193342,64,geometric,hotspot,LP rounding with integer prices,1,35,35,35,1,1,0,0,0.024350935
+193342,64,geometric,hotspot,Vertex-price routing,1,35,35,35,1,1,0,0,0.010091136
+193342,64,geometric,hotspot,Destination LP rounding with integer prices,1,35,35,35,1,1,0,0,0.022670742
+193341,64,layered,hotspot,LP rounding with integer prices,1,3,3,3,1,1,0,0,0.183295581
+193341,64,layered,hotspot,Vertex-price routing,1,3,3,3,1,1,0,0,0.011052797
+193341,64,layered,hotspot,Destination LP rounding with integer prices,1,3,3,3,1,1,0,0,0.057177357
+193343,64,grid,hotspot,Destination LP rounding with integer prices,1,7,7,7,1,1,0,0,0.043589111
+193343,64,grid,hotspot,Vertex-price routing,1,7,7,7,1,1,0,0,0.201273187
+193343,64,grid,hotspot,LP rounding with integer prices,1,7,7,7,1,1,0,0,0.044805692
+193342,144,grid,uniform,Vertex-price routing,1,8,8,8,1,1,0,0,0.028673555
+193342,144,grid,uniform,LP rounding with integer prices,1,8,8,8,1,1,0,0,0.553639181
+193342,144,grid,uniform,Destination LP rounding with integer prices,1,8,8,8,1,1,0,0,0.574312594
+193340,144,layered,uniform,Destination LP rounding with integer prices,1,5,5,4,1,0,0,0,1.943497133
+193340,144,layered,uniform,LP rounding with integer prices,1,5,5,4,1,0,0,0,1.955569053
+193340,144,layered,uniform,Vertex-price routing,1,5,5,5,1,1,0,0,0.026753855
+193343,64,geometric,hotspot,LP rounding with integer prices,1,15,15,15,1,1,0,0,0.026650749
+193343,64,geometric,hotspot,Destination LP rounding with integer prices,1,15,15,15,1,1,0,0,0.025290029
+193343,64,geometric,hotspot,Vertex-price routing,1,15,15,15,1,1,0,0,0.011618835
+193342,64,geometric,uniform,Vertex-price routing,1,27,27,27,1,1,0,0,0.010163502
+193342,64,geometric,uniform,LP rounding with integer prices,1,27,27,27,1,1,0,0,0.029825329
+193342,64,geometric,uniform,Destination LP rounding with integer prices,1,27,27,27,1,1,0,0,0.029807813
+193340,144,grid,uniform,Destination LP rounding with integer prices,1,8,9,8,0,0,0,0,0.956295328
+193340,144,grid,uniform,LP rounding with integer prices,1,8,9,8,0,0,0,0,0.825962201
+193340,144,grid,uniform,Vertex-price routing,1,8,8,8,1,1,0,0,0.034801358
+193343,144,layered,uniform,Vertex-price routing,1,6,6,6,1,1,0,0,0.025886944
+193343,144,layered,uniform,LP rounding with integer prices,1,6,6,4,1,0,0,0,1.957713254
+193343,144,layered,uniform,Destination LP rounding with integer prices,1,6,6,4,1,0,0,0,1.950500251
+193343,144,grid,hotspot,Vertex-price routing,1,9,9,9,1,1,0,0,0.032609229
+193343,144,grid,hotspot,Destination LP rounding with integer prices,1,9,9,9,1,1,0,0,0.576656632
+193343,144,grid,hotspot,LP rounding with integer prices,1,9,9,9,1,1,0,0,0.787371436
+193341,144,layered,hotspot,Vertex-price routing,1,6,6,6,1,1,0,0,0.024399924
+193341,144,layered,hotspot,Destination LP rounding with integer prices,1,6,6,6,1,1,0,0,0.973937179
+193341,144,layered,hotspot,LP rounding with integer prices,1,6,6,4,1,0,0,0,1.964029943
+193341,64,sparse,uniform,Vertex-price routing,1,9,9,9,1,1,0,0,0.01083066
+193341,64,sparse,uniform,LP rounding with integer prices,1,9,9,9,1,1,0,0,0.020514403
+193341,64,sparse,uniform,Destination LP rounding with integer prices,1,9,9,9,1,1,0,0,0.020813709
+193343,64,sparse,hotspot,Vertex-price routing,1,15,15,15,1,1,0,0,0.009620496
+193343,64,sparse,hotspot,LP rounding with integer prices,1,15,15,15,1,1,0,0,0.017675025
+193343,64,sparse,hotspot,Destination LP rounding with integer prices,1,15,15,15,1,1,0,0,0.015835214
+193342,144,geometric,uniform,LP rounding with integer prices,1,10,10,10,1,1,0,0,0.10059505
+193342,144,geometric,uniform,Destination LP rounding with integer prices,1,10,10,10,1,1,0,0,0.116029433
+193342,144,geometric,uniform,Vertex-price routing,1,10,10,10,1,1,0,0,0.260843785
+193342,64,grid,uniform,Destination LP rounding with integer prices,1,6,6,6,1,1,0,0,0.048688474
+193342,64,grid,uniform,LP rounding with integer prices,1,6,6,6,1,1,0,0,0.05546304
+193342,64,grid,uniform,Vertex-price routing,1,6,6,6,1,1,0,0,0.008746734
+193342,144,layered,hotspot,LP rounding with integer prices,1,6,6,4,1,0,0,0,1.950342047
+193342,144,layered,hotspot,Vertex-price routing,1,6,6,6,1,1,0,0,0.022918934
+193342,144,layered,hotspot,Destination LP rounding with integer prices,1,6,6,4,1,0,0,0,1.948794904
+193341,64,grid,hotspot,Destination LP rounding with integer prices,1,6,6,6,1,1,0,0,0.60233171
+193341,64,grid,hotspot,Vertex-price routing,1,6,6,6,1,1,0,0,0.039170568
+193341,64,grid,hotspot,LP rounding with integer prices,1,6,6,6,1,1,0,0,0.099796636
+193340,64,layered,uniform,Destination LP rounding with integer prices,1,4,4,4,1,1,0,0,0.232532647
+193340,64,layered,uniform,Vertex-price routing,1,4,4,4,1,1,0,0,0.027386945
+193340,64,layered,uniform,LP rounding with integer prices,1,4,4,4,1,1,0,0,0.542864743
+193343,144,geometric,uniform,Destination LP rounding with integer prices,1,13,13,13,1,1,0,0,0.178564367
+193343,144,geometric,uniform,LP rounding with integer prices,1,13,13,13,1,1,0,0,0.175347353
+193343,144,geometric,uniform,Vertex-price routing,1,13,13,13,1,1,0,0,0.03352084
+193341,144,grid,hotspot,LP rounding with integer prices,1,10,10,10,1,1,0,0,0.51530102
+193341,144,grid,hotspot,Destination LP rounding with integer prices,1,10,10,10,1,1,0,0,0.329483952
+193341,144,grid,hotspot,Vertex-price routing,1,10,10,10,1,1,0,0,0.250276494
+193341,144,sparse,hotspot,LP rounding with integer prices,1,16,16,16,1,1,0,0,0.045184759
+193341,144,sparse,hotspot,Destination LP rounding with integer prices,1,16,16,16,1,1,0,0,0.060507391
+193341,144,sparse,hotspot,Vertex-price routing,1,16,16,16,1,1,0,0,0.034292472
+193342,144,layered,uniform,Vertex-price routing,1,6,6,6,1,1,0,0,0.037097077
+193342,144,layered,uniform,LP rounding with integer prices,1,6,6,4,1,0,0,0,1.980353577
+193342,144,layered,uniform,Destination LP rounding with integer prices,1,6,6,4,1,0,0,0,1.946971724
+193342,144,geometric,hotspot,LP rounding with integer prices,1,19,19,19,1,1,0,0,0.105579954
+193342,144,geometric,hotspot,Vertex-price routing,1,19,19,19,1,1,0,0,0.25352521
+193342,144,geometric,hotspot,Destination LP rounding with integer prices,1,19,19,19,1,1,0,0,0.108523122
+193340,64,grid,uniform,Destination LP rounding with integer prices,1,6,6,6,1,1,0,0,0.04496332
+193340,64,grid,uniform,LP rounding with integer prices,1,6,6,6,1,1,0,0,0.054367157
+193340,64,grid,uniform,Vertex-price routing,1,6,6,6,1,1,0,0,0.014052275
+193343,144,grid,uniform,LP rounding with integer prices,1,9,9,9,1,1,0,0,0.551714239
+193343,144,grid,uniform,Destination LP rounding with integer prices,1,9,9,9,1,1,0,0,0.504190851
+193343,144,grid,uniform,Vertex-price routing,1,9,9,9,1,1,0,0,0.656289531
+193342,64,sparse,hotspot,Destination LP rounding with integer prices,1,12,12,12,1,1,0,0,0.019006652
+193342,64,sparse,hotspot,LP rounding with integer prices,1,12,12,12,1,1,0,0,0.017567417
+193342,64,sparse,hotspot,Vertex-price routing,1,12,12,12,1,1,0,0,0.011281539
+193340,144,sparse,uniform,LP rounding with integer prices,1,10,10,10,1,1,0,0,0.058539359
+193340,144,sparse,uniform,Vertex-price routing,1,10,10,10,1,1,0,0,0.225244393
+193340,144,sparse,uniform,Destination LP rounding with integer prices,1,10,10,10,1,1,0,0,0.062471424
+193343,144,sparse,hotspot,LP rounding with integer prices,1,17,17,17,1,1,0,0,0.035149945
+193343,144,sparse,hotspot,Vertex-price routing,1,17,17,17,1,1,0,0,0.019806135
+193343,144,sparse,hotspot,Destination LP rounding with integer prices,1,17,17,17,1,1,0,0,0.037119555
+193341,144,grid,uniform,LP rounding with integer prices,1,8,8,8,1,1,0,0,0.664079452
+193341,144,grid,uniform,Destination LP rounding with integer prices,1,8,8,8,1,1,0,0,0.503627706
+193341,144,grid,uniform,Vertex-price routing,1,8,8,8,1,1,0,0,0.036844327
+193340,64,geometric,hotspot,Vertex-price routing,1,11,11,11,1,1,0,0,0.016902381
+193340,64,geometric,hotspot,LP rounding with integer prices,1,11,11,11,1,1,0,0,0.02945625
+193340,64,geometric,hotspot,Destination LP rounding with integer prices,1,11,11,11,1,1,0,0,0.033380617
+193343,64,sparse,uniform,Vertex-price routing,1,8,8,8,1,1,0,0,0.010581766
+193343,64,sparse,uniform,LP rounding with integer prices,1,8,8,8,1,1,0,0,0.019330459
+193343,64,sparse,uniform,Destination LP rounding with integer prices,1,8,8,8,1,1,0,0,0.020996208
+193340,144,geometric,uniform,Destination LP rounding with integer prices,1,12,12,12,1,1,0,0,0.082537763
+193340,144,geometric,uniform,Vertex-price routing,1,12,12,12,1,1,0,0,0.020978133
+193340,144,geometric,uniform,LP rounding with integer prices,1,12,12,12,1,1,0,0,0.076616739
+193341,64,geometric,uniform,Destination LP rounding with integer prices,1,4,4,4,1,1,0,0,0.031399415
+193341,64,geometric,uniform,Vertex-price routing,1,4,4,4,1,1,0,0,0.206624281
+193341,64,geometric,uniform,LP rounding with integer prices,1,4,4,4,1,1,0,0,0.030716308
+193342,144,sparse,hotspot,LP rounding with integer prices,1,12,12,12,1,1,0,0,0.032874263
+193342,144,sparse,hotspot,Destination LP rounding with integer prices,1,12,12,12,1,1,0,0,0.036317719
+193342,144,sparse,hotspot,Vertex-price routing,1,12,12,12,1,1,0,0,0.020891252
+193340,64,layered,hotspot,LP rounding with integer prices,1,4,4,4,1,1,0,0,0.340637287
+193340,64,layered,hotspot,Destination LP rounding with integer prices,1,4,4,4,1,1,0,0,0.063134762
+193340,64,layered,hotspot,Vertex-price routing,1,4,4,4,1,1,0,0,0.011501606
+193342,64,grid,hotspot,Vertex-price routing,1,8,8,8,1,1,0,0,0.204239745
+193342,64,grid,hotspot,Destination LP rounding with integer prices,1,8,8,8,1,1,0,0,0.050437969
+193342,64,grid,hotspot,LP rounding with integer prices,1,8,8,8,1,1,0,0,0.052704157
+193340,64,grid,hotspot,Vertex-price routing,1,7,7,7,1,1,0,0,0.219326374
+193340,64,grid,hotspot,LP rounding with integer prices,1,7,7,7,1,1,0,0,0.080991754
+193340,64,grid,hotspot,Destination LP rounding with integer prices,1,7,7,7,1,1,0,0,0.040064116
+193340,64,sparse,uniform,LP rounding with integer prices,1,7,7,7,1,1,0,0,0.020212239
+193340,64,sparse,uniform,Destination LP rounding with integer prices,1,7,7,7,1,1,0,0,0.023003096
+193340,64,sparse,uniform,Vertex-price routing,1,7,7,7,1,1,0,0,0.009048788
+193340,64,geometric,uniform,LP rounding with integer prices,1,9,9,9,1,1,0,0,0.02695878
+193340,64,geometric,uniform,Destination LP rounding with integer prices,1,9,9,9,1,1,0,0,0.026805964
+193340,64,geometric,uniform,Vertex-price routing,1,9,9,9,1,1,0,0,0.010488802
+193343,144,sparse,uniform,Vertex-price routing,1,13,13,13,1,1,0,0,0.017088947
+193343,144,sparse,uniform,LP rounding with integer prices,1,13,13,13,1,1,0,0,0.045158198
+193343,144,sparse,uniform,Destination LP rounding with integer prices,1,13,13,13,1,1,0,0,0.045538013
+193343,144,layered,hotspot,Destination LP rounding with integer prices,1,6,6,6,1,1,0,0,1.457674442
+193343,144,layered,hotspot,Vertex-price routing,1,6,6,6,1,1,0,0,0.023555699
+193343,144,layered,hotspot,LP rounding with integer prices,1,6,6,4,1,0,0,0,1.959759523
+193342,64,layered,hotspot,LP rounding with integer prices,1,5,5,5,1,1,0,0,0.326973361
+193342,64,layered,hotspot,Vertex-price routing,1,5,5,5,1,1,0,0,0.01016978
+193342,64,layered,hotspot,Destination LP rounding with integer prices,1,5,5,5,1,1,0,0,0.053016751
+193342,64,sparse,uniform,Vertex-price routing,1,9,9,9,1,1,0,0,0.009294886
+193342,64,sparse,uniform,LP rounding with integer prices,1,9,9,9,1,1,0,0,0.019478229
+193342,64,sparse,uniform,Destination LP rounding with integer prices,1,9,9,9,1,1,0,0,0.019632804
+193341,144,layered,uniform,LP rounding with integer prices,1,6,6,4,1,0,0,0,1.957959011
+193341,144,layered,uniform,Vertex-price routing,1,6,6,6,1,1,0,0,0.022503141
+193341,144,layered,uniform,Destination LP rounding with integer prices,1,6,6,4,1,0,0,0,1.94231113
+193343,64,layered,uniform,Vertex-price routing,1,3,3,3,1,1,0,0,0.01075165
+193343,64,layered,uniform,Destination LP rounding with integer prices,1,3,3,3,1,1,0,0,0.097493114
+193343,64,layered,uniform,LP rounding with integer prices,1,3,3,3,1,1,0,0,0.167044889
+193340,64,sparse,hotspot,LP rounding with integer prices,1,7,7,7,1,1,0,0,0.020642702
+193340,64,sparse,hotspot,Vertex-price routing,1,7,7,7,1,1,0,0,0.009418887
+193340,64,sparse,hotspot,Destination LP rounding with integer prices,1,7,7,7,1,1,0,0,0.017325145
+193343,64,grid,uniform,LP rounding with integer prices,1,6,6,6,1,1,0,0,0.047111131
+193343,64,grid,uniform,Vertex-price routing,1,6,6,6,1,1,0,0,0.013342974
+193343,64,grid,uniform,Destination LP rounding with integer prices,1,6,6,6,1,1,0,0,0.063122673
+193342,144,sparse,uniform,LP rounding with integer prices,1,10,10,10,1,1,0,0,0.058618781
+193342,144,sparse,uniform,Destination LP rounding with integer prices,1,10,10,10,1,1,0,0,0.064634977
+193342,144,sparse,uniform,Vertex-price routing,1,10,10,10,1,1,0,0,0.020876301
+193340,144,layered,hotspot,Destination LP rounding with integer prices,1,5,5,4,1,0,0,0,1.927196854
+193340,144,layered,hotspot,Vertex-price routing,1,5,5,5,1,1,0,0,0.025947565
+193340,144,layered,hotspot,LP rounding with integer prices,1,5,5,4,1,0,0,0,1.954646856
+193341,64,geometric,hotspot,LP rounding with integer prices,1,4,4,4,1,1,0,0,0.032085795
+193341,64,geometric,hotspot,Vertex-price routing,1,4,4,4,1,1,0,0,0.200434397
+193341,64,geometric,hotspot,Destination LP rounding with integer prices,1,4,4,4,1,1,0,0,0.028534566
+193340,144,sparse,hotspot,Vertex-price routing,1,15,15,15,1,1,0,0,0.01794884
+193340,144,sparse,hotspot,Destination LP rounding with integer prices,1,15,15,15,1,1,0,0,0.037200988
+193340,144,sparse,hotspot,LP rounding with integer prices,1,15,15,15,1,1,0,0,0.037276199
+193341,64,grid,uniform,LP rounding with integer prices,1,6,6,6,1,1,0,0,0.045171951
+193341,64,grid,uniform,Vertex-price routing,1,6,6,6,1,1,0,0,0.010804515
+193341,64,grid,uniform,Destination LP rounding with integer prices,1,6,6,6,1,1,0,0,0.048318486
+193342,64,layered,uniform,Vertex-price routing,1,4,4,4,1,1,0,0,0.010126879
+193342,64,layered,uniform,LP rounding with integer prices,1,4,4,4,1,1,0,0,0.164255094
+193342,64,layered,uniform,Destination LP rounding with integer prices,1,4,4,4,1,1,0,0,0.082503694
+193341,64,layered,uniform,Destination LP rounding with integer prices,1,3,3,3,1,1,0,0,0.081750007
+193341,64,layered,uniform,LP rounding with integer prices,1,3,3,3,1,1,0,0,0.173159954
+193341,64,layered,uniform,Vertex-price routing,1,3,3,3,1,1,0,0,0.011284774
+193340,144,geometric,hotspot,Destination LP rounding with integer prices,1,11,11,11,1,1,0,0,0.093927374
+193340,144,geometric,hotspot,LP rounding with integer prices,1,11,11,11,1,1,0,0,0.099798687
+193340,144,geometric,hotspot,Vertex-price routing,1,11,11,11,1,1,0,0,0.033124135
+193341,144,geometric,hotspot,Destination LP rounding with integer prices,1,17,17,17,1,1,0,0,0.091727617
+193341,144,geometric,hotspot,Vertex-price routing,1,17,17,17,1,1,0,0,0.028042456
+193341,144,geometric,hotspot,LP rounding with integer prices,1,17,17,17,1,1,0,0,0.090659528
+193340,144,grid,hotspot,Destination LP rounding with integer prices,1,9,10,9,0,0,0,0,0.362510318
+193340,144,grid,hotspot,Vertex-price routing,1,9,9,9,1,1,0,0,0.035627545
+193340,144,grid,hotspot,LP rounding with integer prices,1,9,9,9,1,1,0,0,0.459930674
+193342,144,grid,hotspot,Destination LP rounding with integer prices,1,9,10,9,0,0,0,0,0.565838528
+193342,144,grid,hotspot,LP rounding with integer prices,1,9,10,9,0,0,0,0,0.949144906
+193342,144,grid,hotspot,Vertex-price routing,1,9,9,9,1,1,0,0,0.043017619
+193341,144,geometric,uniform,Destination LP rounding with integer prices,1,15,15,15,1,1,0,0,0.120785815
+193341,144,geometric,uniform,Vertex-price routing,1,15,15,15,1,1,0,0,0.031825186
+193341,144,geometric,uniform,LP rounding with integer prices,1,15,15,15,1,1,0,0,0.09724567
+193341,144,sparse,uniform,Vertex-price routing,1,8,8,8,1,1,0,0,0.030167655
+193341,144,sparse,uniform,Destination LP rounding with integer prices,1,8,8,8,1,1,0,0,0.081242689
+193341,144,sparse,uniform,LP rounding with integer prices,1,8,8,8,1,1,0,0,0.079096592
+193341,64,grid,hotspot,Vertex-price routing,2,6,6,6,1,1,0,0,0.014762663
+193341,64,grid,hotspot,LP rounding with integer prices,2,6,6,6,1,1,0,0,0.04527805
+193341,64,grid,hotspot,Destination LP rounding with integer prices,2,6,6,6,1,1,0,0,0.050717942
+193342,64,geometric,uniform,Destination LP rounding with integer prices,2,27,27,27,1,1,0,0,0.030672024
+193342,64,geometric,uniform,LP rounding with integer prices,2,27,27,27,1,1,0,0,0.029724108
+193342,64,geometric,uniform,Vertex-price routing,2,27,27,27,1,1,0,0,0.010712994
+193342,64,sparse,hotspot,LP rounding with integer prices,2,12,12,12,1,1,0,0,0.019172362
+193342,64,sparse,hotspot,Destination LP rounding with integer prices,2,12,12,12,1,1,0,0,0.018592065
+193342,64,sparse,hotspot,Vertex-price routing,2,12,12,12,1,1,0,0,0.008682939
+193340,144,grid,uniform,LP rounding with integer prices,2,8,9,8,0,0,0,0,0.848721329
+193340,144,grid,uniform,Vertex-price routing,2,8,8,8,1,1,0,0,0.035193812
+193340,144,grid,uniform,Destination LP rounding with integer prices,2,8,9,8,0,0,0,0,0.963684695
+193343,144,geometric,uniform,LP rounding with integer prices,2,13,13,13,1,1,0,0,0.085594555
+193343,144,geometric,uniform,Vertex-price routing,2,13,13,13,1,1,0,0,0.023094202
+193343,144,geometric,uniform,Destination LP rounding with integer prices,2,13,13,13,1,1,0,0,0.090667474
+193340,64,layered,uniform,Vertex-price routing,2,4,4,4,1,1,0,0,0.010141275
+193340,64,layered,uniform,Destination LP rounding with integer prices,2,4,4,4,1,1,0,0,0.084690262
+193340,64,layered,uniform,LP rounding with integer prices,2,4,4,4,1,1,0,0,0.227760679
+193342,144,grid,hotspot,Destination LP rounding with integer prices,2,9,10,9,0,0,0,0,0.538185793
+193342,144,grid,hotspot,LP rounding with integer prices,2,9,10,9,0,0,0,0,0.985518107
+193342,144,grid,hotspot,Vertex-price routing,2,9,9,9,1,1,0,0,0.042643583
+193341,144,grid,uniform,Destination LP rounding with integer prices,2,8,8,8,1,1,0,0,0.458578633
+193341,144,grid,uniform,Vertex-price routing,2,8,8,8,1,1,0,0,0.033743237
+193341,144,grid,uniform,LP rounding with integer prices,2,8,8,8,1,1,0,0,0.704543382
+193343,144,sparse,uniform,LP rounding with integer prices,2,13,13,13,1,1,0,0,0.045832766
+193343,144,sparse,uniform,Vertex-price routing,2,13,13,13,1,1,0,0,0.016872504
+193343,144,sparse,uniform,Destination LP rounding with integer prices,2,13,13,13,1,1,0,0,0.043420282
+193341,144,layered,uniform,LP rounding with integer prices,2,6,6,4,1,0,0,0,1.958563996
+193341,144,layered,uniform,Vertex-price routing,2,6,6,6,1,1,0,0,0.02377656
+193341,144,layered,uniform,Destination LP rounding with integer prices,2,6,6,4,1,0,0,0,1.941640854
+193343,64,geometric,hotspot,Vertex-price routing,2,15,15,15,1,1,0,0,0.008931683
+193343,64,geometric,hotspot,Destination LP rounding with integer prices,2,15,15,15,1,1,0,0,0.022152398
+193343,64,geometric,hotspot,LP rounding with integer prices,2,15,15,15,1,1,0,0,0.02316848
+193343,64,sparse,hotspot,LP rounding with integer prices,2,15,15,15,1,1,0,0,0.016037453
+193343,64,sparse,hotspot,Vertex-price routing,2,15,15,15,1,1,0,0,0.011029136
+193343,64,sparse,hotspot,Destination LP rounding with integer prices,2,15,15,15,1,1,0,0,0.019586896
+193340,144,layered,hotspot,Vertex-price routing,2,5,5,5,1,1,0,0,0.025055925
+193340,144,layered,hotspot,Destination LP rounding with integer prices,2,5,5,4,1,0,0,0,1.925299516
+193340,144,layered,hotspot,LP rounding with integer prices,2,5,5,4,1,0,0,0,1.951981573
+193341,144,geometric,uniform,Vertex-price routing,2,15,15,15,1,1,0,0,0.031942881
+193341,144,geometric,uniform,LP rounding with integer prices,2,15,15,15,1,1,0,0,0.103153079
+193341,144,geometric,uniform,Destination LP rounding with integer prices,2,15,15,15,1,1,0,0,0.124239941
+193341,144,sparse,hotspot,Destination LP rounding with integer prices,2,16,16,16,1,1,0,0,0.034707723
+193341,144,sparse,hotspot,LP rounding with integer prices,2,16,16,16,1,1,0,0,0.033367016
+193341,144,sparse,hotspot,Vertex-price routing,2,16,16,16,1,1,0,0,0.016683814
+193340,144,geometric,hotspot,Vertex-price routing,2,11,11,11,1,1,0,0,0.029589994
+193340,144,geometric,hotspot,Destination LP rounding with integer prices,2,11,11,11,1,1,0,0,0.108951213
+193340,144,geometric,hotspot,LP rounding with integer prices,2,11,11,11,1,1,0,0,0.10285304
+193342,64,layered,uniform,LP rounding with integer prices,2,4,4,4,1,1,0,0,0.1784297
+193342,64,layered,uniform,Destination LP rounding with integer prices,2,4,4,4,1,1,0,0,0.086936458
+193342,64,layered,uniform,Vertex-price routing,2,4,4,4,1,1,0,0,0.009424618
+193341,144,grid,hotspot,Vertex-price routing,2,10,10,10,1,1,0,0,0.185669529
+193341,144,grid,hotspot,Destination LP rounding with integer prices,2,10,10,10,1,1,0,0,0.227037653
+193341,144,grid,hotspot,LP rounding with integer prices,2,10,10,10,1,1,0,0,0.326554681
+193341,64,layered,uniform,Destination LP rounding with integer prices,2,3,3,3,1,1,0,0,0.077788472
+193341,64,layered,uniform,LP rounding with integer prices,2,3,3,3,1,1,0,0,0.171315022
+193341,64,layered,uniform,Vertex-price routing,2,3,3,3,1,1,0,0,0.011303169
+193342,144,geometric,uniform,Vertex-price routing,2,10,10,10,1,1,0,0,0.272056989
+193342,144,geometric,uniform,Destination LP rounding with integer prices,2,10,10,10,1,1,0,0,0.128300289
+193342,144,geometric,uniform,LP rounding with integer prices,2,10,10,10,1,1,0,0,0.103146082
+193343,64,grid,uniform,Vertex-price routing,2,6,6,6,1,1,0,0,0.01494368
+193343,64,grid,uniform,Destination LP rounding with integer prices,2,6,6,6,1,1,0,0,0.064040694
+193343,64,grid,uniform,LP rounding with integer prices,2,6,6,6,1,1,0,0,0.047631362
+193342,144,geometric,hotspot,Vertex-price routing,2,19,19,19,1,1,0,0,0.241238061
+193342,144,geometric,hotspot,Destination LP rounding with integer prices,2,19,19,19,1,1,0,0,0.096737063
+193342,144,geometric,hotspot,LP rounding with integer prices,2,19,19,19,1,1,0,0,0.093909866
+193343,144,geometric,hotspot,LP rounding with integer prices,2,14,14,14,1,1,0,0,0.083813838
+193343,144,geometric,hotspot,Destination LP rounding with integer prices,2,14,14,14,1,1,0,0,0.08615126
+193343,144,geometric,hotspot,Vertex-price routing,2,14,14,14,1,1,0,0,0.028751928
+193340,64,sparse,hotspot,LP rounding with integer prices,2,7,7,7,1,1,0,0,0.017378535
+193340,64,sparse,hotspot,Vertex-price routing,2,7,7,7,1,1,0,0,0.008962407
+193340,64,sparse,hotspot,Destination LP rounding with integer prices,2,7,7,7,1,1,0,0,0.01727704
+193343,144,grid,hotspot,Vertex-price routing,2,9,9,9,1,1,0,0,0.027348683
+193343,144,grid,hotspot,LP rounding with integer prices,2,9,9,9,1,1,0,0,0.588039462
+193343,144,grid,hotspot,Destination LP rounding with integer prices,2,9,9,9,1,1,0,0,0.3790232
+193342,144,layered,hotspot,Vertex-price routing,2,6,6,6,1,1,0,0,0.025056556
+193342,144,layered,hotspot,Destination LP rounding with integer prices,2,6,6,6,1,1,0,0,1.438911047
+193342,144,layered,hotspot,LP rounding with integer prices,2,6,6,4,1,0,0,0,1.95399293
+193340,64,geometric,uniform,Destination LP rounding with integer prices,2,9,9,9,1,1,0,0,0.026947
+193340,64,geometric,uniform,Vertex-price routing,2,9,9,9,1,1,0,0,0.011468826
+193340,64,geometric,uniform,LP rounding with integer prices,2,9,9,9,1,1,0,0,0.026893453
+193340,64,grid,uniform,LP rounding with integer prices,2,6,6,6,1,1,0,0,0.045758121
+193340,64,grid,uniform,Destination LP rounding with integer prices,2,6,6,6,1,1,0,0,0.045090552
+193340,64,grid,uniform,Vertex-price routing,2,6,6,6,1,1,0,0,0.009488558
+193343,64,layered,uniform,Destination LP rounding with integer prices,2,3,3,3,1,1,0,0,0.106669848
+193343,64,layered,uniform,Vertex-price routing,2,3,3,3,1,1,0,0,0.011319879
+193343,64,layered,uniform,LP rounding with integer prices,2,3,3,3,1,1,0,0,0.180913822
+193340,64,layered,hotspot,LP rounding with integer prices,2,4,4,4,1,1,0,0,0.295143751
+193340,64,layered,hotspot,Destination LP rounding with integer prices,2,4,4,4,1,1,0,0,0.068246183
+193340,64,layered,hotspot,Vertex-price routing,2,4,4,4,1,1,0,0,0.012588835
+193342,144,layered,uniform,Vertex-price routing,2,6,6,6,1,1,0,0,0.039561448
+193342,144,layered,uniform,LP rounding with integer prices,2,6,6,4,1,0,0,1,2.0
+193342,144,layered,uniform,Destination LP rounding with integer prices,2,6,6,4,1,0,0,0,1.943610669
+193340,144,geometric,uniform,Destination LP rounding with integer prices,2,12,12,12,1,1,0,0,0.081467122
+193340,144,geometric,uniform,LP rounding with integer prices,2,12,12,12,1,1,0,0,0.076422836
+193340,144,geometric,uniform,Vertex-price routing,2,12,12,12,1,1,0,0,0.020358206
+193342,64,grid,uniform,Vertex-price routing,2,6,6,6,1,1,0,0,0.010905567
+193342,64,grid,uniform,Destination LP rounding with integer prices,2,6,6,6,1,1,0,0,0.057044691
+193342,64,grid,uniform,LP rounding with integer prices,2,6,6,6,1,1,0,0,0.060420605
+193340,64,grid,hotspot,Destination LP rounding with integer prices,2,7,7,7,1,1,0,0,0.035587793
+193340,64,grid,hotspot,Vertex-price routing,2,7,7,7,1,1,0,0,0.208386499
+193340,64,grid,hotspot,LP rounding with integer prices,2,7,7,7,1,1,0,0,0.059669176
+193341,64,sparse,hotspot,Destination LP rounding with integer prices,2,7,7,7,1,1,0,0,0.019063132
+193341,64,sparse,hotspot,Vertex-price routing,2,7,7,7,1,1,0,0,0.190329023
+193341,64,sparse,hotspot,LP rounding with integer prices,2,7,7,7,1,1,0,0,0.019291364
+193340,64,sparse,uniform,Destination LP rounding with integer prices,2,7,7,7,1,1,0,0,0.021859125
+193340,64,sparse,uniform,Vertex-price routing,2,7,7,7,1,1,0,0,0.01544287
+193340,64,sparse,uniform,LP rounding with integer prices,2,7,7,7,1,1,0,0,0.02044256
+193341,64,geometric,uniform,Destination LP rounding with integer prices,2,4,4,4,1,1,0,0,0.03531327
+193341,64,geometric,uniform,LP rounding with integer prices,2,4,4,4,1,1,0,0,0.031356635
+193341,64,geometric,uniform,Vertex-price routing,2,4,4,4,1,1,0,0,0.203277352
+193342,144,grid,uniform,Vertex-price routing,2,8,8,8,1,1,0,0,0.032335349
+193342,144,grid,uniform,Destination LP rounding with integer prices,2,8,8,8,1,1,0,0,0.656126201
+193342,144,grid,uniform,LP rounding with integer prices,2,8,8,8,1,1,0,0,0.592794954
+193341,144,layered,hotspot,LP rounding with integer prices,2,6,6,4,1,0,0,0,1.959917214
+193341,144,layered,hotspot,Destination LP rounding with integer prices,2,6,6,6,1,1,0,0,1.019064754
+193341,144,layered,hotspot,Vertex-price routing,2,6,6,6,1,1,0,0,0.024775055
+193342,64,layered,hotspot,Destination LP rounding with integer prices,2,5,5,5,1,1,0,0,0.058954063
+193342,64,layered,hotspot,Vertex-price routing,2,5,5,5,1,1,0,0,0.010359638
+193342,64,layered,hotspot,LP rounding with integer prices,2,5,5,5,1,1,0,0,0.340686462
+193343,144,grid,uniform,LP rounding with integer prices,2,9,9,9,1,1,0,0,0.479957096
+193343,144,grid,uniform,Destination LP rounding with integer prices,2,9,9,9,1,1,0,0,0.466987027
+193343,144,grid,uniform,Vertex-price routing,2,9,9,9,1,1,0,0,0.645085584
+193340,144,sparse,uniform,Vertex-price routing,2,10,10,10,1,1,0,0,0.228745685
+193340,144,sparse,uniform,LP rounding with integer prices,2,10,10,10,1,1,0,0,0.060580048
+193340,144,sparse,uniform,Destination LP rounding with integer prices,2,10,10,10,1,1,0,0,0.054568431
+193340,144,sparse,hotspot,LP rounding with integer prices,2,15,15,15,1,1,0,0,0.034429584
+193340,144,sparse,hotspot,Destination LP rounding with integer prices,2,15,15,15,1,1,0,0,0.035829555
+193340,144,sparse,hotspot,Vertex-price routing,2,15,15,15,1,1,0,0,0.017258
+193341,144,sparse,uniform,Destination LP rounding with integer prices,2,8,8,8,1,1,0,0,0.072464192
+193341,144,sparse,uniform,Vertex-price routing,2,8,8,8,1,1,0,0,0.022615469
+193341,144,sparse,uniform,LP rounding with integer prices,2,8,8,8,1,1,0,0,0.061998495
+193343,64,sparse,uniform,LP rounding with integer prices,2,8,8,8,1,1,0,0,0.018256988
+193343,64,sparse,uniform,Destination LP rounding with integer prices,2,8,8,8,1,1,0,0,0.018975979
+193343,64,sparse,uniform,Vertex-price routing,2,8,8,8,1,1,0,0,0.008710151
+193342,144,sparse,uniform,Destination LP rounding with integer prices,2,10,10,10,1,1,0,0,0.069977385
+193342,144,sparse,uniform,Vertex-price routing,2,10,10,10,1,1,0,0,0.022309391
+193342,144,sparse,uniform,LP rounding with integer prices,2,10,10,10,1,1,0,0,0.058631567
+193341,64,layered,hotspot,LP rounding with integer prices,2,3,3,3,1,1,0,0,0.176685003
+193341,64,layered,hotspot,Vertex-price routing,2,3,3,3,1,1,0,0,0.01019709
+193341,64,layered,hotspot,Destination LP rounding with integer prices,2,3,3,3,1,1,0,0,0.055618762
+193343,144,layered,uniform,LP rounding with integer prices,2,6,6,4,1,0,0,0,1.961729118
+193343,144,layered,uniform,Vertex-price routing,2,6,6,6,1,1,0,0,0.025795118
+193343,144,layered,uniform,Destination LP rounding with integer prices,2,6,6,4,1,0,0,0,1.951540779
+193342,64,grid,hotspot,Destination LP rounding with integer prices,2,8,8,8,1,1,0,0,0.047847847
+193342,64,grid,hotspot,LP rounding with integer prices,2,8,8,8,1,1,0,0,0.046019231
+193342,64,grid,hotspot,Vertex-price routing,2,8,8,8,1,1,0,0,0.201703068
+193343,64,layered,hotspot,Vertex-price routing,2,3,3,3,1,1,0,0,0.010912709
+193343,64,layered,hotspot,LP rounding with integer prices,2,3,3,3,1,1,0,0,0.15099667
+193343,64,layered,hotspot,Destination LP rounding with integer prices,2,3,3,3,1,1,0,0,0.053784559
+193341,144,geometric,hotspot,Vertex-price routing,2,17,17,17,1,1,0,0,0.027865866
+193341,144,geometric,hotspot,LP rounding with integer prices,2,17,17,17,1,1,0,0,0.087656116
+193341,144,geometric,hotspot,Destination LP rounding with integer prices,2,17,17,17,1,1,0,0,0.09982485
+193340,64,geometric,hotspot,LP rounding with integer prices,2,11,11,11,1,1,0,0,0.029939956
+193340,64,geometric,hotspot,Destination LP rounding with integer prices,2,11,11,11,1,1,0,0,0.032917373
+193340,64,geometric,hotspot,Vertex-price routing,2,11,11,11,1,1,0,0,0.015327886
+193343,64,geometric,uniform,Destination LP rounding with integer prices,2,12,12,12,1,1,0,0,0.03829617
+193343,64,geometric,uniform,LP rounding with integer prices,2,12,12,12,1,1,0,0,0.030987213
+193343,64,geometric,uniform,Vertex-price routing,2,12,12,12,1,1,0,0,0.013634103
+193343,144,layered,hotspot,LP rounding with integer prices,2,6,6,4,1,0,0,0,1.95225773
+193343,144,layered,hotspot,Destination LP rounding with integer prices,2,6,6,6,1,1,0,0,1.408738776
+193343,144,layered,hotspot,Vertex-price routing,2,6,6,6,1,1,0,0,0.022201037
+193340,144,layered,uniform,Vertex-price routing,2,5,5,5,1,1,0,0,0.023508324
+193340,144,layered,uniform,Destination LP rounding with integer prices,2,5,5,4,1,0,0,0,1.940787637
+193340,144,layered,uniform,LP rounding with integer prices,2,5,5,4,1,0,0,0,1.954961635
+193343,144,sparse,hotspot,Destination LP rounding with integer prices,2,17,17,17,1,1,0,0,0.034445982
+193343,144,sparse,hotspot,LP rounding with integer prices,2,17,17,17,1,1,0,0,0.033271136
+193343,144,sparse,hotspot,Vertex-price routing,2,17,17,17,1,1,0,0,0.015649219
+193342,64,geometric,hotspot,Vertex-price routing,2,35,35,35,1,1,0,0,0.009679258
+193342,64,geometric,hotspot,Destination LP rounding with integer prices,2,35,35,35,1,1,0,0,0.021378892
+193342,64,geometric,hotspot,LP rounding with integer prices,2,35,35,35,1,1,0,0,0.024484531
+193341,64,grid,uniform,Destination LP rounding with integer prices,2,6,6,6,1,1,0,0,0.047616472
+193341,64,grid,uniform,Vertex-price routing,2,6,6,6,1,1,0,0,0.008971805
+193341,64,grid,uniform,LP rounding with integer prices,2,6,6,6,1,1,0,0,0.048868105
+193341,64,geometric,hotspot,Vertex-price routing,2,4,4,4,1,1,0,0,0.198885598
+193341,64,geometric,hotspot,LP rounding with integer prices,2,4,4,4,1,1,0,0,0.029871265
+193341,64,geometric,hotspot,Destination LP rounding with integer prices,2,4,4,4,1,1,0,0,0.028802738
+193343,64,grid,hotspot,Destination LP rounding with integer prices,2,7,7,7,1,1,0,0,0.045281702
+193343,64,grid,hotspot,Vertex-price routing,2,7,7,7,1,1,0,0,0.199171266
+193343,64,grid,hotspot,LP rounding with integer prices,2,7,7,7,1,1,0,0,0.050893045
+193342,144,sparse,hotspot,LP rounding with integer prices,2,12,12,12,1,1,0,0,0.034979456
+193342,144,sparse,hotspot,Destination LP rounding with integer prices,2,12,12,12,1,1,0,0,0.032608918
+193342,144,sparse,hotspot,Vertex-price routing,2,12,12,12,1,1,0,0,0.017370116
+193340,144,grid,hotspot,LP rounding with integer prices,2,9,9,9,1,1,0,0,0.462535706
+193340,144,grid,hotspot,Vertex-price routing,2,9,9,9,1,1,0,0,0.032246198
+193340,144,grid,hotspot,Destination LP rounding with integer prices,2,9,10,9,0,0,0,0,0.35278691
+193341,64,sparse,uniform,Vertex-price routing,2,9,9,9,1,1,0,0,0.008912574
+193341,64,sparse,uniform,Destination LP rounding with integer prices,2,9,9,9,1,1,0,0,0.018371585
+193341,64,sparse,uniform,LP rounding with integer prices,2,9,9,9,1,1,0,0,0.018015462
+193342,64,sparse,uniform,Vertex-price routing,2,9,9,9,1,1,0,0,0.009010681
+193342,64,sparse,uniform,LP rounding with integer prices,2,9,9,9,1,1,0,0,0.018861142
+193342,64,sparse,uniform,Destination LP rounding with integer prices,2,9,9,9,1,1,0,0,0.01922039
+193343,144,grid,hotspot,Vertex-price routing,3,9,9,9,1,1,0,0,0.027758758
+193343,144,grid,hotspot,Destination LP rounding with integer prices,3,9,9,9,1,1,0,0,0.361138511
+193343,144,grid,hotspot,LP rounding with integer prices,3,9,9,9,1,1,0,0,0.567161712
+193340,64,grid,hotspot,LP rounding with integer prices,3,7,7,7,1,1,0,0,0.052211929
+193340,64,grid,hotspot,Vertex-price routing,3,7,7,7,1,1,0,0,0.205121072
+193340,64,grid,hotspot,Destination LP rounding with integer prices,3,7,7,7,1,1,0,0,0.035793399
+193343,144,layered,uniform,LP rounding with integer prices,3,6,6,4,1,0,0,0,1.959147531
+193343,144,layered,uniform,Destination LP rounding with integer prices,3,6,6,4,1,0,0,0,1.94671599
+193343,144,layered,uniform,Vertex-price routing,3,6,6,6,1,1,0,0,0.025801005
+193343,144,sparse,hotspot,Vertex-price routing,3,17,17,17,1,1,0,0,0.01696814
+193343,144,sparse,hotspot,Destination LP rounding with integer prices,3,17,17,17,1,1,0,0,0.033269489
+193343,144,sparse,hotspot,LP rounding with integer prices,3,17,17,17,1,1,0,0,0.034163941
+193343,64,layered,hotspot,Destination LP rounding with integer prices,3,3,3,3,1,1,0,0,0.055987394
+193343,64,layered,hotspot,Vertex-price routing,3,3,3,3,1,1,0,0,0.010922929
+193343,64,layered,hotspot,LP rounding with integer prices,3,3,3,3,1,1,0,0,0.16271331
+193342,64,geometric,uniform,Vertex-price routing,3,27,27,27,1,1,0,0,0.010668802
+193342,64,geometric,uniform,Destination LP rounding with integer prices,3,27,27,27,1,1,0,0,0.0290192
+193342,64,geometric,uniform,LP rounding with integer prices,3,27,27,27,1,1,0,0,0.02732565
+193342,144,layered,uniform,Destination LP rounding with integer prices,3,6,6,4,1,0,0,0,1.941864309
+193342,144,layered,uniform,LP rounding with integer prices,3,6,6,4,1,0,0,0,1.95297769
+193342,144,layered,uniform,Vertex-price routing,3,6,6,6,1,1,0,0,0.026827244
+193343,64,sparse,uniform,Destination LP rounding with integer prices,3,8,8,8,1,1,0,0,0.020317132
+193343,64,sparse,uniform,Vertex-price routing,3,8,8,8,1,1,0,0,0.009594075
+193343,64,sparse,uniform,LP rounding with integer prices,3,8,8,8,1,1,0,0,0.020795726
+193340,144,grid,hotspot,Vertex-price routing,3,9,9,9,1,1,0,0,0.034895614
+193340,144,grid,hotspot,LP rounding with integer prices,3,9,9,9,1,1,0,0,0.498893071
+193340,144,grid,hotspot,Destination LP rounding with integer prices,3,9,10,9,0,0,0,0,0.391428147
+193342,64,sparse,uniform,Vertex-price routing,3,9,9,9,1,1,0,0,0.0108556
+193342,64,sparse,uniform,LP rounding with integer prices,3,9,9,9,1,1,0,0,0.019859578
+193342,64,sparse,uniform,Destination LP rounding with integer prices,3,9,9,9,1,1,0,0,0.019876012
+193340,64,geometric,hotspot,LP rounding with integer prices,3,11,11,11,1,1,0,0,0.029096822
+193340,64,geometric,hotspot,Vertex-price routing,3,11,11,11,1,1,0,0,0.013805855
+193340,64,geometric,hotspot,Destination LP rounding with integer prices,3,11,11,11,1,1,0,0,0.03054918
+193342,144,grid,hotspot,Vertex-price routing,3,9,9,9,1,1,0,0,0.042282477
+193342,144,grid,hotspot,Destination LP rounding with integer prices,3,9,10,9,0,0,0,0,0.620413741
+193342,144,grid,hotspot,LP rounding with integer prices,3,9,10,9,0,0,0,0,0.962475668
+193341,144,grid,hotspot,LP rounding with integer prices,3,10,10,10,1,1,0,0,0.348529258
+193341,144,grid,hotspot,Destination LP rounding with integer prices,3,10,10,10,1,1,0,0,0.239472109
+193341,144,grid,hotspot,Vertex-price routing,3,10,10,10,1,1,0,0,0.201967214
+193342,144,geometric,hotspot,Destination LP rounding with integer prices,3,19,19,19,1,1,0,0,0.105497557
+193342,144,geometric,hotspot,Vertex-price routing,3,19,19,19,1,1,0,0,0.242818912
+193342,144,geometric,hotspot,LP rounding with integer prices,3,19,19,19,1,1,0,0,0.101325344
+193342,64,layered,hotspot,Destination LP rounding with integer prices,3,5,5,5,1,1,0,0,0.058097982
+193342,64,layered,hotspot,Vertex-price routing,3,5,5,5,1,1,0,0,0.011421997
+193342,64,layered,hotspot,LP rounding with integer prices,3,5,5,5,1,1,0,0,0.347445116
+193340,144,grid,uniform,LP rounding with integer prices,3,8,9,8,0,0,0,0,0.890037986
+193340,144,grid,uniform,Destination LP rounding with integer prices,3,8,9,8,0,0,0,0,0.938267323
+193340,144,grid,uniform,Vertex-price routing,3,8,8,8,1,1,0,0,0.03635019
+193340,64,geometric,uniform,Vertex-price routing,3,9,9,9,1,1,0,0,0.010299737
+193340,64,geometric,uniform,Destination LP rounding with integer prices,3,9,9,9,1,1,0,0,0.027092975
+193340,64,geometric,uniform,LP rounding with integer prices,3,9,9,9,1,1,0,0,0.026622769
+193343,64,grid,hotspot,Vertex-price routing,3,7,7,7,1,1,0,0,0.206724618
+193343,64,grid,hotspot,Destination LP rounding with integer prices,3,7,7,7,1,1,0,0,0.04758936
+193343,64,grid,hotspot,LP rounding with integer prices,3,7,7,7,1,1,0,0,0.049203479
+193342,64,sparse,hotspot,LP rounding with integer prices,3,12,12,12,1,1,0,0,0.01882572
+193342,64,sparse,hotspot,Destination LP rounding with integer prices,3,12,12,12,1,1,0,0,0.018867147
+193342,64,sparse,hotspot,Vertex-price routing,3,12,12,12,1,1,0,0,0.009414202
+193343,64,geometric,uniform,Destination LP rounding with integer prices,3,12,12,12,1,1,0,0,0.038742337
+193343,64,geometric,uniform,Vertex-price routing,3,12,12,12,1,1,0,0,0.015226207
+193343,64,geometric,uniform,LP rounding with integer prices,3,12,12,12,1,1,0,0,0.032611637
+193341,64,grid,uniform,Vertex-price routing,3,6,6,6,1,1,0,0,0.009459916
+193341,64,grid,uniform,Destination LP rounding with integer prices,3,6,6,6,1,1,0,0,0.051771464
+193341,64,grid,uniform,LP rounding with integer prices,3,6,6,6,1,1,0,0,0.04708909
+193343,64,grid,uniform,LP rounding with integer prices,3,6,6,6,1,1,0,0,0.046016139
+193343,64,grid,uniform,Destination LP rounding with integer prices,3,6,6,6,1,1,0,0,0.062513226
+193343,64,grid,uniform,Vertex-price routing,3,6,6,6,1,1,0,0,0.013358887
+193342,64,grid,hotspot,LP rounding with integer prices,3,8,8,8,1,1,0,0,0.042798072
+193342,64,grid,hotspot,Destination LP rounding with integer prices,3,8,8,8,1,1,0,0,0.044892189
+193342,64,grid,hotspot,Vertex-price routing,3,8,8,8,1,1,0,0,0.199472941
+193342,64,grid,uniform,LP rounding with integer prices,3,6,6,6,1,1,0,0,0.057392778
+193342,64,grid,uniform,Vertex-price routing,3,6,6,6,1,1,0,0,0.010612001
+193342,64,grid,uniform,Destination LP rounding with integer prices,3,6,6,6,1,1,0,0,0.05175572
+193342,64,layered,uniform,Vertex-price routing,3,4,4,4,1,1,0,0,0.011198009
+193342,64,layered,uniform,LP rounding with integer prices,3,4,4,4,1,1,0,0,0.176400483
+193342,64,layered,uniform,Destination LP rounding with integer prices,3,4,4,4,1,1,0,0,0.095153751
+193340,64,layered,uniform,Vertex-price routing,3,4,4,4,1,1,0,0,0.011738782
+193340,64,layered,uniform,LP rounding with integer prices,3,4,4,4,1,1,0,0,0.244879422
+193340,64,layered,uniform,Destination LP rounding with integer prices,3,4,4,4,1,1,0,0,0.090592151
+193343,64,geometric,hotspot,Vertex-price routing,3,15,15,15,1,1,0,0,0.010248814
+193343,64,geometric,hotspot,Destination LP rounding with integer prices,3,15,15,15,1,1,0,0,0.026627218
+193343,64,geometric,hotspot,LP rounding with integer prices,3,15,15,15,1,1,0,0,0.024691083
+193340,64,layered,hotspot,Destination LP rounding with integer prices,3,4,4,4,1,1,0,0,0.061810475
+193340,64,layered,hotspot,LP rounding with integer prices,3,4,4,4,1,1,0,0,0.28269862
+193340,64,layered,hotspot,Vertex-price routing,3,4,4,4,1,1,0,0,0.010062523
+193341,144,layered,uniform,Vertex-price routing,3,6,6,6,1,1,0,0,0.024806464
+193341,144,layered,uniform,Destination LP rounding with integer prices,3,6,6,4,1,0,0,0,1.941536064
+193341,144,layered,uniform,LP rounding with integer prices,3,6,6,4,1,0,0,0,1.96202884
+193343,64,layered,uniform,LP rounding with integer prices,3,3,3,3,1,1,0,0,0.172572515
+193343,64,layered,uniform,Vertex-price routing,3,3,3,3,1,1,0,0,0.011331457
+193343,64,layered,uniform,Destination LP rounding with integer prices,3,3,3,3,1,1,0,0,0.09860704
+193341,64,geometric,hotspot,LP rounding with integer prices,3,4,4,4,1,1,0,0,0.029390428
+193341,64,geometric,hotspot,Vertex-price routing,3,4,4,4,1,1,0,0,0.19726735
+193341,64,geometric,hotspot,Destination LP rounding with integer prices,3,4,4,4,1,1,0,0,0.026902805
+193341,64,sparse,hotspot,Vertex-price routing,3,7,7,7,1,1,0,0,0.188691179
+193341,64,sparse,hotspot,Destination LP rounding with integer prices,3,7,7,7,1,1,0,0,0.01734431
+193341,64,sparse,hotspot,LP rounding with integer prices,3,7,7,7,1,1,0,0,0.017612102
+193340,144,layered,uniform,LP rounding with integer prices,3,5,5,4,1,0,0,0,1.957273429
+193340,144,layered,uniform,Vertex-price routing,3,5,5,5,1,1,0,0,0.027028162
+193340,144,layered,uniform,Destination LP rounding with integer prices,3,5,5,4,1,0,0,0,1.946158291
+193341,64,layered,uniform,Destination LP rounding with integer prices,3,3,3,3,1,1,0,0,0.083071988
+193341,64,layered,uniform,Vertex-price routing,3,3,3,3,1,1,0,0,0.01013295
+193341,64,layered,uniform,LP rounding with integer prices,3,3,3,3,1,1,0,0,0.172513227
+193341,64,geometric,uniform,Destination LP rounding with integer prices,3,4,4,4,1,1,0,0,0.031206374
+193341,64,geometric,uniform,Vertex-price routing,3,4,4,4,1,1,0,0,0.200827593
+193341,64,geometric,uniform,LP rounding with integer prices,3,4,4,4,1,1,0,0,0.031618193
+193340,144,layered,hotspot,Vertex-price routing,3,5,5,5,1,1,0,0,0.023415524
+193340,144,layered,hotspot,LP rounding with integer prices,3,5,5,4,1,0,0,0,1.952492254
+193340,144,layered,hotspot,Destination LP rounding with integer prices,3,5,5,4,1,0,0,0,1.943141796
+193340,144,geometric,uniform,Destination LP rounding with integer prices,3,12,12,12,1,1,0,0,0.084778494
+193340,144,geometric,uniform,Vertex-price routing,3,12,12,12,1,1,0,0,0.021387122
+193340,144,geometric,uniform,LP rounding with integer prices,3,12,12,12,1,1,0,0,0.077662457
+193340,144,geometric,hotspot,LP rounding with integer prices,3,11,11,11,1,1,0,0,0.093994491
+193340,144,geometric,hotspot,Vertex-price routing,3,11,11,11,1,1,0,0,0.030342686
+193340,144,geometric,hotspot,Destination LP rounding with integer prices,3,11,11,11,1,1,0,0,0.098527037
+193343,144,grid,uniform,Vertex-price routing,3,9,9,9,1,1,0,0,0.642219619
+193343,144,grid,uniform,LP rounding with integer prices,3,9,9,9,1,1,0,0,0.438637022
+193343,144,grid,uniform,Destination LP rounding with integer prices,3,9,9,9,1,1,0,0,0.457419371
+193342,144,layered,hotspot,Vertex-price routing,3,6,6,6,1,1,0,0,0.024184381
+193342,144,layered,hotspot,Destination LP rounding with integer prices,3,6,6,6,1,1,0,0,1.379291079
+193342,144,layered,hotspot,LP rounding with integer prices,3,6,6,4,1,0,0,0,1.951433747
+193342,64,geometric,hotspot,Destination LP rounding with integer prices,3,35,35,35,1,1,0,0,0.022412322
+193342,64,geometric,hotspot,LP rounding with integer prices,3,35,35,35,1,1,0,0,0.024795204
+193342,64,geometric,hotspot,Vertex-price routing,3,35,35,35,1,1,0,0,0.009212528
+193343,64,sparse,hotspot,Destination LP rounding with integer prices,3,15,15,15,1,1,0,0,0.01680579
+193343,64,sparse,hotspot,LP rounding with integer prices,3,15,15,15,1,1,0,0,0.016632296
+193343,64,sparse,hotspot,Vertex-price routing,3,15,15,15,1,1,0,0,0.009071018
+193341,64,sparse,uniform,Destination LP rounding with integer prices,3,9,9,9,1,1,0,0,0.02744594
+193341,64,sparse,uniform,LP rounding with integer prices,3,9,9,9,1,1,0,0,0.018538073
+193341,64,sparse,uniform,Vertex-price routing,3,9,9,9,1,1,0,0,0.007888721
+193340,64,grid,uniform,LP rounding with integer prices,3,6,6,6,1,1,0,0,0.041387231
+193340,64,grid,uniform,Destination LP rounding with integer prices,3,6,6,6,1,1,0,0,0.042770954
+193340,64,grid,uniform,Vertex-price routing,3,6,6,6,1,1,0,0,0.008629827
+193340,64,sparse,uniform,Vertex-price routing,3,7,7,7,1,1,0,0,0.008666435
+193340,64,sparse,uniform,Destination LP rounding with integer prices,3,7,7,7,1,1,0,0,0.018829165
+193340,64,sparse,uniform,LP rounding with integer prices,3,7,7,7,1,1,0,0,0.019013031
+193343,144,geometric,hotspot,Destination LP rounding with integer prices,3,14,14,14,1,1,0,0,0.085658475
+193343,144,geometric,hotspot,Vertex-price routing,3,14,14,14,1,1,0,0,0.028185946
+193343,144,geometric,hotspot,LP rounding with integer prices,3,14,14,14,1,1,0,0,0.085553248
+193341,144,geometric,uniform,Destination LP rounding with integer prices,3,15,15,15,1,1,0,0,0.118051056
+193341,144,geometric,uniform,LP rounding with integer prices,3,15,15,15,1,1,0,0,0.093425895
+193341,144,geometric,uniform,Vertex-price routing,3,15,15,15,1,1,0,0,0.030688311
+193341,144,layered,hotspot,Destination LP rounding with integer prices,3,6,6,6,1,1,0,0,0.976291914
+193341,144,layered,hotspot,LP rounding with integer prices,3,6,6,4,1,0,0,0,1.962483076
+193341,144,layered,hotspot,Vertex-price routing,3,6,6,6,1,1,0,0,0.02317912
+193342,144,geometric,uniform,Vertex-price routing,3,10,10,10,1,1,0,0,0.258080319
+193342,144,geometric,uniform,LP rounding with integer prices,3,10,10,10,1,1,0,0,0.109235015
+193342,144,geometric,uniform,Destination LP rounding with integer prices,3,10,10,10,1,1,0,0,0.119608385
+193340,64,sparse,hotspot,Destination LP rounding with integer prices,3,7,7,7,1,1,0,0,0.01726921
+193340,64,sparse,hotspot,Vertex-price routing,3,7,7,7,1,1,0,0,0.008616793
+193340,64,sparse,hotspot,LP rounding with integer prices,3,7,7,7,1,1,0,0,0.018485001
+193343,144,layered,hotspot,LP rounding with integer prices,3,6,6,4,1,0,0,0,1.954824008
+193343,144,layered,hotspot,Destination LP rounding with integer prices,3,6,6,6,1,1,0,0,1.392396287
+193343,144,layered,hotspot,Vertex-price routing,3,6,6,6,1,1,0,0,0.023122431
+193343,144,sparse,uniform,Vertex-price routing,3,13,13,13,1,1,0,0,0.016226124
+193343,144,sparse,uniform,LP rounding with integer prices,3,13,13,13,1,1,0,0,0.047383379
+193343,144,sparse,uniform,Destination LP rounding with integer prices,3,13,13,13,1,1,0,0,0.046207729
+193341,144,sparse,hotspot,LP rounding with integer prices,3,16,16,16,1,1,0,0,0.033103077
+193341,144,sparse,hotspot,Vertex-price routing,3,16,16,16,1,1,0,0,0.017042806
+193341,144,sparse,hotspot,Destination LP rounding with integer prices,3,16,16,16,1,1,0,0,0.034509964
+193341,64,layered,hotspot,Destination LP rounding with integer prices,3,3,3,3,1,1,0,0,0.05351883
+193341,64,layered,hotspot,LP rounding with integer prices,3,3,3,3,1,1,0,0,0.180119216
+193341,64,layered,hotspot,Vertex-price routing,3,3,3,3,1,1,0,0,0.009964537
+193340,144,sparse,hotspot,Vertex-price routing,3,15,15,15,1,1,0,0,0.017234708
+193340,144,sparse,hotspot,LP rounding with integer prices,3,15,15,15,1,1,0,0,0.035556198
+193340,144,sparse,hotspot,Destination LP rounding with integer prices,3,15,15,15,1,1,0,0,0.034953301
+193341,64,grid,hotspot,LP rounding with integer prices,3,6,6,6,1,1,0,0,0.040556334
+193341,64,grid,hotspot,Vertex-price routing,3,6,6,6,1,1,0,0,0.015909181
+193341,64,grid,hotspot,Destination LP rounding with integer prices,3,6,6,6,1,1,0,0,0.059267242
+193343,144,geometric,uniform,Vertex-price routing,3,13,13,13,1,1,0,0,0.0236871
+193343,144,geometric,uniform,Destination LP rounding with integer prices,3,13,13,13,1,1,0,0,0.107538504
+193343,144,geometric,uniform,LP rounding with integer prices,3,13,13,13,1,1,0,0,0.096294791
+193341,144,sparse,uniform,LP rounding with integer prices,3,8,8,8,1,1,0,0,0.056770618
+193341,144,sparse,uniform,Vertex-price routing,3,8,8,8,1,1,0,0,0.022720705
+193341,144,sparse,uniform,Destination LP rounding with integer prices,3,8,8,8,1,1,0,0,0.072111846
+193341,144,grid,uniform,Destination LP rounding with integer prices,3,8,8,8,1,1,0,0,0.451333505
+193341,144,grid,uniform,Vertex-price routing,3,8,8,8,1,1,0,0,0.038291081
+193341,144,grid,uniform,LP rounding with integer prices,3,8,8,8,1,1,0,0,0.564848275
+193341,144,geometric,hotspot,Vertex-price routing,3,17,17,17,1,1,0,0,0.027040118
+193341,144,geometric,hotspot,LP rounding with integer prices,3,17,17,17,1,1,0,0,0.09807798
+193341,144,geometric,hotspot,Destination LP rounding with integer prices,3,17,17,17,1,1,0,0,0.099684624
+193342,144,sparse,hotspot,Vertex-price routing,3,12,12,12,1,1,0,0,0.017526154
+193342,144,sparse,hotspot,Destination LP rounding with integer prices,3,12,12,12,1,1,0,0,0.03500586
+193342,144,sparse,hotspot,LP rounding with integer prices,3,12,12,12,1,1,0,0,0.035286303
+193342,144,grid,uniform,Destination LP rounding with integer prices,3,8,8,8,1,1,0,0,0.638167939
+193342,144,grid,uniform,Vertex-price routing,3,8,8,8,1,1,0,0,0.028822999
+193342,144,grid,uniform,LP rounding with integer prices,3,8,8,8,1,1,0,0,0.603753924
+193342,144,sparse,uniform,Vertex-price routing,3,10,10,10,1,1,0,0,0.02342728
+193342,144,sparse,uniform,LP rounding with integer prices,3,10,10,10,1,1,0,0,0.059580294
+193342,144,sparse,uniform,Destination LP rounding with integer prices,3,10,10,10,1,1,0,0,0.071237489
+193340,144,sparse,uniform,Vertex-price routing,3,10,10,10,1,1,0,0,0.222418303
+193340,144,sparse,uniform,Destination LP rounding with integer prices,3,10,10,10,1,1,0,0,0.046397221
+193340,144,sparse,uniform,LP rounding with integer prices,3,10,10,10,1,1,0,0,0.046024841

@@ -1,0 +1,21 @@
+{
+  "planner": "Vertex-price routing",
+  "source_sha256_at_freeze": "dea98b4378cdf4775ae71e2adb2997c5e4f158aaf19bfc427f53e3f78b206aa0",
+  "public_module_sha256": "24ee4ddb45513d09fe3b2069b0790402661dd1db930cca9ed2033cf6bc3109c9",
+  "ast_sha256": {
+    "_prepare": "3bd8d0d85ac75d1faa8714c0e8b20416d5ae8edcfa1549b59706c943f32865c3",
+    "_displace": "3166ddbb2b0de6a0bf9d10dea8c800d630bd6a5f29b8027c07bdcb78712974b3",
+    "warm_kernels": "f3d98d607fc431fd046bdbcc6586d97637c831eb95f70d905549088479d18ea5",
+    "_eject": "f0ff3dff6ae772c8fef64535eebb31897132d4b2d6e81752dcc6a03c26da5603",
+    "run": "1876a4f644e7bee92240b1334ccd3e0a23160d87cbc0f70f1dc4befcccf1268c"
+  },
+  "method_comparison": "Each selected planner function has the same Python syntax tree under Python 3.10 as its frozen study implementation. The public source changes the module import path and clarifies one comment.",
+  "software": {
+    "python": "3.10.12",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "networkx": "3.4.2",
+    "numba": "0.65.1",
+    "llvmlite": "0.47.0"
+  }
+}

@@ -1,0 +1,1045 @@
+{
+  "cpu": 3,
+  "seconds": 2.0,
+  "seed": 326143,
+  "sources": {
+    "confirm.py": "0ba34427d45fd43104088a786f9f33c38e41151f87761b701affecb9ac175bd3",
+    "vertex_forwarding/formulations.py": "fe3faebc0e802a4a745ca857164a59ca258a5f2116ec1483c0814ea9fb9dac25",
+    "vertex_forwarding/__init__.py": "ac370cef419a63dc8f62d67e85261c2ae38b1f0f597d4488fce4ebddc74978e0",
+    "vertex_forwarding/audit.py": "f2b84abc28f72f9cfe6f65975bd6613af1468bc84cb7dd26e2b80268e531513f",
+    "vertex_forwarding/core.py": "d15b85dba15de1c0b9f9fd5b826aeb254ec3772562bf083367a5753a1639a102",
+    "vertex_forwarding/prices.py": "93e40d643845e7227ebdf303f443ba3627264a3b7593ebce0d2f7b3702aa9872",
+    "vertex_forwarding/planner.py": "24ee4ddb45513d09fe3b2069b0790402661dd1db930cca9ed2033cf6bc3109c9",
+    "vertex_forwarding/runtime.py": "9fd2451f585f57c5057402082259394552c872009ceec4d73d2ac53df4c9b981",
+    "vertex_forwarding/residual.py": "df77c1cde30ff1aa5f25e753a6be74102c35d50d2e1605b24881c1608274cf86",
+    "vertex_forwarding/search.py": "d36dff79dce7309d59139d8bb921dfebadf57c1476e484d5de07e379fdff52e2",
+    "diagnostics/sensitivity.py": "24fb7dc2ef44552e3a26866f358becdd1008c6802f8691abaf7e37dd9ef0ff2d",
+    "data/confirmation.jsonl.gz": "788559fe37e4597b2d06605df9c046a21847f22cedcd70da2491b342455d4812"
+  },
+  "jobs": [
+    [
+      18,
+      "Published settings"
+    ],
+    [
+      18,
+      "Half displacement slices"
+    ],
+    [
+      18,
+      "Overload penalty 100"
+    ],
+    [
+      18,
+      "Four construction passes"
+    ],
+    [
+      34,
+      "Published settings"
+    ],
+    [
+      34,
+      "Four construction passes"
+    ],
+    [
+      34,
+      "Overload penalty 100"
+    ],
+    [
+      34,
+      "Half displacement slices"
+    ],
+    [
+      25,
+      "Four construction passes"
+    ],
+    [
+      25,
+      "Published settings"
+    ],
+    [
+      25,
+      "Overload penalty 100"
+    ],
+    [
+      25,
+      "Half displacement slices"
+    ],
+    [
+      19,
+      "Half displacement slices"
+    ],
+    [
+      19,
+      "Published settings"
+    ],
+    [
+      19,
+      "Overload penalty 100"
+    ],
+    [
+      19,
+      "Four construction passes"
+    ],
+    [
+      40,
+      "Half displacement slices"
+    ],
+    [
+      40,
+      "Four construction passes"
+    ],
+    [
+      40,
+      "Published settings"
+    ],
+    [
+      40,
+      "Overload penalty 100"
+    ],
+    [
+      27,
+      "Four construction passes"
+    ],
+    [
+      27,
+      "Overload penalty 100"
+    ],
+    [
+      27,
+      "Published settings"
+    ],
+    [
+      27,
+      "Half displacement slices"
+    ],
+    [
+      9,
+      "Published settings"
+    ],
+    [
+      9,
+      "Half displacement slices"
+    ],
+    [
+      9,
+      "Overload penalty 100"
+    ],
+    [
+      9,
+      "Four construction passes"
+    ],
+    [
+      43,
+      "Overload penalty 100"
+    ],
+    [
+      43,
+      "Published settings"
+    ],
+    [
+      43,
+      "Four construction passes"
+    ],
+    [
+      43,
+      "Half displacement slices"
+    ],
+    [
+      38,
+      "Published settings"
+    ],
+    [
+      38,
+      "Half displacement slices"
+    ],
+    [
+      38,
+      "Four construction passes"
+    ],
+    [
+      38,
+      "Overload penalty 100"
+    ],
+    [
+      63,
+      "Published settings"
+    ],
+    [
+      63,
+      "Four construction passes"
+    ],
+    [
+      63,
+      "Half displacement slices"
+    ],
+    [
+      63,
+      "Overload penalty 100"
+    ],
+    [
+      42,
+      "Half displacement slices"
+    ],
+    [
+      42,
+      "Four construction passes"
+    ],
+    [
+      42,
+      "Overload penalty 100"
+    ],
+    [
+      42,
+      "Published settings"
+    ],
+    [
+      52,
+      "Half displacement slices"
+    ],
+    [
+      52,
+      "Overload penalty 100"
+    ],
+    [
+      52,
+      "Published settings"
+    ],
+    [
+      52,
+      "Four construction passes"
+    ],
+    [
+      12,
+      "Half displacement slices"
+    ],
+    [
+      12,
+      "Four construction passes"
+    ],
+    [
+      12,
+      "Overload penalty 100"
+    ],
+    [
+      12,
+      "Published settings"
+    ],
+    [
+      60,
+      "Overload penalty 100"
+    ],
+    [
+      60,
+      "Published settings"
+    ],
+    [
+      60,
+      "Half displacement slices"
+    ],
+    [
+      60,
+      "Four construction passes"
+    ],
+    [
+      20,
+      "Half displacement slices"
+    ],
+    [
+      20,
+      "Four construction passes"
+    ],
+    [
+      20,
+      "Published settings"
+    ],
+    [
+      20,
+      "Overload penalty 100"
+    ],
+    [
+      28,
+      "Published settings"
+    ],
+    [
+      28,
+      "Half displacement slices"
+    ],
+    [
+      28,
+      "Four construction passes"
+    ],
+    [
+      28,
+      "Overload penalty 100"
+    ],
+    [
+      50,
+      "Half displacement slices"
+    ],
+    [
+      50,
+      "Overload penalty 100"
+    ],
+    [
+      50,
+      "Four construction passes"
+    ],
+    [
+      50,
+      "Published settings"
+    ],
+    [
+      3,
+      "Half displacement slices"
+    ],
+    [
+      3,
+      "Four construction passes"
+    ],
+    [
+      3,
+      "Published settings"
+    ],
+    [
+      3,
+      "Overload penalty 100"
+    ],
+    [
+      37,
+      "Half displacement slices"
+    ],
+    [
+      37,
+      "Published settings"
+    ],
+    [
+      37,
+      "Four construction passes"
+    ],
+    [
+      37,
+      "Overload penalty 100"
+    ],
+    [
+      57,
+      "Overload penalty 100"
+    ],
+    [
+      57,
+      "Published settings"
+    ],
+    [
+      57,
+      "Half displacement slices"
+    ],
+    [
+      57,
+      "Four construction passes"
+    ],
+    [
+      11,
+      "Published settings"
+    ],
+    [
+      11,
+      "Four construction passes"
+    ],
+    [
+      11,
+      "Overload penalty 100"
+    ],
+    [
+      11,
+      "Half displacement slices"
+    ],
+    [
+      58,
+      "Overload penalty 100"
+    ],
+    [
+      58,
+      "Published settings"
+    ],
+    [
+      58,
+      "Half displacement slices"
+    ],
+    [
+      58,
+      "Four construction passes"
+    ],
+    [
+      4,
+      "Overload penalty 100"
+    ],
+    [
+      4,
+      "Half displacement slices"
+    ],
+    [
+      4,
+      "Four construction passes"
+    ],
+    [
+      4,
+      "Published settings"
+    ],
+    [
+      39,
+      "Published settings"
+    ],
+    [
+      39,
+      "Four construction passes"
+    ],
+    [
+      39,
+      "Overload penalty 100"
+    ],
+    [
+      39,
+      "Half displacement slices"
+    ],
+    [
+      53,
+      "Half displacement slices"
+    ],
+    [
+      53,
+      "Published settings"
+    ],
+    [
+      53,
+      "Four construction passes"
+    ],
+    [
+      53,
+      "Overload penalty 100"
+    ],
+    [
+      33,
+      "Published settings"
+    ],
+    [
+      33,
+      "Overload penalty 100"
+    ],
+    [
+      33,
+      "Four construction passes"
+    ],
+    [
+      33,
+      "Half displacement slices"
+    ],
+    [
+      5,
+      "Overload penalty 100"
+    ],
+    [
+      5,
+      "Half displacement slices"
+    ],
+    [
+      5,
+      "Published settings"
+    ],
+    [
+      5,
+      "Four construction passes"
+    ],
+    [
+      36,
+      "Four construction passes"
+    ],
+    [
+      36,
+      "Half displacement slices"
+    ],
+    [
+      36,
+      "Overload penalty 100"
+    ],
+    [
+      36,
+      "Published settings"
+    ],
+    [
+      62,
+      "Four construction passes"
+    ],
+    [
+      62,
+      "Half displacement slices"
+    ],
+    [
+      62,
+      "Overload penalty 100"
+    ],
+    [
+      62,
+      "Published settings"
+    ],
+    [
+      48,
+      "Published settings"
+    ],
+    [
+      48,
+      "Four construction passes"
+    ],
+    [
+      48,
+      "Overload penalty 100"
+    ],
+    [
+      48,
+      "Half displacement slices"
+    ],
+    [
+      14,
+      "Four construction passes"
+    ],
+    [
+      14,
+      "Overload penalty 100"
+    ],
+    [
+      14,
+      "Half displacement slices"
+    ],
+    [
+      14,
+      "Published settings"
+    ],
+    [
+      49,
+      "Published settings"
+    ],
+    [
+      49,
+      "Half displacement slices"
+    ],
+    [
+      49,
+      "Overload penalty 100"
+    ],
+    [
+      49,
+      "Four construction passes"
+    ],
+    [
+      21,
+      "Four construction passes"
+    ],
+    [
+      21,
+      "Published settings"
+    ],
+    [
+      21,
+      "Half displacement slices"
+    ],
+    [
+      21,
+      "Overload penalty 100"
+    ],
+    [
+      46,
+      "Published settings"
+    ],
+    [
+      46,
+      "Half displacement slices"
+    ],
+    [
+      46,
+      "Overload penalty 100"
+    ],
+    [
+      46,
+      "Four construction passes"
+    ],
+    [
+      17,
+      "Four construction passes"
+    ],
+    [
+      17,
+      "Overload penalty 100"
+    ],
+    [
+      17,
+      "Half displacement slices"
+    ],
+    [
+      17,
+      "Published settings"
+    ],
+    [
+      56,
+      "Half displacement slices"
+    ],
+    [
+      56,
+      "Overload penalty 100"
+    ],
+    [
+      56,
+      "Four construction passes"
+    ],
+    [
+      56,
+      "Published settings"
+    ],
+    [
+      6,
+      "Half displacement slices"
+    ],
+    [
+      6,
+      "Published settings"
+    ],
+    [
+      6,
+      "Overload penalty 100"
+    ],
+    [
+      6,
+      "Four construction passes"
+    ],
+    [
+      2,
+      "Half displacement slices"
+    ],
+    [
+      2,
+      "Published settings"
+    ],
+    [
+      2,
+      "Overload penalty 100"
+    ],
+    [
+      2,
+      "Four construction passes"
+    ],
+    [
+      10,
+      "Overload penalty 100"
+    ],
+    [
+      10,
+      "Half displacement slices"
+    ],
+    [
+      10,
+      "Published settings"
+    ],
+    [
+      10,
+      "Four construction passes"
+    ],
+    [
+      51,
+      "Published settings"
+    ],
+    [
+      51,
+      "Overload penalty 100"
+    ],
+    [
+      51,
+      "Four construction passes"
+    ],
+    [
+      51,
+      "Half displacement slices"
+    ],
+    [
+      7,
+      "Four construction passes"
+    ],
+    [
+      7,
+      "Half displacement slices"
+    ],
+    [
+      7,
+      "Overload penalty 100"
+    ],
+    [
+      7,
+      "Published settings"
+    ],
+    [
+      24,
+      "Published settings"
+    ],
+    [
+      24,
+      "Half displacement slices"
+    ],
+    [
+      24,
+      "Overload penalty 100"
+    ],
+    [
+      24,
+      "Four construction passes"
+    ],
+    [
+      55,
+      "Published settings"
+    ],
+    [
+      55,
+      "Four construction passes"
+    ],
+    [
+      55,
+      "Half displacement slices"
+    ],
+    [
+      55,
+      "Overload penalty 100"
+    ],
+    [
+      47,
+      "Overload penalty 100"
+    ],
+    [
+      47,
+      "Published settings"
+    ],
+    [
+      47,
+      "Half displacement slices"
+    ],
+    [
+      47,
+      "Four construction passes"
+    ],
+    [
+      0,
+      "Four construction passes"
+    ],
+    [
+      0,
+      "Published settings"
+    ],
+    [
+      0,
+      "Half displacement slices"
+    ],
+    [
+      0,
+      "Overload penalty 100"
+    ],
+    [
+      22,
+      "Published settings"
+    ],
+    [
+      22,
+      "Overload penalty 100"
+    ],
+    [
+      22,
+      "Four construction passes"
+    ],
+    [
+      22,
+      "Half displacement slices"
+    ],
+    [
+      15,
+      "Overload penalty 100"
+    ],
+    [
+      15,
+      "Half displacement slices"
+    ],
+    [
+      15,
+      "Four construction passes"
+    ],
+    [
+      15,
+      "Published settings"
+    ],
+    [
+      54,
+      "Four construction passes"
+    ],
+    [
+      54,
+      "Overload penalty 100"
+    ],
+    [
+      54,
+      "Published settings"
+    ],
+    [
+      54,
+      "Half displacement slices"
+    ],
+    [
+      8,
+      "Overload penalty 100"
+    ],
+    [
+      8,
+      "Half displacement slices"
+    ],
+    [
+      8,
+      "Published settings"
+    ],
+    [
+      8,
+      "Four construction passes"
+    ],
+    [
+      30,
+      "Published settings"
+    ],
+    [
+      30,
+      "Four construction passes"
+    ],
+    [
+      30,
+      "Half displacement slices"
+    ],
+    [
+      30,
+      "Overload penalty 100"
+    ],
+    [
+      32,
+      "Half displacement slices"
+    ],
+    [
+      32,
+      "Four construction passes"
+    ],
+    [
+      32,
+      "Published settings"
+    ],
+    [
+      32,
+      "Overload penalty 100"
+    ],
+    [
+      16,
+      "Half displacement slices"
+    ],
+    [
+      16,
+      "Overload penalty 100"
+    ],
+    [
+      16,
+      "Four construction passes"
+    ],
+    [
+      16,
+      "Published settings"
+    ],
+    [
+      45,
+      "Overload penalty 100"
+    ],
+    [
+      45,
+      "Half displacement slices"
+    ],
+    [
+      45,
+      "Four construction passes"
+    ],
+    [
+      45,
+      "Published settings"
+    ],
+    [
+      61,
+      "Overload penalty 100"
+    ],
+    [
+      61,
+      "Published settings"
+    ],
+    [
+      61,
+      "Half displacement slices"
+    ],
+    [
+      61,
+      "Four construction passes"
+    ],
+    [
+      41,
+      "Half displacement slices"
+    ],
+    [
+      41,
+      "Four construction passes"
+    ],
+    [
+      41,
+      "Published settings"
+    ],
+    [
+      41,
+      "Overload penalty 100"
+    ],
+    [
+      59,
+      "Published settings"
+    ],
+    [
+      59,
+      "Four construction passes"
+    ],
+    [
+      59,
+      "Overload penalty 100"
+    ],
+    [
+      59,
+      "Half displacement slices"
+    ],
+    [
+      29,
+      "Half displacement slices"
+    ],
+    [
+      29,
+      "Overload penalty 100"
+    ],
+    [
+      29,
+      "Published settings"
+    ],
+    [
+      29,
+      "Four construction passes"
+    ],
+    [
+      1,
+      "Published settings"
+    ],
+    [
+      1,
+      "Overload penalty 100"
+    ],
+    [
+      1,
+      "Half displacement slices"
+    ],
+    [
+      1,
+      "Four construction passes"
+    ],
+    [
+      44,
+      "Half displacement slices"
+    ],
+    [
+      44,
+      "Four construction passes"
+    ],
+    [
+      44,
+      "Published settings"
+    ],
+    [
+      44,
+      "Overload penalty 100"
+    ],
+    [
+      31,
+      "Four construction passes"
+    ],
+    [
+      31,
+      "Half displacement slices"
+    ],
+    [
+      31,
+      "Overload penalty 100"
+    ],
+    [
+      31,
+      "Published settings"
+    ],
+    [
+      23,
+      "Four construction passes"
+    ],
+    [
+      23,
+      "Published settings"
+    ],
+    [
+      23,
+      "Half displacement slices"
+    ],
+    [
+      23,
+      "Overload penalty 100"
+    ],
+    [
+      26,
+      "Four construction passes"
+    ],
+    [
+      26,
+      "Half displacement slices"
+    ],
+    [
+      26,
+      "Published settings"
+    ],
+    [
+      26,
+      "Overload penalty 100"
+    ],
+    [
+      13,
+      "Four construction passes"
+    ],
+    [
+      13,
+      "Overload penalty 100"
+    ],
+    [
+      13,
+      "Half displacement slices"
+    ],
+    [
+      13,
+      "Published settings"
+    ],
+    [
+      35,
+      "Published settings"
+    ],
+    [
+      35,
+      "Four construction passes"
+    ],
+    [
+      35,
+      "Half displacement slices"
+    ],
+    [
+      35,
+      "Overload penalty 100"
+    ]
+  ]
+}

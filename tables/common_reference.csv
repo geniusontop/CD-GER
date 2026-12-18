@@ -1,0 +1,15 @@
+cohort,method,cases,available,optimal_against_common_witness,own_exact,own_numerical_only
+confirmation,Destination MILP,64,64,57,0,49
+confirmation,Dijkstra,64,64,1,0,0
+confirmation,ECMP,64,64,0,0,0
+confirmation,Greedy+local,64,64,43,0,0
+confirmation,LP + rounding,64,64,62,0,54
+confirmation,Raw MILP,64,64,59,0,51
+confirmation,Vertex-price routing,64,64,64,64,0
+primary,Destination MILP,64,64,57,1,48
+primary,Dijkstra,64,64,0,0,0
+primary,ECMP,64,64,0,0,0
+primary,Greedy+local,64,64,39,0,0
+primary,LP + rounding,64,64,60,1,51
+primary,Raw MILP,64,64,59,1,50
+primary,Vertex-price routing,64,64,64,64,0

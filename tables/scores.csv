@@ -1,0 +1,28 @@
+cohort,method,cases,available_routes,certified,integer_verified,mean_peak,median_s,mean_s,cutoffs,clock
+confirmation,Destination MILP,64,64,49,0,9.484375,0.0949920965,0.5429946820625,5,two-second total deadline
+confirmation,Dijkstra,64,64,0,0,25.78125,0.033143715000000004,0.045479754625,0,two-second total deadline
+confirmation,ECMP,64,64,0,0,15.203125,0.020029411,0.023824861031250002,0,two-second total deadline
+confirmation,Greedy+local,64,64,0,0,9.734375,0.013418264,0.015934245203125,0,two-second total deadline
+confirmation,LP + rounding,64,64,54,0,9.40625,0.057671244999999996,0.37616966659375,0,two-second total deadline
+confirmation,Raw MILP,64,64,51,0,9.453125,0.112557883,0.5579722780937499,9,two-second total deadline
+confirmation,Vertex-price routing,64,64,64,64,9.375,0.023097725,0.061987004765625,0,two-second total deadline
+earlier,Destination MILP,64,64,49,1,10.0625,0.08201517150000001,0.551719805859375,5,two-second total deadline
+earlier,Dijkstra,64,64,0,0,24.921875,0.0504963985,0.070945520671875,0,two-second total deadline
+earlier,ECMP,64,64,0,0,15.78125,0.028510421,0.034661649703125,0,two-second total deadline
+earlier,Greedy+local,64,64,0,0,10.53125,0.018538875,0.020097344234374998,0,two-second total deadline
+earlier,LP + rounding,64,64,50,0,10.015625,0.0738200135,0.411528310453125,0,two-second total deadline
+earlier,Raw MILP,64,64,50,1,10.046875,0.119111821,0.57093295328125,11,two-second total deadline
+earlier,Vertex-price routing,64,64,63,62,9.953125,0.020784157499999997,0.104699390171875,0,two-second total deadline
+historical,Dijkstra,480,480,0,,24.789583333333333,0.0128027165004596,0.018804978335438184,,archived per-solve study
+historical,ECMP,480,480,0,,15.054166666666667,0.0082365659999368,0.009877331329169152,,archived per-solve study
+historical,Greedy+local,480,480,1,,9.610416666666667,0.0007464170003004,0.0010246412708269231,,archived per-solve study
+historical,LP + rounding,480,480,390,,9.2,0.09938274399962665,0.42345155088123737,,archived per-solve study
+historical,Raw MILP,480,480,375,,9.229166666666666,0.10101745649990329,0.6111232050020694,,archived per-solve study
+historical,Vertex-price routing,480,480,471,471,9.154166666666667,0.0206387515,0.1011421931375,0,two-second total deadline
+primary,Destination MILP,64,64,49,1,9.5,0.11380534149999999,0.541060512203125,6,two-second total deadline
+primary,Dijkstra,64,64,0,0,25.5625,0.034310491,0.0411917980625,0,two-second total deadline
+primary,ECMP,64,64,0,0,15.28125,0.0208158075,0.021175402078125,0,two-second total deadline
+primary,Greedy+local,64,64,0,0,9.828125,0.013019209,0.013508968,0,two-second total deadline
+primary,LP + rounding,64,64,52,1,9.4375,0.0647248675,0.375139069578125,0,two-second total deadline
+primary,Raw MILP,64,64,51,1,9.453125,0.13397652,0.59217225071875,8,two-second total deadline
+primary,Vertex-price routing,64,64,64,64,9.375,0.022575106,0.06990928225,0,two-second total deadline

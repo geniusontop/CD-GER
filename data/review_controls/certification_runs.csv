@@ -1,0 +1,321 @@
+seed,nodes,topology,traffic,method,peak,reference_optimum,independent_lower,reported_lower,optimal,exact,numerical_only,elapsed_s,outcome
+193341,144,grid,hotspot,LP + rounding,10,10,8,10,1,0,1,0.379303788,finished
+193341,144,grid,hotspot,Vertex-price routing,10,10,10,10,1,1,0,0.235477598,finished
+193341,144,grid,hotspot,LP rounding with integer prices,10,10,10,10,1,1,0,0.392834265,finished
+193341,144,grid,hotspot,Greedy+local,11,10,8,8,0,0,0,0.020256676,finished
+193341,144,grid,hotspot,Greedy with matching certificate,11,10,9,9,0,0,0,0.031089024,finished
+193342,64,layered,hotspot,Vertex-price routing,5,5,5,5,1,1,0,0.012735714,finished
+193342,64,layered,hotspot,LP + rounding,5,5,3,5,1,0,1,0.379810234,finished
+193342,64,layered,hotspot,Greedy with matching certificate,5,5,5,5,1,1,0,0.013978599,finished
+193342,64,layered,hotspot,LP rounding with integer prices,5,5,5,5,1,1,0,0.384648223,finished
+193342,64,layered,hotspot,Greedy+local,5,5,3,3,1,0,0,0.012206473,finished
+193342,144,geometric,uniform,Greedy with matching certificate,11,10,9,9,0,0,0,0.034394342,finished
+193342,144,geometric,uniform,Vertex-price routing,10,10,10,10,1,1,0,0.290329283,finished
+193342,144,geometric,uniform,LP + rounding,10,10,4,10,1,0,1,0.113307066,finished
+193342,144,geometric,uniform,Greedy+local,11,10,4,4,0,0,0,0.025330381,finished
+193342,144,geometric,uniform,LP rounding with integer prices,10,10,10,10,1,1,0,0.127835348,finished
+193343,144,sparse,uniform,LP + rounding,13,13,3,13,1,0,1,0.039675052,finished
+193343,144,sparse,uniform,LP rounding with integer prices,13,13,13,13,1,1,0,0.052703604,finished
+193343,144,sparse,uniform,Greedy with matching certificate,13,13,13,13,1,1,0,0.019671039,finished
+193343,144,sparse,uniform,Vertex-price routing,13,13,13,13,1,1,0,0.021835389,finished
+193343,144,sparse,uniform,Greedy+local,13,13,3,3,1,0,0,0.018340225,finished
+193340,144,grid,hotspot,Greedy with matching certificate,10,9,9,9,0,0,0,0.028197423,finished
+193340,144,grid,hotspot,Vertex-price routing,9,9,9,9,1,1,0,0.044403782,finished
+193340,144,grid,hotspot,LP + rounding,9,9,8,9,1,0,1,0.527034065,finished
+193340,144,grid,hotspot,Greedy+local,10,9,8,8,0,0,0,0.018217144,finished
+193340,144,grid,hotspot,LP rounding with integer prices,9,9,9,9,1,1,0,0.523650994,finished
+193341,64,geometric,hotspot,Greedy with matching certificate,4,4,3,3,1,0,0,0.012557071,finished
+193341,64,geometric,hotspot,Vertex-price routing,4,4,4,4,1,1,0,0.203414824,finished
+193341,64,geometric,hotspot,LP rounding with integer prices,4,4,4,4,1,1,0,0.033279992,finished
+193341,64,geometric,hotspot,LP + rounding,4,4,2,4,1,0,1,0.031432054,finished
+193341,64,geometric,hotspot,Greedy+local,4,4,2,2,1,0,0,0.011420498,finished
+193342,144,sparse,uniform,Greedy with matching certificate,11,10,10,10,0,0,0,0.026423447,finished
+193342,144,sparse,uniform,LP + rounding,10,10,3,10,1,0,1,0.062146818,finished
+193342,144,sparse,uniform,Vertex-price routing,10,10,10,10,1,1,0,0.025369368,finished
+193342,144,sparse,uniform,LP rounding with integer prices,10,10,10,10,1,1,0,0.074030843,finished
+193342,144,sparse,uniform,Greedy+local,11,10,3,3,0,0,0,0.015871438,finished
+193341,64,geometric,uniform,LP rounding with integer prices,4,4,4,4,1,1,0,0.033063051,finished
+193341,64,geometric,uniform,Vertex-price routing,4,4,4,4,1,1,0,0.20463907,finished
+193341,64,geometric,uniform,Greedy+local,4,4,2,2,1,0,0,0.012888606,finished
+193341,64,geometric,uniform,LP + rounding,4,4,2,4,1,0,1,0.02725958,finished
+193341,64,geometric,uniform,Greedy with matching certificate,4,4,3,3,1,0,0,0.014045179,finished
+193342,144,layered,hotspot,Vertex-price routing,6,6,6,6,1,1,0,0.02932001,finished
+193342,144,layered,hotspot,LP + rounding,6,6,4,4,1,0,0,1.964258619,finished
+193342,144,layered,hotspot,Greedy with matching certificate,6,6,6,6,1,1,0,0.029264232,finished
+193342,144,layered,hotspot,LP rounding with integer prices,6,6,4,4,1,0,0,1.97430552,finished
+193342,144,layered,hotspot,Greedy+local,6,6,4,4,1,0,0,0.029170437,finished
+193343,64,grid,uniform,LP + rounding,6,6,5,6,1,0,1,0.051806943,finished
+193343,64,grid,uniform,Greedy+local,7,6,5,5,0,0,0,0.010169156,finished
+193343,64,grid,uniform,LP rounding with integer prices,6,6,6,6,1,1,0,0.056589478,finished
+193343,64,grid,uniform,Vertex-price routing,6,6,6,6,1,1,0,0.020253374,finished
+193343,64,grid,uniform,Greedy with matching certificate,7,6,6,6,0,0,0,0.017129402,finished
+193340,64,grid,uniform,Greedy with matching certificate,6,6,6,6,1,1,0,0.015641882,finished
+193340,64,grid,uniform,LP rounding with integer prices,6,6,6,6,1,1,0,0.047447341,finished
+193340,64,grid,uniform,LP + rounding,6,6,5,6,1,0,1,0.045597294,finished
+193340,64,grid,uniform,Greedy+local,6,6,5,5,1,0,0,0.007882094,finished
+193340,64,grid,uniform,Vertex-price routing,6,6,6,6,1,1,0,0.012230039,finished
+193340,64,geometric,hotspot,LP + rounding,11,11,3,11,1,0,1,0.028044875,finished
+193340,64,geometric,hotspot,Greedy+local,12,11,3,3,0,0,0,0.008871237,finished
+193340,64,geometric,hotspot,Vertex-price routing,11,11,11,11,1,1,0,0.015701668,finished
+193340,64,geometric,hotspot,Greedy with matching certificate,12,11,11,11,0,0,0,0.014444861,finished
+193340,64,geometric,hotspot,LP rounding with integer prices,11,11,11,11,1,1,0,0.034068874,finished
+193342,144,grid,hotspot,LP + rounding,10,9,8,9,0,0,0,1.144586878,finished
+193342,144,grid,hotspot,LP rounding with integer prices,10,9,9,9,0,0,0,1.142594682,finished
+193342,144,grid,hotspot,Greedy with matching certificate,10,9,9,9,0,0,0,0.041662366,finished
+193342,144,grid,hotspot,Greedy+local,10,9,8,8,0,0,0,0.019017192,finished
+193342,144,grid,hotspot,Vertex-price routing,9,9,9,9,1,1,0,0.045769578,finished
+193340,64,sparse,uniform,Greedy+local,7,7,3,3,1,0,0,0.007240612,finished
+193340,64,sparse,uniform,LP rounding with integer prices,7,7,7,7,1,1,0,0.023090842,finished
+193340,64,sparse,uniform,Greedy with matching certificate,7,7,7,7,1,1,0,0.00997241,finished
+193340,64,sparse,uniform,Vertex-price routing,7,7,7,7,1,1,0,0.010628064,finished
+193340,64,sparse,uniform,LP + rounding,7,7,3,7,1,0,1,0.018599042,finished
+193341,144,layered,uniform,Greedy+local,6,6,4,4,1,0,0,0.027332331,finished
+193341,144,layered,uniform,Vertex-price routing,6,6,6,6,1,1,0,0.025562095,finished
+193341,144,layered,uniform,LP + rounding,6,6,4,4,1,0,0,1.964251357,finished
+193341,144,layered,uniform,LP rounding with integer prices,6,6,4,4,1,0,0,1.959319506,finished
+193341,144,layered,uniform,Greedy with matching certificate,6,6,6,6,1,1,0,0.024093715,finished
+193343,64,sparse,hotspot,Vertex-price routing,15,15,15,15,1,1,0,0.009229486,finished
+193343,64,sparse,hotspot,Greedy+local,15,15,3,3,1,0,0,0.008314708,finished
+193343,64,sparse,hotspot,Greedy with matching certificate,15,15,15,15,1,1,0,0.008905625,finished
+193343,64,sparse,hotspot,LP + rounding,15,15,3,15,1,0,1,0.017613397,finished
+193343,64,sparse,hotspot,LP rounding with integer prices,15,15,15,15,1,1,0,0.01833198,finished
+193342,64,sparse,uniform,LP rounding with integer prices,9,9,9,9,1,1,0,0.020389239,finished
+193342,64,sparse,uniform,Greedy with matching certificate,9,9,9,9,1,1,0,0.009711632,finished
+193342,64,sparse,uniform,Greedy+local,9,9,3,3,1,0,0,0.009893378,finished
+193342,64,sparse,uniform,LP + rounding,9,9,3,9,1,0,1,0.020088328,finished
+193342,64,sparse,uniform,Vertex-price routing,9,9,9,9,1,1,0,0.011658964,finished
+193340,64,geometric,uniform,LP rounding with integer prices,9,9,9,9,1,1,0,0.043395543,finished
+193340,64,geometric,uniform,Vertex-price routing,9,9,9,9,1,1,0,0.018118553,finished
+193340,64,geometric,uniform,LP + rounding,9,9,3,9,1,0,1,0.027362094,finished
+193340,64,geometric,uniform,Greedy with matching certificate,9,9,9,9,1,1,0,0.015772905,finished
+193340,64,geometric,uniform,Greedy+local,9,9,3,3,1,0,0,0.008666701,finished
+193343,64,layered,uniform,Greedy with matching certificate,3,3,3,3,1,1,0,0.012718037,finished
+193343,64,layered,uniform,Greedy+local,3,3,2,2,1,0,0,0.009892495,finished
+193343,64,layered,uniform,LP + rounding,3,3,2,3,1,0,1,0.176789839,finished
+193343,64,layered,uniform,Vertex-price routing,3,3,3,3,1,1,0,0.011945478,finished
+193343,64,layered,uniform,LP rounding with integer prices,3,3,3,3,1,1,0,0.190343272,finished
+193343,64,grid,hotspot,Greedy with matching certificate,8,7,6,6,0,0,0,0.013596467,finished
+193343,64,grid,hotspot,LP rounding with integer prices,7,7,7,7,1,1,0,0.04641775,finished
+193343,64,grid,hotspot,Vertex-price routing,7,7,7,7,1,1,0,0.204223943,finished
+193343,64,grid,hotspot,Greedy+local,8,7,5,5,0,0,0,0.007300947,finished
+193343,64,grid,hotspot,LP + rounding,7,7,5,7,1,0,1,0.047290678,finished
+193340,64,sparse,hotspot,LP + rounding,7,7,3,7,1,0,1,0.017435299,finished
+193340,64,sparse,hotspot,Greedy with matching certificate,7,7,7,7,1,1,0,0.010216792,finished
+193340,64,sparse,hotspot,LP rounding with integer prices,7,7,7,7,1,1,0,0.017543358,finished
+193340,64,sparse,hotspot,Greedy+local,7,7,3,3,1,0,0,0.008110046,finished
+193340,64,sparse,hotspot,Vertex-price routing,7,7,7,7,1,1,0,0.009795654,finished
+193342,64,grid,hotspot,LP rounding with integer prices,8,8,8,8,1,1,0,0.04114674,finished
+193342,64,grid,hotspot,Greedy with matching certificate,9,8,7,7,0,0,0,0.012472674,finished
+193342,64,grid,hotspot,LP + rounding,8,8,5,8,1,0,1,0.04132709,finished
+193342,64,grid,hotspot,Greedy+local,9,8,5,5,0,0,0,0.008854308,finished
+193342,64,grid,hotspot,Vertex-price routing,8,8,8,8,1,1,0,0.198798027,finished
+193342,144,grid,uniform,LP + rounding,8,8,7,8,1,0,1,0.578318274,finished
+193342,144,grid,uniform,LP rounding with integer prices,8,8,8,8,1,1,0,0.598479554,finished
+193342,144,grid,uniform,Greedy with matching certificate,9,8,8,8,0,0,0,0.024309892,finished
+193342,144,grid,uniform,Greedy+local,9,8,7,7,0,0,0,0.015562309,finished
+193342,144,grid,uniform,Vertex-price routing,8,8,8,8,1,1,0,0.028388556,finished
+193343,144,geometric,hotspot,LP rounding with integer prices,14,14,14,14,1,1,0,0.090045199,finished
+193343,144,geometric,hotspot,Vertex-price routing,14,14,14,14,1,1,0,0.029520134,finished
+193343,144,geometric,hotspot,Greedy with matching certificate,15,14,14,14,0,0,0,0.026535089,finished
+193343,144,geometric,hotspot,LP + rounding,14,14,4,14,1,0,1,0.082342976,finished
+193343,144,geometric,hotspot,Greedy+local,15,14,4,4,0,0,0,0.020015983,finished
+193343,144,layered,uniform,LP rounding with integer prices,6,6,4,4,1,0,0,1.962514793,finished
+193343,144,layered,uniform,Greedy with matching certificate,6,6,6,6,1,1,0,0.025966864,finished
+193343,144,layered,uniform,LP + rounding,6,6,4,4,1,0,0,1.958120116,finished
+193343,144,layered,uniform,Vertex-price routing,6,6,6,6,1,1,0,0.031403767,finished
+193343,144,layered,uniform,Greedy+local,6,6,4,4,1,0,0,0.026676291,finished
+193341,144,layered,hotspot,Greedy+local,6,6,4,4,1,0,0,0.026587816,finished
+193341,144,layered,hotspot,LP + rounding,6,6,4,4,1,0,0,1.968562245,finished
+193341,144,layered,hotspot,Greedy with matching certificate,6,6,6,6,1,1,0,0.024492257,finished
+193341,144,layered,hotspot,Vertex-price routing,6,6,6,6,1,1,0,0.025742342,finished
+193341,144,layered,hotspot,LP rounding with integer prices,6,6,4,4,1,0,0,1.960778556,finished
+193340,144,sparse,hotspot,LP + rounding,15,15,3,15,1,0,1,0.03167275,finished
+193340,144,sparse,hotspot,LP rounding with integer prices,15,15,15,15,1,1,0,0.037835946,finished
+193340,144,sparse,hotspot,Vertex-price routing,15,15,15,15,1,1,0,0.018237378,finished
+193340,144,sparse,hotspot,Greedy with matching certificate,15,15,15,15,1,1,0,0.01786443,finished
+193340,144,sparse,hotspot,Greedy+local,15,15,3,3,1,0,0,0.015869686,finished
+193343,144,grid,hotspot,LP rounding with integer prices,9,9,9,9,1,1,0,0.63025777,finished
+193343,144,grid,hotspot,Vertex-price routing,9,9,9,9,1,1,0,0.031842706,finished
+193343,144,grid,hotspot,LP + rounding,9,9,8,9,1,0,1,0.619763802,finished
+193343,144,grid,hotspot,Greedy with matching certificate,10,9,9,9,0,0,0,0.029183656,finished
+193343,144,grid,hotspot,Greedy+local,10,9,8,8,0,0,0,0.019836564,finished
+193342,64,layered,uniform,LP rounding with integer prices,4,4,4,4,1,1,0,0.190321053,finished
+193342,64,layered,uniform,Greedy+local,4,4,2,2,1,0,0,0.009893361,finished
+193342,64,layered,uniform,Greedy with matching certificate,4,4,4,4,1,1,0,0.0141945,finished
+193342,64,layered,uniform,Vertex-price routing,4,4,4,4,1,1,0,0.011529149,finished
+193342,64,layered,uniform,LP + rounding,4,4,2,4,1,0,1,0.179935122,finished
+193341,64,sparse,hotspot,Greedy with matching certificate,7,7,6,6,1,0,0,0.013539786,finished
+193341,64,sparse,hotspot,LP rounding with integer prices,7,7,7,7,1,1,0,0.020201119,finished
+193341,64,sparse,hotspot,Vertex-price routing,7,7,7,7,1,1,0,0.189075946,finished
+193341,64,sparse,hotspot,LP + rounding,7,7,3,7,1,0,1,0.02156497,finished
+193341,64,sparse,hotspot,Greedy+local,7,7,3,3,1,0,0,0.00994136,finished
+193341,64,layered,uniform,Greedy with matching certificate,3,3,3,3,1,1,0,0.010935902,finished
+193341,64,layered,uniform,LP + rounding,3,3,2,3,1,0,1,0.180798632,finished
+193341,64,layered,uniform,LP rounding with integer prices,3,3,3,3,1,1,0,0.185038441,finished
+193341,64,layered,uniform,Greedy+local,3,3,2,2,1,0,0,0.009764125,finished
+193341,64,layered,uniform,Vertex-price routing,3,3,3,3,1,1,0,0.011616038,finished
+193341,144,geometric,hotspot,LP rounding with integer prices,17,17,17,17,1,1,0,0.098226209,finished
+193341,144,geometric,hotspot,LP + rounding,17,17,5,17,1,0,1,0.084979966,finished
+193341,144,geometric,hotspot,Vertex-price routing,17,17,17,17,1,1,0,0.030651043,finished
+193341,144,geometric,hotspot,Greedy+local,18,17,5,5,0,0,0,0.019191552,finished
+193341,144,geometric,hotspot,Greedy with matching certificate,18,17,17,17,0,0,0,0.026556965,finished
+193340,144,sparse,uniform,LP + rounding,10,10,3,10,1,0,1,0.035503471,finished
+193340,144,sparse,uniform,Vertex-price routing,10,10,10,10,1,1,0,0.228199044,finished
+193340,144,sparse,uniform,LP rounding with integer prices,10,10,10,10,1,1,0,0.048607156,finished
+193340,144,sparse,uniform,Greedy with matching certificate,10,10,9,9,1,0,0,0.022523645,finished
+193340,144,sparse,uniform,Greedy+local,10,10,3,3,1,0,0,0.015616533,finished
+193342,144,layered,uniform,LP rounding with integer prices,6,6,4,4,1,0,0,1.961051105,finished
+193342,144,layered,uniform,Greedy+local,6,6,4,4,1,0,0,0.026457802,finished
+193342,144,layered,uniform,LP + rounding,6,6,4,4,1,0,0,1.955603578,finished
+193342,144,layered,uniform,Greedy with matching certificate,6,6,6,6,1,1,0,0.030057651,finished
+193342,144,layered,uniform,Vertex-price routing,6,6,6,6,1,1,0,0.026339471,finished
+193342,144,sparse,hotspot,Greedy+local,12,12,3,3,1,0,0,0.017843504,finished
+193342,144,sparse,hotspot,Greedy with matching certificate,12,12,12,12,1,1,0,0.017281904,finished
+193342,144,sparse,hotspot,LP + rounding,12,12,3,12,1,0,1,0.031864622,finished
+193342,144,sparse,hotspot,Vertex-price routing,12,12,12,12,1,1,0,0.017933936,finished
+193342,144,sparse,hotspot,LP rounding with integer prices,12,12,12,12,1,1,0,0.033695653,finished
+193340,64,layered,hotspot,LP rounding with integer prices,4,4,4,4,1,1,0,0.311252358,finished
+193340,64,layered,hotspot,LP + rounding,4,4,3,4,1,0,1,0.305516318,finished
+193340,64,layered,hotspot,Vertex-price routing,4,4,4,4,1,1,0,0.017173697,finished
+193340,64,layered,hotspot,Greedy+local,4,4,3,3,1,0,0,0.008977246,finished
+193340,64,layered,hotspot,Greedy with matching certificate,4,4,4,4,1,1,0,0.012756646,finished
+193341,64,layered,hotspot,Vertex-price routing,3,3,3,3,1,1,0,0.011966935,finished
+193341,64,layered,hotspot,LP + rounding,3,3,2,3,1,0,1,0.191495417,finished
+193341,64,layered,hotspot,Greedy with matching certificate,3,3,3,3,1,1,0,0.011485251,finished
+193341,64,layered,hotspot,LP rounding with integer prices,3,3,3,3,1,1,0,0.211913567,finished
+193341,64,layered,hotspot,Greedy+local,3,3,2,2,1,0,0,0.011967989,finished
+193343,64,geometric,uniform,LP + rounding,12,12,3,12,1,0,1,0.031117239,finished
+193343,64,geometric,uniform,Vertex-price routing,12,12,12,12,1,1,0,0.015720906,finished
+193343,64,geometric,uniform,Greedy with matching certificate,13,12,12,12,0,0,0,0.014543469,finished
+193343,64,geometric,uniform,LP rounding with integer prices,12,12,12,12,1,1,0,0.03679858,finished
+193343,64,geometric,uniform,Greedy+local,13,12,3,3,0,0,0,0.009347114,finished
+193342,64,sparse,hotspot,Vertex-price routing,12,12,12,12,1,1,0,0.012746962,finished
+193342,64,sparse,hotspot,Greedy+local,12,12,3,3,1,0,0,0.009819613,finished
+193342,64,sparse,hotspot,LP rounding with integer prices,12,12,12,12,1,1,0,0.027951381,finished
+193342,64,sparse,hotspot,Greedy with matching certificate,12,12,12,12,1,1,0,0.01172605,finished
+193342,64,sparse,hotspot,LP + rounding,12,12,3,12,1,0,1,0.020434807,finished
+193341,144,sparse,uniform,Vertex-price routing,8,8,8,8,1,1,0,0.026003017,finished
+193341,144,sparse,uniform,Greedy with matching certificate,9,8,8,8,0,0,0,0.021868473,finished
+193341,144,sparse,uniform,Greedy+local,9,8,3,3,0,0,0,0.016388155,finished
+193341,144,sparse,uniform,LP + rounding,8,8,3,8,1,0,1,0.04934059,finished
+193341,144,sparse,uniform,LP rounding with integer prices,8,8,8,8,1,1,0,0.064257155,finished
+193343,144,geometric,uniform,LP + rounding,13,13,4,13,1,0,1,0.0661437,finished
+193343,144,geometric,uniform,Greedy+local,13,13,4,4,1,0,0,0.019835645,finished
+193343,144,geometric,uniform,Greedy with matching certificate,13,13,13,13,1,1,0,0.02313331,finished
+193343,144,geometric,uniform,Vertex-price routing,13,13,13,13,1,1,0,0.026768104,finished
+193343,144,geometric,uniform,LP rounding with integer prices,13,13,13,13,1,1,0,0.102853674,finished
+193343,64,sparse,uniform,Greedy+local,8,8,3,3,1,0,0,0.008603764,finished
+193343,64,sparse,uniform,Vertex-price routing,8,8,8,8,1,1,0,0.010998948,finished
+193343,64,sparse,uniform,LP rounding with integer prices,8,8,8,8,1,1,0,0.021465681,finished
+193343,64,sparse,uniform,LP + rounding,8,8,3,8,1,0,1,0.018333124,finished
+193343,64,sparse,uniform,Greedy with matching certificate,8,8,8,8,1,1,0,0.009130653,finished
+193342,64,grid,uniform,Greedy+local,6,6,5,5,1,0,0,0.009914526,finished
+193342,64,grid,uniform,LP + rounding,6,6,5,6,1,0,1,0.083443367,finished
+193342,64,grid,uniform,Vertex-price routing,6,6,6,6,1,1,0,0.013884429,finished
+193342,64,grid,uniform,LP rounding with integer prices,6,6,6,6,1,1,0,0.070778945,finished
+193342,64,grid,uniform,Greedy with matching certificate,6,6,6,6,1,1,0,0.011196755,finished
+193341,144,grid,uniform,Vertex-price routing,8,8,8,8,1,1,0,0.03336169,finished
+193341,144,grid,uniform,LP + rounding,8,8,7,8,1,0,1,0.60014878,finished
+193341,144,grid,uniform,LP rounding with integer prices,8,8,8,8,1,1,0,0.613123122,finished
+193341,144,grid,uniform,Greedy+local,9,8,7,7,0,0,0,0.015955431,finished
+193341,144,grid,uniform,Greedy with matching certificate,9,8,8,8,0,0,0,0.026021613,finished
+193342,64,geometric,hotspot,Greedy+local,35,35,5,5,1,0,0,0.008465162,finished
+193342,64,geometric,hotspot,LP rounding with integer prices,35,35,35,35,1,1,0,0.030412149,finished
+193342,64,geometric,hotspot,Greedy with matching certificate,35,35,35,35,1,1,0,0.012072483,finished
+193342,64,geometric,hotspot,LP + rounding,35,35,5,35,1,0,1,0.027877854,finished
+193342,64,geometric,hotspot,Vertex-price routing,35,35,35,35,1,1,0,0.011949912,finished
+193343,144,grid,uniform,LP rounding with integer prices,9,9,9,9,1,1,0,0.486362751,finished
+193343,144,grid,uniform,LP + rounding,9,9,7,9,1,0,1,0.486336407,finished
+193343,144,grid,uniform,Vertex-price routing,9,9,9,9,1,1,0,0.63664271,finished
+193343,144,grid,uniform,Greedy+local,9,9,7,7,1,0,0,0.015788596,finished
+193343,144,grid,uniform,Greedy with matching certificate,9,9,8,8,1,0,0,0.025387669,finished
+193340,64,layered,uniform,Greedy with matching certificate,4,4,4,4,1,1,0,0.011319848,finished
+193340,64,layered,uniform,LP + rounding,4,4,2,4,1,0,1,0.248893278,finished
+193340,64,layered,uniform,Vertex-price routing,4,4,4,4,1,1,0,0.016018968,finished
+193340,64,layered,uniform,LP rounding with integer prices,4,4,4,4,1,1,0,0.257887142,finished
+193340,64,layered,uniform,Greedy+local,4,4,2,2,1,0,0,0.011620455,finished
+193343,64,geometric,hotspot,Vertex-price routing,15,15,15,15,1,1,0,0.011972159,finished
+193343,64,geometric,hotspot,Greedy with matching certificate,15,15,15,15,1,1,0,0.012221881,finished
+193343,64,geometric,hotspot,LP rounding with integer prices,15,15,15,15,1,1,0,0.032075569,finished
+193343,64,geometric,hotspot,LP + rounding,15,15,3,15,1,0,1,0.025737027,finished
+193343,64,geometric,hotspot,Greedy+local,15,15,3,3,1,0,0,0.009045791,finished
+193342,64,geometric,uniform,LP + rounding,27,27,5,27,1,0,1,0.026533572,finished
+193342,64,geometric,uniform,Greedy with matching certificate,27,27,27,27,1,1,0,0.011960065,finished
+193342,64,geometric,uniform,Vertex-price routing,27,27,27,27,1,1,0,0.009784976,finished
+193342,64,geometric,uniform,Greedy+local,27,27,5,5,1,0,0,0.009773041,finished
+193342,64,geometric,uniform,LP rounding with integer prices,27,27,27,27,1,1,0,0.029022046,finished
+193340,144,geometric,hotspot,Greedy+local,13,11,4,4,0,0,0,0.019506166,finished
+193340,144,geometric,hotspot,Greedy with matching certificate,13,11,11,11,0,0,0,0.030845113,finished
+193340,144,geometric,hotspot,LP + rounding,11,11,4,11,1,0,1,0.097281859,finished
+193340,144,geometric,hotspot,LP rounding with integer prices,11,11,11,11,1,1,0,0.094071542,finished
+193340,144,geometric,hotspot,Vertex-price routing,11,11,11,11,1,1,0,0.027334745,finished
+193340,64,grid,hotspot,LP rounding with integer prices,7,7,7,7,1,1,0,0.053402323,finished
+193340,64,grid,hotspot,Greedy+local,7,7,6,6,1,0,0,0.008162244,finished
+193340,64,grid,hotspot,Vertex-price routing,7,7,7,7,1,1,0,0.206891854,finished
+193340,64,grid,hotspot,Greedy with matching certificate,7,7,6,6,1,0,0,0.011622986,finished
+193340,64,grid,hotspot,LP + rounding,7,7,6,7,1,0,1,0.054445795,finished
+193343,144,sparse,hotspot,Vertex-price routing,17,17,17,17,1,1,0,0.017784575,finished
+193343,144,sparse,hotspot,LP + rounding,17,17,3,17,1,0,1,0.03152199,finished
+193343,144,sparse,hotspot,LP rounding with integer prices,17,17,17,17,1,1,0,0.033838865,finished
+193343,144,sparse,hotspot,Greedy with matching certificate,17,17,17,17,1,1,0,0.017291651,finished
+193343,144,sparse,hotspot,Greedy+local,17,17,3,3,1,0,0,0.015017516,finished
+193341,64,sparse,uniform,Greedy with matching certificate,9,9,9,9,1,1,0,0.00974311,finished
+193341,64,sparse,uniform,LP + rounding,9,9,2,9,1,0,1,0.015822571,finished
+193341,64,sparse,uniform,LP rounding with integer prices,9,9,9,9,1,1,0,0.019425942,finished
+193341,64,sparse,uniform,Greedy+local,9,9,2,2,1,0,0,0.008333711,finished
+193341,64,sparse,uniform,Vertex-price routing,9,9,9,9,1,1,0,0.009664592,finished
+193343,64,layered,hotspot,Greedy with matching certificate,3,3,3,3,1,1,0,0.010897349,finished
+193343,64,layered,hotspot,LP + rounding,3,3,2,3,1,0,1,0.151678571,finished
+193343,64,layered,hotspot,LP rounding with integer prices,3,3,3,3,1,1,0,0.15842404,finished
+193343,64,layered,hotspot,Vertex-price routing,3,3,3,3,1,1,0,0.012585997,finished
+193343,64,layered,hotspot,Greedy+local,3,3,2,2,1,0,0,0.009208238,finished
+193340,144,grid,uniform,Greedy+local,9,8,8,8,0,0,0,0.019500256,finished
+193340,144,grid,uniform,Greedy with matching certificate,9,8,8,8,0,0,0,0.026230038,finished
+193340,144,grid,uniform,LP + rounding,9,8,8,8,0,0,0,0.975992211,finished
+193340,144,grid,uniform,Vertex-price routing,8,8,8,8,1,1,0,0.043684952,finished
+193340,144,grid,uniform,LP rounding with integer prices,9,8,8,8,0,0,0,0.90003681,finished
+193340,144,layered,uniform,Vertex-price routing,5,5,5,5,1,1,0,0.031624017,finished
+193340,144,layered,uniform,LP + rounding,5,5,4,4,1,0,0,1.972270438,finished
+193340,144,layered,uniform,Greedy with matching certificate,5,5,5,5,1,1,0,0.029581628,finished
+193340,144,layered,uniform,Greedy+local,5,5,4,4,1,0,0,0.02434264,finished
+193340,144,layered,uniform,LP rounding with integer prices,5,5,4,4,1,0,0,1.970629678,finished
+193340,144,geometric,uniform,LP + rounding,12,12,4,12,1,0,1,0.070469357,finished
+193340,144,geometric,uniform,LP rounding with integer prices,12,12,12,12,1,1,0,0.0861531,finished
+193340,144,geometric,uniform,Vertex-price routing,12,12,12,12,1,1,0,0.024183224,finished
+193340,144,geometric,uniform,Greedy+local,12,12,4,4,1,0,0,0.020693255,finished
+193340,144,geometric,uniform,Greedy with matching certificate,12,12,12,12,1,1,0,0.026901466,finished
+193341,144,sparse,hotspot,Greedy+local,16,16,3,3,1,0,0,0.01617178,finished
+193341,144,sparse,hotspot,LP rounding with integer prices,16,16,16,16,1,1,0,0.036589251,finished
+193341,144,sparse,hotspot,Vertex-price routing,16,16,16,16,1,1,0,0.019492418,finished
+193341,144,sparse,hotspot,LP + rounding,16,16,3,16,1,0,1,0.030095418,finished
+193341,144,sparse,hotspot,Greedy with matching certificate,16,16,16,16,1,1,0,0.017082553,finished
+193341,64,grid,hotspot,LP + rounding,6,6,4,6,1,0,1,0.041557568,finished
+193341,64,grid,hotspot,Greedy+local,7,6,4,4,0,0,0,0.007329725,finished
+193341,64,grid,hotspot,LP rounding with integer prices,6,6,6,6,1,1,0,0.04210034,finished
+193341,64,grid,hotspot,Greedy with matching certificate,7,6,6,6,0,0,0,0.012676396,finished
+193341,64,grid,hotspot,Vertex-price routing,6,6,6,6,1,1,0,0.015637567,finished
+193340,144,layered,hotspot,LP + rounding,5,5,4,4,1,0,0,1.957598337,finished
+193340,144,layered,hotspot,Greedy with matching certificate,5,5,5,5,1,1,0,0.024365931,finished
+193340,144,layered,hotspot,Vertex-price routing,5,5,5,5,1,1,0,0.029552724,finished
+193340,144,layered,hotspot,Greedy+local,5,5,4,4,1,0,0,0.025159814,finished
+193340,144,layered,hotspot,LP rounding with integer prices,5,5,4,4,1,0,0,1.955013985,finished
+193341,144,geometric,uniform,Greedy with matching certificate,17,15,15,15,0,0,0,0.027519894,finished
+193341,144,geometric,uniform,Vertex-price routing,15,15,15,15,1,1,0,0.041220262,finished
+193341,144,geometric,uniform,LP rounding with integer prices,15,15,15,15,1,1,0,0.106940904,finished
+193341,144,geometric,uniform,Greedy+local,17,15,4,4,0,0,0,0.029135533,finished
+193341,144,geometric,uniform,LP + rounding,15,15,4,15,1,0,1,0.134537179,finished
+193342,144,geometric,hotspot,LP rounding with integer prices,19,19,19,19,1,1,0,0.111604241,finished
+193342,144,geometric,hotspot,Greedy with matching certificate,20,19,17,17,0,0,0,0.029820609,finished
+193342,144,geometric,hotspot,LP + rounding,19,19,5,19,1,0,1,0.102679842,finished
+193342,144,geometric,hotspot,Vertex-price routing,19,19,19,19,1,1,0,0.252714562,finished
+193342,144,geometric,hotspot,Greedy+local,20,19,5,5,0,0,0,0.023343665,finished
+193343,144,layered,hotspot,Vertex-price routing,6,6,6,6,1,1,0,0.027272826,finished
+193343,144,layered,hotspot,LP + rounding,6,6,4,4,1,0,0,1.959854216,finished
+193343,144,layered,hotspot,Greedy+local,6,6,4,4,1,0,0,0.023216159,finished
+193343,144,layered,hotspot,LP rounding with integer prices,6,6,4,4,1,0,0,1.958206751,finished
+193343,144,layered,hotspot,Greedy with matching certificate,6,6,6,6,1,1,0,0.028848173,finished
+193341,64,grid,uniform,Greedy+local,6,6,5,5,1,0,0,0.007897589,finished
+193341,64,grid,uniform,LP + rounding,6,6,5,6,1,0,1,0.047183291,finished
+193341,64,grid,uniform,Vertex-price routing,6,6,6,6,1,1,0,0.011336784,finished
+193341,64,grid,uniform,LP rounding with integer prices,6,6,6,6,1,1,0,0.054338051,finished
+193341,64,grid,uniform,Greedy with matching certificate,6,6,6,6,1,1,0,0.013235012,finished

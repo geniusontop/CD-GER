@@ -1,0 +1,6 @@
+collection,graphs,workloads,has_multilayer,same_multilayer_across_requests,qualifies,qualifies_with_multilayer,qualifies_shared_multilayer,qualifies_two_shared_multilayers
+atlas-6,112,11760,122,0,11753,115,44,0
+atlas-7,853,179130,3392,24,178945,3207,1321,0
+karate,1,157080,59619,1022,144435,46974,24734,525
+davis,1,122760,74555,81,103434,55229,30517,3991
+florentine,1,5460,1182,13,5343,1065,400,2

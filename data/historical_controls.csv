@@ -1,0 +1,2401 @@
+nodes,seed,topology,traffic,method,peak,lower,elapsed_s
+64,4700,grid,uniform,Dijkstra,12,0,0.0041414180000174
+64,4700,grid,uniform,ECMP,9,0,0.0056184770000982
+64,4700,grid,uniform,Greedy+local,6,5,0.0004367880001154
+64,4700,grid,uniform,LP + rounding,5,5,0.0667830130000766
+64,4700,grid,uniform,Raw MILP,5,5,0.7446644480000941
+64,4700,grid,hotspot,Dijkstra,13,0,0.0042593289999786
+64,4700,grid,hotspot,ECMP,13,0,0.0054021490000195
+64,4700,grid,hotspot,Greedy+local,7,5,0.000372734999928
+64,4700,grid,hotspot,LP + rounding,7,7,0.067170718999705
+64,4700,grid,hotspot,Raw MILP,7,7,0.0435270949997175
+64,4700,geometric,uniform,Dijkstra,13,0,0.0061082479999186
+64,4700,geometric,uniform,ECMP,9,0,0.005435086000034
+64,4700,geometric,uniform,Greedy+local,6,3,0.0004290190001938
+64,4700,geometric,uniform,LP + rounding,6,6,0.0372404660001848
+64,4700,geometric,uniform,Raw MILP,6,6,0.0328916750002008
+64,4700,geometric,hotspot,Dijkstra,11,0,0.0077745260000483
+64,4700,geometric,hotspot,ECMP,10,0,0.0037808399999903
+64,4700,geometric,hotspot,Greedy+local,8,3,0.0003943540000364
+64,4700,geometric,hotspot,LP + rounding,7,7,0.0312013630002638
+64,4700,geometric,hotspot,Raw MILP,7,7,0.0150664010002401
+64,4700,sparse,uniform,Dijkstra,17,0,0.0034344549999332
+64,4700,sparse,uniform,ECMP,16,0,0.0040533960000175
+64,4700,sparse,uniform,Greedy+local,9,3,0.0004701590000877
+64,4700,sparse,uniform,LP + rounding,9,9,0.0293996319999223
+64,4700,sparse,uniform,Raw MILP,9,9,0.0078755269998964
+64,4700,sparse,hotspot,Dijkstra,17,0,0.0038056349999351
+64,4700,sparse,hotspot,ECMP,17,0,0.0034760080000069
+64,4700,sparse,hotspot,Greedy+local,12,3,0.000246307999987
+64,4700,sparse,hotspot,LP + rounding,12,12,0.0275255760000163
+64,4700,sparse,hotspot,Raw MILP,12,12,0.0068366709999736
+64,4700,layered,uniform,Dijkstra,33,0,0.0126591770001596
+64,4700,layered,uniform,ECMP,7,0,0.0074751519998699
+64,4700,layered,uniform,Greedy+local,5,3,0.0004637560000446
+64,4700,layered,uniform,LP + rounding,5,5,0.3514731859997937
+64,4700,layered,uniform,Raw MILP,5,5,0.5981621539997377
+64,4700,layered,hotspot,Dijkstra,28,0,0.0072000039999693
+64,4700,layered,hotspot,ECMP,7,0,0.0048442289999002
+64,4700,layered,hotspot,Greedy+local,4,2,0.0003434630000356
+64,4700,layered,hotspot,LP + rounding,4,4,0.1520795679998627
+64,4700,layered,hotspot,Raw MILP,4,4,0.2318236410001191
+64,4701,grid,uniform,Dijkstra,12,0,0.0032351529998777
+64,4701,grid,uniform,ECMP,14,0,0.0053612219999195
+64,4701,grid,uniform,Greedy+local,6,5,0.0003885080000145
+64,4701,grid,uniform,LP + rounding,6,6,0.0765209290000257
+64,4701,grid,uniform,Raw MILP,6,6,0.0834917429999677
+64,4701,grid,hotspot,Dijkstra,13,0,0.0029407679999167
+64,4701,grid,hotspot,ECMP,12,0,0.0057760790000429
+64,4701,grid,hotspot,Greedy+local,6,5,0.000462686999981
+64,4701,grid,hotspot,LP + rounding,6,6,0.0683896309999454
+64,4701,grid,hotspot,Raw MILP,6,6,0.0513934430000517
+64,4701,geometric,uniform,Dijkstra,19,0,0.007866568000054
+64,4701,geometric,uniform,ECMP,20,0,0.0052988299999015
+64,4701,geometric,uniform,Greedy+local,17,3,0.0003103579999788
+64,4701,geometric,uniform,LP + rounding,16,16,0.0461929699999927
+64,4701,geometric,uniform,Raw MILP,16,16,0.0164594819998455
+64,4701,geometric,hotspot,Dijkstra,12,0,0.0057147090001308
+64,4701,geometric,hotspot,ECMP,10,0,0.0052620970000134
+64,4701,geometric,hotspot,Greedy+local,8,3,0.0003816220000771
+64,4701,geometric,hotspot,LP + rounding,7,7,0.0357286260000364
+64,4701,geometric,hotspot,Raw MILP,7,7,0.0166522070001065
+64,4701,sparse,uniform,Dijkstra,15,0,0.0050843100000292
+64,4701,sparse,uniform,ECMP,11,0,0.0044272729999192
+64,4701,sparse,uniform,Greedy+local,5,3,0.0002672470000106
+64,4701,sparse,uniform,LP + rounding,5,5,0.0321483059999536
+64,4701,sparse,uniform,Raw MILP,5,5,0.0104814010001064
+64,4701,sparse,hotspot,Dijkstra,14,0,0.004977209000117
+64,4701,sparse,hotspot,ECMP,13,0,0.003805007999972
+64,4701,sparse,hotspot,Greedy+local,11,3,0.0002825799999754
+64,4701,sparse,hotspot,LP + rounding,11,11,0.0275599700000839
+64,4701,sparse,hotspot,Raw MILP,11,11,0.0065488849998018
+64,4701,layered,uniform,Dijkstra,29,0,0.0082279010000547
+64,4701,layered,uniform,ECMP,6,0,0.0042992810001578
+64,4701,layered,uniform,Greedy+local,3,2,0.0004118520000702
+64,4701,layered,uniform,LP + rounding,3,3,0.2005949449999207
+64,4701,layered,uniform,Raw MILP,3,3,1.0103344659999038
+64,4701,layered,hotspot,Dijkstra,25,0,0.0070319550000021
+64,4701,layered,hotspot,ECMP,6,0,0.0040838029999576
+64,4701,layered,hotspot,Greedy+local,3,2,0.000362602999985
+64,4701,layered,hotspot,LP + rounding,3,3,0.161801455999921
+64,4701,layered,hotspot,Raw MILP,3,3,0.3988490579999961
+64,4702,grid,uniform,Dijkstra,11,0,0.0038815380000869
+64,4702,grid,uniform,ECMP,12,0,0.0052960109999276
+64,4702,grid,uniform,Greedy+local,7,5,0.0006163470000046
+64,4702,grid,uniform,LP + rounding,6,6,0.0601686759998756
+64,4702,grid,uniform,Raw MILP,6,6,0.1462224419999529
+64,4702,grid,hotspot,Dijkstra,13,0,0.0028895680000005
+64,4702,grid,hotspot,ECMP,16,0,0.0080942219999542
+64,4702,grid,hotspot,Greedy+local,8,5,0.0007865989998663
+64,4702,grid,hotspot,LP + rounding,7,7,0.0672688309996374
+64,4702,grid,hotspot,Raw MILP,7,7,0.1068130899996049
+64,4702,geometric,uniform,Dijkstra,13,0,0.0068354360000739
+64,4702,geometric,uniform,ECMP,12,0,0.0043334590000085
+64,4702,geometric,uniform,Greedy+local,10,3,0.0003823580000243
+64,4702,geometric,uniform,LP + rounding,10,10,0.0341532929999175
+64,4702,geometric,uniform,Raw MILP,10,10,0.0188650659999893
+64,4702,geometric,hotspot,Dijkstra,26,0,0.0068303380000998
+64,4702,geometric,hotspot,ECMP,25,0,0.0040661519999503
+64,4702,geometric,hotspot,Greedy+local,25,3,0.0003459790000306
+64,4702,geometric,hotspot,LP + rounding,25,25,0.0328674039999441
+64,4702,geometric,hotspot,Raw MILP,25,25,0.009519986999976
+64,4702,sparse,uniform,Dijkstra,12,0,0.0040678289999505
+64,4702,sparse,uniform,ECMP,10,0,0.0036555439999119
+64,4702,sparse,uniform,Greedy+local,8,3,0.0003717739998592
+64,4702,sparse,uniform,LP + rounding,8,8,0.0389821049998317
+64,4702,sparse,uniform,Raw MILP,8,8,0.0079853419997562
+64,4702,sparse,hotspot,Dijkstra,13,0,0.0036504570000488
+64,4702,sparse,hotspot,ECMP,12,0,0.004350119000037
+64,4702,sparse,hotspot,Greedy+local,8,3,0.0003364680001141
+64,4702,sparse,hotspot,LP + rounding,8,8,0.0361005689999274
+64,4702,sparse,hotspot,Raw MILP,8,8,0.0072557710000182
+64,4702,layered,uniform,Dijkstra,23,0,0.0071340949998557
+64,4702,layered,uniform,ECMP,7,0,0.0045873330000176
+64,4702,layered,uniform,Greedy+local,3,2,0.0003667330001917
+64,4702,layered,uniform,LP + rounding,3,3,0.13205882200009
+64,4702,layered,uniform,Raw MILP,3,3,0.3530209800001103
+64,4702,layered,hotspot,Dijkstra,26,0,0.0073275489999105
+64,4702,layered,hotspot,ECMP,7,0,0.0038967370001046
+64,4702,layered,hotspot,Greedy+local,4,2,0.0003140670000902
+64,4702,layered,hotspot,LP + rounding,4,4,0.1876785920003385
+64,4702,layered,hotspot,Raw MILP,4,4,0.5250238980001996
+64,4703,grid,uniform,Dijkstra,9,0,0.0048226960000192
+64,4703,grid,uniform,ECMP,11,0,0.0052138710000235
+64,4703,grid,uniform,Greedy+local,6,5,0.0004256269999132
+64,4703,grid,uniform,LP + rounding,5,5,0.0882241740000608
+64,4703,grid,uniform,Raw MILP,5,5,0.8394736279999506
+64,4703,grid,hotspot,Dijkstra,9,0,0.003054375999909
+64,4703,grid,hotspot,ECMP,14,0,0.005300975999944
+64,4703,grid,hotspot,Greedy+local,6,5,0.0004593439998643
+64,4703,grid,hotspot,LP + rounding,6,6,0.0636820539996279
+64,4703,grid,hotspot,Raw MILP,6,6,0.038445917999752
+64,4703,geometric,uniform,Dijkstra,14,0,0.0054947930000253
+64,4703,geometric,uniform,ECMP,11,0,0.0043986279999899
+64,4703,geometric,uniform,Greedy+local,9,3,0.0006968010000036
+64,4703,geometric,uniform,LP + rounding,9,9,0.0436998780000976
+64,4703,geometric,uniform,Raw MILP,9,9,0.0212193630002275
+64,4703,geometric,hotspot,Dijkstra,15,0,0.006935316000181
+64,4703,geometric,hotspot,ECMP,12,0,0.004686625999966
+64,4703,geometric,hotspot,Greedy+local,12,4,0.0005017260000386
+64,4703,geometric,hotspot,LP + rounding,12,12,0.0404452610000589
+64,4703,geometric,hotspot,Raw MILP,12,12,0.0246424110000589
+64,4703,sparse,uniform,Dijkstra,9,0,0.0036910419999003
+64,4703,sparse,uniform,ECMP,9,0,0.0047100580000005
+64,4703,sparse,uniform,Greedy+local,7,3,0.0002977330000248
+64,4703,sparse,uniform,LP + rounding,6,6,0.0246624150001935
+64,4703,sparse,uniform,Raw MILP,6,6,0.0067442670001582
+64,4703,sparse,hotspot,Dijkstra,14,0,0.0059320060001937
+64,4703,sparse,hotspot,ECMP,12,0,0.0064181000000189
+64,4703,sparse,hotspot,Greedy+local,10,3,0.0002924580001035
+64,4703,sparse,hotspot,LP + rounding,10,10,0.0340050300001166
+64,4703,sparse,hotspot,Raw MILP,10,10,0.0119991369999752
+64,4703,layered,uniform,Dijkstra,25,0,0.0081028399999922
+64,4703,layered,uniform,ECMP,7,0,0.0061880130001554
+64,4703,layered,uniform,Greedy+local,3,3,0.000533642999926
+64,4703,layered,uniform,LP + rounding,3,3,0.3242904349999662
+64,4703,layered,uniform,Raw MILP,3,3,0.5160129769999457
+64,4703,layered,hotspot,Dijkstra,27,0,0.0077256499998838
+64,4703,layered,hotspot,ECMP,8,0,0.0045491829998809
+64,4703,layered,hotspot,Greedy+local,4,2,0.000577303
+64,4703,layered,hotspot,LP + rounding,4,4,0.1702963240002191
+64,4703,layered,hotspot,Raw MILP,4,4,0.2293624380001802
+64,4704,grid,uniform,Dijkstra,10,0,0.0055387259999406
+64,4704,grid,uniform,ECMP,11,0,0.0073207269999784
+64,4704,grid,uniform,Greedy+local,6,5,0.0006153970000468
+64,4704,grid,uniform,LP + rounding,6,6,0.0644614110001384
+64,4704,grid,uniform,Raw MILP,6,6,0.0451612660003775
+64,4704,grid,hotspot,Dijkstra,14,0,0.0043079289998786
+64,4704,grid,hotspot,ECMP,11,0,0.0051661330001024
+64,4704,grid,hotspot,Greedy+local,6,5,0.0006099619999986
+64,4704,grid,hotspot,LP + rounding,6,6,0.0648269579999123
+64,4704,grid,hotspot,Raw MILP,6,6,0.0471686500000032
+64,4704,geometric,uniform,Dijkstra,16,0,0.0063291880001088
+64,4704,geometric,uniform,ECMP,20,0,0.0069257949999155
+64,4704,geometric,uniform,Greedy+local,15,3,0.0004235359999711
+64,4704,geometric,uniform,LP + rounding,15,15,0.039046270999961
+64,4704,geometric,uniform,Raw MILP,15,15,0.0201355160002094
+64,4704,geometric,hotspot,Dijkstra,14,0,0.0065453730001081
+64,4704,geometric,hotspot,ECMP,12,0,0.0044308169999567
+64,4704,geometric,hotspot,Greedy+local,9,3,0.0004659129999708
+64,4704,geometric,hotspot,LP + rounding,9,9,0.0404001229999266
+64,4704,geometric,hotspot,Raw MILP,9,9,0.030937533000042
+64,4704,sparse,uniform,Dijkstra,14,0,0.0043219839999437
+64,4704,sparse,uniform,ECMP,15,0,0.0033269079999627
+64,4704,sparse,uniform,Greedy+local,8,3,0.0002516179999929
+64,4704,sparse,uniform,LP + rounding,8,8,0.0262773579997883
+64,4704,sparse,uniform,Raw MILP,8,8,0.0055410200000096
+64,4704,sparse,hotspot,Dijkstra,15,0,0.0049731089998203
+64,4704,sparse,hotspot,ECMP,15,0,0.0051664249999703
+64,4704,sparse,hotspot,Greedy+local,10,3,0.0002883239999391
+64,4704,sparse,hotspot,LP + rounding,9,9,0.0302781039999899
+64,4704,sparse,hotspot,Raw MILP,9,9,0.006457767999791
+64,4704,layered,uniform,Dijkstra,27,0,0.0073295990000588
+64,4704,layered,uniform,ECMP,5,0,0.0046106390000204
+64,4704,layered,uniform,Greedy+local,4,2,0.0005862420000539
+64,4704,layered,uniform,LP + rounding,4,4,0.181642150000016
+64,4704,layered,uniform,Raw MILP,4,4,0.2597784660001707
+64,4704,layered,hotspot,Dijkstra,28,0,0.0091222280000238
+64,4704,layered,hotspot,ECMP,9,0,0.0040692029999718
+64,4704,layered,hotspot,Greedy+local,4,2,0.0003621819998897
+64,4704,layered,hotspot,LP + rounding,4,4,0.1587601629998971
+64,4704,layered,hotspot,Raw MILP,4,4,0.2369149199996627
+64,4705,grid,uniform,Dijkstra,10,0,0.0031614510000963
+64,4705,grid,uniform,ECMP,11,0,0.0062815139999656
+64,4705,grid,uniform,Greedy+local,6,5,0.0003563789998679
+64,4705,grid,uniform,LP + rounding,6,5,0.073036176999949
+64,4705,grid,uniform,Raw MILP,5,5,1.2411545549998664
+64,4705,grid,hotspot,Dijkstra,12,0,0.0043505019998519
+64,4705,grid,hotspot,ECMP,12,0,0.0062367220000396
+64,4705,grid,hotspot,Greedy+local,7,5,0.0007502909998038
+64,4705,grid,hotspot,LP + rounding,6,6,0.0640357559998392
+64,4705,grid,hotspot,Raw MILP,6,6,0.1595259799996711
+64,4705,geometric,uniform,Dijkstra,10,0,0.005815843999926
+64,4705,geometric,uniform,ECMP,8,0,0.0038291139999273
+64,4705,geometric,uniform,Greedy+local,5,2,0.0003821010000137
+64,4705,geometric,uniform,LP + rounding,5,5,0.029438397000149
+64,4705,geometric,uniform,Raw MILP,5,5,0.0176745270000537
+64,4705,geometric,hotspot,Dijkstra,14,0,0.0050461979999454
+64,4705,geometric,hotspot,ECMP,13,0,0.0034110469998722
+64,4705,geometric,hotspot,Greedy+local,7,2,0.0003318029998808
+64,4705,geometric,hotspot,LP + rounding,6,6,0.031209785999863
+64,4705,geometric,hotspot,Raw MILP,6,6,0.0211835299999165
+64,4705,sparse,uniform,Dijkstra,11,0,0.0035089959999368
+64,4705,sparse,uniform,ECMP,8,0,0.0036352039999201
+64,4705,sparse,uniform,Greedy+local,7,3,0.0002894090000609
+64,4705,sparse,uniform,LP + rounding,7,7,0.0277570680002554
+64,4705,sparse,uniform,Raw MILP,7,7,0.0049015500003406
+64,4705,sparse,hotspot,Dijkstra,12,0,0.0037760349998734
+64,4705,sparse,hotspot,ECMP,11,0,0.0057609479999882
+64,4705,sparse,hotspot,Greedy+local,10,3,0.0003895590000411
+64,4705,sparse,hotspot,LP + rounding,10,10,0.0341431400001965
+64,4705,sparse,hotspot,Raw MILP,10,10,0.0062525570001525
+64,4705,layered,uniform,Dijkstra,25,0,0.0083188260000497
+64,4705,layered,uniform,ECMP,7,0,0.0038081010000041
+64,4705,layered,uniform,Greedy+local,3,2,0.000403555000048
+64,4705,layered,uniform,LP + rounding,3,3,0.2066953829998965
+64,4705,layered,uniform,Raw MILP,3,3,0.3408035299999028
+64,4705,layered,hotspot,Dijkstra,28,0,0.0084887830000752
+64,4705,layered,hotspot,ECMP,8,0,0.0044666859998869
+64,4705,layered,hotspot,Greedy+local,4,3,0.0003445699999247
+64,4705,layered,hotspot,LP + rounding,4,4,0.2440556329997889
+64,4705,layered,hotspot,Raw MILP,4,4,0.3127174649998778
+64,4706,grid,uniform,Dijkstra,12,0,0.0032354140000734
+64,4706,grid,uniform,ECMP,13,0,0.0072243120000621
+64,4706,grid,uniform,Greedy+local,7,5,0.0004454090001217
+64,4706,grid,uniform,LP + rounding,7,6,0.0870145840001441
+64,4706,grid,uniform,Raw MILP,6,6,0.8322953640001742
+64,4706,grid,hotspot,Dijkstra,15,0,0.0034787550000601
+64,4706,grid,hotspot,ECMP,14,0,0.0073443000001134
+64,4706,grid,hotspot,Greedy+local,7,5,0.0010085020001042
+64,4706,grid,hotspot,LP + rounding,6,6,0.0920019029999821
+64,4706,grid,hotspot,Raw MILP,6,6,1.2036938230000942
+64,4706,geometric,uniform,Dijkstra,14,0,0.0068998550000287
+64,4706,geometric,uniform,ECMP,11,0,0.0087933170000269
+64,4706,geometric,uniform,Greedy+local,10,3,0.0008362309999938
+64,4706,geometric,uniform,LP + rounding,10,10,0.0637727530001939
+64,4706,geometric,uniform,Raw MILP,10,10,0.0239784600000803
+64,4706,geometric,hotspot,Dijkstra,16,0,0.0082088279998515
+64,4706,geometric,hotspot,ECMP,16,0,0.0052658370000244
+64,4706,geometric,hotspot,Greedy+local,9,3,0.00030644200001
+64,4706,geometric,hotspot,LP + rounding,8,8,0.0422436829999242
+64,4706,geometric,hotspot,Raw MILP,8,8,0.0249030760001005
+64,4706,sparse,uniform,Dijkstra,10,0,0.0052177280001615
+64,4706,sparse,uniform,ECMP,10,0,0.0038639899998997
+64,4706,sparse,uniform,Greedy+local,7,3,0.0002564439998877
+64,4706,sparse,uniform,LP + rounding,7,7,0.0308405680000305
+64,4706,sparse,uniform,Raw MILP,7,7,0.0072283919998881
+64,4706,sparse,hotspot,Dijkstra,16,0,0.0043604730001334
+64,4706,sparse,hotspot,ECMP,15,0,0.0059552889999849
+64,4706,sparse,hotspot,Greedy+local,15,3,0.0003510419999201
+64,4706,sparse,hotspot,LP + rounding,15,15,0.032540544999847
+64,4706,sparse,hotspot,Raw MILP,15,15,0.0057427339997957
+64,4706,layered,uniform,Dijkstra,33,0,0.0147268890000304
+64,4706,layered,uniform,ECMP,7,0,0.0076522340000337
+64,4706,layered,uniform,Greedy+local,5,3,0.0006626650001635
+64,4706,layered,uniform,LP + rounding,5,5,0.2637342040000021
+64,4706,layered,uniform,Raw MILP,5,5,0.3466585290000239
+64,4706,layered,hotspot,Dijkstra,30,0,0.0090167930000006
+64,4706,layered,hotspot,ECMP,7,0,0.0061639959999411
+64,4706,layered,hotspot,Greedy+local,4,3,0.0003877649999139
+64,4706,layered,hotspot,LP + rounding,4,4,0.2847268329999224
+64,4706,layered,hotspot,Raw MILP,4,4,0.4258194409999305
+64,4707,grid,uniform,Dijkstra,11,0,0.0041697040001054
+64,4707,grid,uniform,ECMP,14,0,0.0058879480000086
+64,4707,grid,uniform,Greedy+local,7,5,0.0006140370001048
+64,4707,grid,uniform,LP + rounding,6,6,0.0852667820001897
+64,4707,grid,uniform,Raw MILP,6,6,0.6022083459999976
+64,4707,grid,hotspot,Dijkstra,14,0,0.0034983969999302
+64,4707,grid,hotspot,ECMP,13,0,0.0075322840000353
+64,4707,grid,hotspot,Greedy+local,7,5,0.0004258100000242
+64,4707,grid,hotspot,LP + rounding,7,6,0.0727986879999207
+64,4707,grid,hotspot,Raw MILP,6,6,0.2324879980001242
+64,4707,geometric,uniform,Dijkstra,25,0,0.0110912489999464
+64,4707,geometric,uniform,ECMP,26,0,0.0084136529999341
+64,4707,geometric,uniform,Greedy+local,16,3,0.0006146589998934
+64,4707,geometric,uniform,LP + rounding,16,16,0.0416012129999217
+64,4707,geometric,uniform,Raw MILP,16,16,0.0119724010000936
+64,4707,geometric,hotspot,Dijkstra,25,0,0.0059321010000985
+64,4707,geometric,hotspot,ECMP,22,0,0.0054039170001942
+64,4707,geometric,hotspot,Greedy+local,14,3,0.0004434790000686
+64,4707,geometric,hotspot,LP + rounding,14,14,0.0348183230003087
+64,4707,geometric,hotspot,Raw MILP,14,14,0.0124149940002098
+64,4707,sparse,uniform,Dijkstra,9,0,0.0063046269999631
+64,4707,sparse,uniform,ECMP,8,0,0.0052589630001875
+64,4707,sparse,uniform,Greedy+local,6,2,0.000247790000003
+64,4707,sparse,uniform,LP + rounding,6,6,0.0320127289999163
+64,4707,sparse,uniform,Raw MILP,6,6,0.0057075359998179
+64,4707,sparse,hotspot,Dijkstra,14,0,0.0057109130000299
+64,4707,sparse,hotspot,ECMP,10,0,0.0052720569999564
+64,4707,sparse,hotspot,Greedy+local,8,3,0.000633543000049
+64,4707,sparse,hotspot,LP + rounding,7,7,0.033168465000017
+64,4707,sparse,hotspot,Raw MILP,7,7,0.0108695650001209
+64,4707,layered,uniform,Dijkstra,29,0,0.008259401000032
+64,4707,layered,uniform,ECMP,6,0,0.0058767299999544
+64,4707,layered,uniform,Greedy+local,4,3,0.0004869370000051
+64,4707,layered,uniform,LP + rounding,4,4,0.2709867149999354
+64,4707,layered,uniform,Raw MILP,4,4,0.4009262829997624
+64,4707,layered,hotspot,Dijkstra,22,0,0.0085292209998897
+64,4707,layered,hotspot,ECMP,6,0,0.0037650889998985
+64,4707,layered,hotspot,Greedy+local,3,2,0.0003362090001246
+64,4707,layered,hotspot,LP + rounding,3,3,0.1556817950001914
+64,4707,layered,hotspot,Raw MILP,3,3,0.2305032260001098
+64,4708,grid,uniform,Dijkstra,11,0,0.0034479649998502
+64,4708,grid,uniform,ECMP,11,0,0.0057244110000738
+64,4708,grid,uniform,Greedy+local,7,5,0.0005509289999281
+64,4708,grid,uniform,LP + rounding,6,6,0.0838823489998503
+64,4708,grid,uniform,Raw MILP,6,6,0.2338957659997049
+64,4708,grid,hotspot,Dijkstra,10,0,0.0047583859998212
+64,4708,grid,hotspot,ECMP,18,0,0.0056126099998436
+64,4708,grid,hotspot,Greedy+local,7,5,0.0004176470001766
+64,4708,grid,hotspot,LP + rounding,6,6,0.0783603110000967
+64,4708,grid,hotspot,Raw MILP,6,6,0.2250206530000014
+64,4708,geometric,uniform,Dijkstra,10,0,0.0050740340000174
+64,4708,geometric,uniform,ECMP,11,0,0.0034510929999669
+64,4708,geometric,uniform,Greedy+local,8,3,0.0003400300001885
+64,4708,geometric,uniform,LP + rounding,8,8,0.0296730540001135
+64,4708,geometric,uniform,Raw MILP,8,8,0.015376825000203
+64,4708,geometric,hotspot,Dijkstra,13,0,0.0049231769999096
+64,4708,geometric,hotspot,ECMP,14,0,0.0037773100000322
+64,4708,geometric,hotspot,Greedy+local,11,3,0.0003057219998936
+64,4708,geometric,hotspot,LP + rounding,11,11,0.0311110699999517
+64,4708,geometric,hotspot,Raw MILP,11,11,0.0156764680000378
+64,4708,sparse,uniform,Dijkstra,8,0,0.0037838549999378
+64,4708,sparse,uniform,ECMP,7,0,0.0034976639999513
+64,4708,sparse,uniform,Greedy+local,5,3,0.0002818460000071
+64,4708,sparse,uniform,LP + rounding,5,5,0.0273747320002257
+64,4708,sparse,uniform,Raw MILP,5,5,0.0058898009999666
+64,4708,sparse,hotspot,Dijkstra,9,0,0.0033025340001131
+64,4708,sparse,hotspot,ECMP,8,0,0.0029645580000305
+64,4708,sparse,hotspot,Greedy+local,7,2,0.0002443890000449
+64,4708,sparse,hotspot,LP + rounding,7,7,0.0247205030000259
+64,4708,sparse,hotspot,Raw MILP,7,7,0.0060737270000572
+64,4708,layered,uniform,Dijkstra,21,0,0.0078234410000277
+64,4708,layered,uniform,ECMP,9,0,0.0036420179999367
+64,4708,layered,uniform,Greedy+local,3,2,0.0003064869999889
+64,4708,layered,uniform,LP + rounding,3,3,0.1502607269999316
+64,4708,layered,uniform,Raw MILP,3,3,0.2836927739999737
+64,4708,layered,hotspot,Dijkstra,30,0,0.0073617160001049
+64,4708,layered,hotspot,ECMP,9,0,0.004476650000015
+64,4708,layered,hotspot,Greedy+local,4,2,0.0003487409999252
+64,4708,layered,hotspot,LP + rounding,4,4,0.1646418970001377
+64,4708,layered,hotspot,Raw MILP,4,4,0.3332365640001171
+64,4709,grid,uniform,Dijkstra,10,0,0.0031886770000255
+64,4709,grid,uniform,ECMP,10,0,0.0063955069999792
+64,4709,grid,uniform,Greedy+local,5,4,0.000374850000071
+64,4709,grid,uniform,LP + rounding,5,5,0.0685667820002891
+64,4709,grid,uniform,Raw MILP,5,5,0.0386787320001076
+64,4709,grid,hotspot,Dijkstra,12,0,0.0031128099999477
+64,4709,grid,hotspot,ECMP,12,0,0.006917795000163
+64,4709,grid,hotspot,Greedy+local,7,5,0.0004824200000257
+64,4709,grid,hotspot,LP + rounding,7,6,0.0733606470000722
+64,4709,grid,hotspot,Raw MILP,6,6,0.1060248549999869
+64,4709,geometric,uniform,Dijkstra,13,0,0.0052028350000909
+64,4709,geometric,uniform,ECMP,12,0,0.0042885650000243
+64,4709,geometric,uniform,Greedy+local,9,3,0.0005300230000102
+64,4709,geometric,uniform,LP + rounding,9,9,0.038827504999972
+64,4709,geometric,uniform,Raw MILP,9,9,0.0213034280000101
+64,4709,geometric,hotspot,Dijkstra,16,0,0.0055018370001107
+64,4709,geometric,hotspot,ECMP,16,0,0.0055303789999925
+64,4709,geometric,hotspot,Greedy+local,9,3,0.0003281740000602
+64,4709,geometric,hotspot,LP + rounding,8,8,0.0420163900000716
+64,4709,geometric,hotspot,Raw MILP,8,8,0.0279471359999661
+64,4709,sparse,uniform,Dijkstra,13,0,0.0046704569999747
+64,4709,sparse,uniform,ECMP,9,0,0.003608634000102
+64,4709,sparse,uniform,Greedy+local,7,3,0.0002680210000107
+64,4709,sparse,uniform,LP + rounding,7,7,0.0273419060001742
+64,4709,sparse,uniform,Raw MILP,7,7,0.0071637900000496
+64,4709,sparse,hotspot,Dijkstra,14,0,0.0052728010000464
+64,4709,sparse,hotspot,ECMP,11,0,0.0035439860000678
+64,4709,sparse,hotspot,Greedy+local,8,2,0.0003035449999515
+64,4709,sparse,hotspot,LP + rounding,7,7,0.0283008579999659
+64,4709,sparse,hotspot,Raw MILP,7,7,0.0064615920000505
+64,4709,layered,uniform,Dijkstra,26,0,0.0074013910000303
+64,4709,layered,uniform,ECMP,7,0,0.0048852560000796
+64,4709,layered,uniform,Greedy+local,4,2,0.000326085000097
+64,4709,layered,uniform,LP + rounding,4,4,0.1571103400001448
+64,4709,layered,uniform,Raw MILP,4,4,0.2492273530001512
+64,4709,layered,hotspot,Dijkstra,25,0,0.0085217989999364
+64,4709,layered,hotspot,ECMP,6,0,0.0038268719999905
+64,4709,layered,hotspot,Greedy+local,4,2,0.000341828000046
+64,4709,layered,hotspot,LP + rounding,4,4,0.1804234010000982
+64,4709,layered,hotspot,Raw MILP,4,4,0.2411904080001932
+144,4700,grid,uniform,Dijkstra,18,0,0.0170314299998608
+144,4700,grid,uniform,ECMP,19,0,0.0194779230000676
+144,4700,grid,uniform,Greedy+local,9,8,0.002130827999963
+144,4700,grid,uniform,LP + rounding,9,9,0.9967083889998776
+144,4700,grid,uniform,Raw MILP,9,8,2.105144123999935
+144,4700,grid,hotspot,Dijkstra,18,0,0.0170261440000558
+144,4700,grid,hotspot,ECMP,18,0,0.0198702620000403
+144,4700,grid,hotspot,Greedy+local,9,7,0.0025162089998502
+144,4700,grid,hotspot,LP + rounding,8,8,0.879218267999704
+144,4700,grid,hotspot,Raw MILP,9,8,2.158347158999732
+144,4700,geometric,uniform,Dijkstra,27,0,0.0306358929999532
+144,4700,geometric,uniform,ECMP,21,0,0.0184703089998947
+144,4700,geometric,uniform,Greedy+local,17,4,0.0025196860001415
+144,4700,geometric,uniform,LP + rounding,15,15,0.1346047950000866
+144,4700,geometric,uniform,Raw MILP,15,15,0.0830203570001231
+144,4700,geometric,hotspot,Dijkstra,38,0,0.033161998999958
+144,4700,geometric,hotspot,ECMP,36,0,0.0152473120001559
+144,4700,geometric,hotspot,Greedy+local,28,5,0.0016042629999901
+144,4700,geometric,hotspot,LP + rounding,26,26,0.1599465709998639
+144,4700,geometric,hotspot,Raw MILP,26,26,0.1139391109998086
+144,4700,sparse,uniform,Dijkstra,17,0,0.0258493950000229
+144,4700,sparse,uniform,ECMP,14,0,0.0089537110000037
+144,4700,sparse,uniform,Greedy+local,13,3,0.0012646150000819
+144,4700,sparse,uniform,LP + rounding,13,13,0.0993505300000379
+144,4700,sparse,uniform,Raw MILP,13,13,0.0188147320000098
+144,4700,sparse,hotspot,Dijkstra,22,0,0.0328742219999185
+144,4700,sparse,hotspot,ECMP,19,0,0.0138062759999684
+144,4700,sparse,hotspot,Greedy+local,13,3,0.0017042649999439
+144,4700,sparse,hotspot,LP + rounding,13,13,0.0825473929999134
+144,4700,sparse,hotspot,Raw MILP,13,13,0.0148621829998774
+144,4700,layered,uniform,Dijkstra,63,0,0.0669387130001268
+144,4700,layered,uniform,ECMP,11,0,0.0178090730000803
+144,4700,layered,uniform,Greedy+local,6,3,0.0016830030001528
+144,4700,layered,uniform,LP + rounding,6,3,2.142064522000055
+144,4700,layered,uniform,Raw MILP,6,3,2.221087195000109
+144,4700,layered,hotspot,Dijkstra,65,0,0.0935759310000321
+144,4700,layered,hotspot,ECMP,10,0,0.0193674429999646
+144,4700,layered,hotspot,Greedy+local,6,3,0.0021163030000934
+144,4700,layered,hotspot,LP + rounding,6,3,2.121965102999866
+144,4700,layered,hotspot,Raw MILP,6,3,2.194954055999915
+144,4701,grid,uniform,Dijkstra,16,0,0.0160272279999844
+144,4701,grid,uniform,ECMP,20,0,0.0194531570000435
+144,4701,grid,uniform,Greedy+local,10,7,0.0016185680001399
+144,4701,grid,uniform,LP + rounding,8,8,0.6935095989999809
+144,4701,grid,uniform,Raw MILP,9,8,2.045331221000197
+144,4701,grid,hotspot,Dijkstra,21,0,0.0155328389998885
+144,4701,grid,hotspot,ECMP,29,0,0.0191821460000483
+144,4701,grid,hotspot,Greedy+local,10,7,0.0023844369998187
+144,4701,grid,hotspot,LP + rounding,9,9,0.4943826319997697
+144,4701,grid,hotspot,Raw MILP,10,9,2.0889879489998293
+144,4701,geometric,uniform,Dijkstra,18,0,0.035905687999957
+144,4701,geometric,uniform,ECMP,17,0,0.0131775059999199
+144,4701,geometric,uniform,Greedy+local,9,4,0.0021351649997995
+144,4701,geometric,uniform,LP + rounding,9,9,0.1504833799997413
+144,4701,geometric,uniform,Raw MILP,9,9,0.1202313479998338
+144,4701,geometric,hotspot,Dijkstra,24,0,0.0392938019999746
+144,4701,geometric,hotspot,ECMP,25,0,0.0162845529998776
+144,4701,geometric,hotspot,Greedy+local,13,4,0.001642855
+144,4701,geometric,hotspot,LP + rounding,13,13,0.1432575930002713
+144,4701,geometric,hotspot,Raw MILP,13,13,0.1246172190001289
+144,4701,sparse,uniform,Dijkstra,11,0,0.0244270729999698
+144,4701,sparse,uniform,ECMP,11,0,0.0115125970000917
+144,4701,sparse,uniform,Greedy+local,9,3,0.0011470299998563
+144,4701,sparse,uniform,LP + rounding,9,9,0.0706855469998117
+144,4701,sparse,uniform,Raw MILP,9,9,0.0147763449999729
+144,4701,sparse,hotspot,Dijkstra,18,0,0.022416640000074
+144,4701,sparse,hotspot,ECMP,14,0,0.0100287840000419
+144,4701,sparse,hotspot,Greedy+local,12,3,0.0010195209999892
+144,4701,sparse,hotspot,LP + rounding,12,12,0.0698111510000671
+144,4701,sparse,hotspot,Raw MILP,12,12,0.0146696550000342
+144,4701,layered,uniform,Dijkstra,68,0,0.0608813869998812
+144,4701,layered,uniform,ECMP,14,0,0.0163068959998327
+144,4701,layered,uniform,Greedy+local,6,4,0.0020910440000534
+144,4701,layered,uniform,LP + rounding,6,4,2.1216155219999564
+144,4701,layered,uniform,Raw MILP,6,4,2.22822212899996
+144,4701,layered,hotspot,Dijkstra,71,0,0.0664221679999172
+144,4701,layered,hotspot,ECMP,10,0,0.0241458039999997
+144,4701,layered,hotspot,Greedy+local,6,4,0.002154813999823
+144,4701,layered,hotspot,LP + rounding,6,4,2.142108294999844
+144,4701,layered,hotspot,Raw MILP,6,4,2.2254133599997203
+144,4702,grid,uniform,Dijkstra,14,0,0.0160821419999592
+144,4702,grid,uniform,ECMP,18,0,0.0282579489999079
+144,4702,grid,uniform,Greedy+local,9,7,0.0020813359999465
+144,4702,grid,uniform,LP + rounding,8,8,0.6743577009997352
+144,4702,grid,uniform,Raw MILP,8,8,1.517863570999907
+144,4702,grid,hotspot,Dijkstra,29,0,0.0166817829999672
+144,4702,grid,hotspot,ECMP,24,0,0.0193578200000956
+144,4702,grid,hotspot,Greedy+local,10,7,0.0015361139999185
+144,4702,grid,hotspot,LP + rounding,9,9,0.4785956319999513
+144,4702,grid,hotspot,Raw MILP,10,9,2.0765766619999795
+144,4702,geometric,uniform,Dijkstra,25,0,0.0500994229998923
+144,4702,geometric,uniform,ECMP,16,0,0.0132988780001142
+144,4702,geometric,uniform,Greedy+local,10,3,0.0017174020001675
+144,4702,geometric,uniform,LP + rounding,10,10,0.1431745980000869
+144,4702,geometric,uniform,Raw MILP,10,10,0.1425607840003522
+144,4702,geometric,hotspot,Dijkstra,18,0,0.0424685539999245
+144,4702,geometric,hotspot,ECMP,17,0,0.0213350899998658
+144,4702,geometric,hotspot,Greedy+local,8,3,0.002646962999961
+144,4702,geometric,hotspot,LP + rounding,8,8,0.1961974349999309
+144,4702,geometric,hotspot,Raw MILP,8,8,0.1843367839999246
+144,4702,sparse,uniform,Dijkstra,24,0,0.0358739340001648
+144,4702,sparse,uniform,ECMP,20,0,0.0164487570000346
+144,4702,sparse,uniform,Greedy+local,13,3,0.0018430320001243
+144,4702,sparse,uniform,LP + rounding,12,12,0.1212410059999911
+144,4702,sparse,uniform,Raw MILP,12,12,0.0243274259998997
+144,4702,sparse,hotspot,Dijkstra,20,0,0.0388567100001182
+144,4702,sparse,hotspot,ECMP,15,0,0.0180582809998668
+144,4702,sparse,hotspot,Greedy+local,11,3,0.001819899000111
+144,4702,sparse,hotspot,LP + rounding,11,11,0.0896579250002105
+144,4702,sparse,hotspot,Raw MILP,11,11,0.0174379120001049
+144,4702,layered,uniform,Dijkstra,65,0,0.072815053000113
+144,4702,layered,uniform,ECMP,12,0,0.0247947860000294
+144,4702,layered,uniform,Greedy+local,6,4,0.0015067809999891
+144,4702,layered,uniform,LP + rounding,6,4,2.1303166999998666
+144,4702,layered,uniform,Raw MILP,6,4,2.2122467869999127
+144,4702,layered,hotspot,Dijkstra,75,0,0.0701556179999443
+144,4702,layered,hotspot,ECMP,14,0,0.0198352470001736
+144,4702,layered,hotspot,Greedy+local,7,4,0.0028653179999764
+144,4702,layered,hotspot,LP + rounding,7,4,2.1616910329998973
+144,4702,layered,hotspot,Raw MILP,7,4,2.272027639000044
+144,4703,grid,uniform,Dijkstra,22,0,0.0217782080001143
+144,4703,grid,uniform,ECMP,22,0,0.0215616329999193
+144,4703,grid,uniform,Greedy+local,11,8,0.00299389099996
+144,4703,grid,uniform,LP + rounding,10,10,0.6621658080000543
+144,4703,grid,uniform,Raw MILP,11,10,2.0506558289998797
+144,4703,grid,hotspot,Dijkstra,17,0,0.0141949119999935
+144,4703,grid,hotspot,ECMP,18,0,0.0190342280000095
+144,4703,grid,hotspot,Greedy+local,9,7,0.0021320319999631
+144,4703,grid,hotspot,LP + rounding,8,8,0.7684597459999623
+144,4703,grid,hotspot,Raw MILP,9,8,2.073365004999687
+144,4703,geometric,uniform,Dijkstra,33,0,0.045714640000142
+144,4703,geometric,uniform,ECMP,29,0,0.0160402100000283
+144,4703,geometric,uniform,Greedy+local,21,5,0.0018340340000122
+144,4703,geometric,uniform,LP + rounding,21,21,0.1820729770001889
+144,4703,geometric,uniform,Raw MILP,21,21,0.087587165000059
+144,4703,geometric,hotspot,Dijkstra,42,0,0.0337728199999673
+144,4703,geometric,hotspot,ECMP,33,0,0.017175595000026
+144,4703,geometric,hotspot,Greedy+local,26,5,0.001514975999953
+144,4703,geometric,hotspot,LP + rounding,26,26,0.1531039799999689
+144,4703,geometric,hotspot,Raw MILP,26,26,0.101388469999847
+144,4703,sparse,uniform,Dijkstra,27,0,0.0260928620000413
+144,4703,sparse,uniform,ECMP,23,0,0.0174504969997997
+144,4703,sparse,uniform,Greedy+local,16,3,0.0016759319998982
+144,4703,sparse,uniform,LP + rounding,16,16,0.1235150119998707
+144,4703,sparse,uniform,Raw MILP,16,16,0.0238565099996321
+144,4703,sparse,hotspot,Dijkstra,30,0,0.037134326999876
+144,4703,sparse,hotspot,ECMP,28,0,0.0187071919999652
+144,4703,sparse,hotspot,Greedy+local,20,3,0.00169645699998
+144,4703,sparse,hotspot,LP + rounding,20,20,0.1367928829997708
+144,4703,sparse,hotspot,Raw MILP,20,20,0.0259462179999445
+144,4703,layered,uniform,Dijkstra,56,0,0.1054053099999237
+144,4703,layered,uniform,ECMP,8,0,0.0312963579999632
+144,4703,layered,uniform,Greedy+local,5,3,0.0030050559998926
+144,4703,layered,uniform,LP + rounding,5,3,2.157888605999915
+144,4703,layered,uniform,Raw MILP,5,3,2.216650244999755
+144,4703,layered,hotspot,Dijkstra,72,0,0.0770934829999987
+144,4703,layered,hotspot,ECMP,9,0,0.0262255929999355
+144,4703,layered,hotspot,Greedy+local,6,3,0.0024284569999508
+144,4703,layered,hotspot,LP + rounding,6,3,2.1792993400001706
+144,4703,layered,hotspot,Raw MILP,6,3,2.2245566960002634
+144,4704,grid,uniform,Dijkstra,20,0,0.0184721869998156
+144,4704,grid,uniform,ECMP,19,0,0.0256741099999544
+144,4704,grid,uniform,Greedy+local,9,8,0.0019732939999812
+144,4704,grid,uniform,LP + rounding,9,8,0.9717140539996764
+144,4704,grid,uniform,Raw MILP,9,8,2.1369821469997987
+144,4704,grid,hotspot,Dijkstra,19,0,0.0188265940000746
+144,4704,grid,hotspot,ECMP,22,0,0.0223406310001337
+144,4704,grid,hotspot,Greedy+local,9,7,0.0018332130000544
+144,4704,grid,hotspot,LP + rounding,9,8,0.6918087289998311
+144,4704,grid,hotspot,Raw MILP,9,8,2.127652060999935
+144,4704,geometric,uniform,Dijkstra,19,0,0.052121020999948
+144,4704,geometric,uniform,ECMP,21,0,0.0158497590000479
+144,4704,geometric,uniform,Greedy+local,18,5,0.0017644379997818
+144,4704,geometric,uniform,LP + rounding,17,17,0.1327083129995117
+144,4704,geometric,uniform,Raw MILP,17,17,0.0989241189997756
+144,4704,geometric,hotspot,Dijkstra,19,0,0.0334824409999328
+144,4704,geometric,hotspot,ECMP,22,0,0.0160697409999102
+144,4704,geometric,hotspot,Greedy+local,17,5,0.001214027999822
+144,4704,geometric,hotspot,LP + rounding,17,17,0.1231282109999938
+144,4704,geometric,hotspot,Raw MILP,17,17,0.0704484189998311
+144,4704,sparse,uniform,Dijkstra,22,0,0.0228508089999195
+144,4704,sparse,uniform,ECMP,17,0,0.008823140000004
+144,4704,sparse,uniform,Greedy+local,11,3,0.0014800920000652
+144,4704,sparse,uniform,LP + rounding,11,11,0.0799310810000406
+144,4704,sparse,uniform,Raw MILP,11,11,0.0152947430001404
+144,4704,sparse,hotspot,Dijkstra,17,0,0.0227263259998835
+144,4704,sparse,hotspot,ECMP,17,0,0.0116926389998752
+144,4704,sparse,hotspot,Greedy+local,13,3,0.0016091769998638
+144,4704,sparse,hotspot,LP + rounding,13,13,0.0889261429997532
+144,4704,sparse,hotspot,Raw MILP,13,13,0.0188624499996876
+144,4704,layered,uniform,Dijkstra,62,0,0.0781724209998628
+144,4704,layered,uniform,ECMP,10,0,0.0192603979999148
+144,4704,layered,uniform,Greedy+local,6,4,0.0021044190000338
+144,4704,layered,uniform,LP + rounding,6,4,2.12787460599975
+144,4704,layered,uniform,Raw MILP,6,4,2.224254073999873
+144,4704,layered,hotspot,Dijkstra,72,0,0.0608046340000782
+144,4704,layered,hotspot,ECMP,10,0,0.0197937140001158
+144,4704,layered,hotspot,Greedy+local,6,4,0.0029797869999583
+144,4704,layered,hotspot,LP + rounding,6,4,2.137809369000024
+144,4704,layered,hotspot,Raw MILP,6,4,2.2277436829999715
+144,4705,grid,uniform,Dijkstra,18,0,0.0182700840000507
+144,4705,grid,uniform,ECMP,18,0,0.0216817749999336
+144,4705,grid,uniform,Greedy+local,9,7,0.0015701350000654
+144,4705,grid,uniform,LP + rounding,8,8,0.470365387000129
+144,4705,grid,uniform,Raw MILP,9,8,2.053977760999942
+144,4705,grid,hotspot,Dijkstra,25,0,0.0150643519998538
+144,4705,grid,hotspot,ECMP,22,0,0.0186786159999883
+144,4705,grid,hotspot,Greedy+local,9,7,0.0017261240000152
+144,4705,grid,hotspot,LP + rounding,9,9,0.562517003000039
+144,4705,grid,hotspot,Raw MILP,9,9,1.563149882000289
+144,4705,geometric,uniform,Dijkstra,34,0,0.048313361999817
+144,4705,geometric,uniform,ECMP,33,0,0.0225959189999684
+144,4705,geometric,uniform,Greedy+local,20,5,0.0025618689999191
+144,4705,geometric,uniform,LP + rounding,19,19,0.1672230029996626
+144,4705,geometric,uniform,Raw MILP,19,19,0.1010447369999383
+144,4705,geometric,hotspot,Dijkstra,34,0,0.0277736689999983
+144,4705,geometric,hotspot,ECMP,32,0,0.0152925249999498
+144,4705,geometric,hotspot,Greedy+local,20,4,0.0021702260000893
+144,4705,geometric,hotspot,LP + rounding,19,19,0.1292067560002578
+144,4705,geometric,hotspot,Raw MILP,19,19,0.1038161010001204
+144,4705,sparse,uniform,Dijkstra,18,0,0.022134405000088
+144,4705,sparse,uniform,ECMP,13,0,0.0133869899998444
+144,4705,sparse,uniform,Greedy+local,9,3,0.0009826400000747
+144,4705,sparse,uniform,LP + rounding,9,9,0.1042676120002852
+144,4705,sparse,uniform,Raw MILP,9,9,0.0194374570003219
+144,4705,sparse,hotspot,Dijkstra,18,0,0.024888232999956
+144,4705,sparse,hotspot,ECMP,15,0,0.0105655750001005
+144,4705,sparse,hotspot,Greedy+local,9,3,0.0023042160000841
+144,4705,sparse,hotspot,LP + rounding,9,9,0.0785667540003487
+144,4705,sparse,hotspot,Raw MILP,9,9,0.021641540000246
+144,4705,layered,uniform,Dijkstra,59,0,0.0703361070000028
+144,4705,layered,uniform,ECMP,9,0,0.0255296280001857
+144,4705,layered,uniform,Greedy+local,5,4,0.002716380000038
+144,4705,layered,uniform,LP + rounding,5,4,2.123857272000123
+144,4705,layered,uniform,Raw MILP,5,4,2.2707516790001137
+144,4705,layered,hotspot,Dijkstra,65,0,0.0817745720000857
+144,4705,layered,hotspot,ECMP,10,0,0.0208460979999927
+144,4705,layered,hotspot,Greedy+local,6,4,0.0014690860000428
+144,4705,layered,hotspot,LP + rounding,6,4,2.1945540149999943
+144,4705,layered,hotspot,Raw MILP,6,4,2.329701374000024
+144,4706,grid,uniform,Dijkstra,17,0,0.0325424550001116
+144,4706,grid,uniform,ECMP,25,0,0.033934328999976
+144,4706,grid,uniform,Greedy+local,9,8,0.0032496899998477
+144,4706,grid,uniform,LP + rounding,9,9,1.5233569239996996
+144,4706,grid,uniform,Raw MILP,9,8,2.133188111999744
+144,4706,grid,hotspot,Dijkstra,18,0,0.0282002779999857
+144,4706,grid,hotspot,ECMP,22,0,0.0287251540000852
+144,4706,grid,hotspot,Greedy+local,11,7,0.0032985109999117
+144,4706,grid,hotspot,LP + rounding,10,9,0.7890084119999301
+144,4706,grid,hotspot,Raw MILP,10,9,2.085796068999798
+144,4706,geometric,uniform,Dijkstra,24,0,0.0323632899999211
+144,4706,geometric,uniform,ECMP,24,0,0.0142195830001128
+144,4706,geometric,uniform,Greedy+local,19,5,0.0022039650000351
+144,4706,geometric,uniform,LP + rounding,18,18,0.117567259000225
+144,4706,geometric,uniform,Raw MILP,18,18,0.0841897520001566
+144,4706,geometric,hotspot,Dijkstra,23,0,0.0254948960000547
+144,4706,geometric,hotspot,ECMP,20,0,0.0136768990000746
+144,4706,geometric,hotspot,Greedy+local,15,4,0.0013211699999828
+144,4706,geometric,hotspot,LP + rounding,13,13,0.1002977249997911
+144,4706,geometric,hotspot,Raw MILP,13,13,0.0618585159998019
+144,4706,sparse,uniform,Dijkstra,17,0,0.0242719640000359
+144,4706,sparse,uniform,ECMP,16,0,0.0104785179998998
+144,4706,sparse,uniform,Greedy+local,10,3,0.00100661700003
+144,4706,sparse,uniform,LP + rounding,9,9,0.1042863730001499
+144,4706,sparse,uniform,Raw MILP,9,9,0.0166205210002772
+144,4706,sparse,hotspot,Dijkstra,21,0,0.0243480419999286
+144,4706,sparse,hotspot,ECMP,23,0,0.0118826339999031
+144,4706,sparse,hotspot,Greedy+local,16,3,0.0008312950001254
+144,4706,sparse,hotspot,LP + rounding,15,15,0.0659942040001624
+144,4706,sparse,hotspot,Raw MILP,15,15,0.0117076640001414
+144,4706,layered,uniform,Dijkstra,67,0,0.0571470700001555
+144,4706,layered,uniform,ECMP,10,0,0.0158119600000645
+144,4706,layered,uniform,Greedy+local,6,4,0.0023334840000188
+144,4706,layered,uniform,LP + rounding,6,4,2.113079778999918
+144,4706,layered,uniform,Raw MILP,6,4,2.2210905849999563
+144,4706,layered,hotspot,Dijkstra,67,0,0.0960711479999645
+144,4706,layered,hotspot,ECMP,10,0,0.0309408190000795
+144,4706,layered,hotspot,Greedy+local,6,4,0.0023799880000296
+144,4706,layered,hotspot,LP + rounding,6,4,2.177677525000263
+144,4706,layered,hotspot,Raw MILP,6,4,2.300830926000117
+144,4707,grid,uniform,Dijkstra,18,0,0.0137735429998429
+144,4707,grid,uniform,ECMP,18,0,0.0179119960000662
+144,4707,grid,uniform,Greedy+local,9,7,0.0015331189999869
+144,4707,grid,uniform,LP + rounding,8,8,0.7070953190000182
+144,4707,grid,uniform,Raw MILP,9,8,2.096349616999987
+144,4707,grid,hotspot,Dijkstra,22,0,0.026794670000072
+144,4707,grid,hotspot,ECMP,22,0,0.0308877760000996
+144,4707,grid,hotspot,Greedy+local,11,8,0.0027191350000066
+144,4707,grid,hotspot,LP + rounding,10,9,1.0950507349998588
+144,4707,grid,hotspot,Raw MILP,11,9,2.18790808499989
+144,4707,geometric,uniform,Dijkstra,33,0,0.0321627499999976
+144,4707,geometric,uniform,ECMP,33,0,0.0137491289999616
+144,4707,geometric,uniform,Greedy+local,33,4,0.0012552719999803
+144,4707,geometric,uniform,LP + rounding,31,31,0.124355142000013
+144,4707,geometric,uniform,Raw MILP,31,31,0.0961261520001244
+144,4707,geometric,hotspot,Dijkstra,37,0,0.0384984490001443
+144,4707,geometric,hotspot,ECMP,39,0,0.0139232559999982
+144,4707,geometric,hotspot,Greedy+local,32,5,0.0016123210000387
+144,4707,geometric,hotspot,LP + rounding,32,32,0.1409548700003142
+144,4707,geometric,hotspot,Raw MILP,32,32,0.1358486180001819
+144,4707,sparse,uniform,Dijkstra,17,0,0.0198003230000267
+144,4707,sparse,uniform,ECMP,15,0,0.0098010950000571
+144,4707,sparse,uniform,Greedy+local,11,3,0.0007623700000749
+144,4707,sparse,uniform,LP + rounding,11,11,0.0725265890000628
+144,4707,sparse,uniform,Raw MILP,11,11,0.0197576390000904
+144,4707,sparse,hotspot,Dijkstra,19,0,0.0234176630001456
+144,4707,sparse,hotspot,ECMP,19,0,0.0092283869998937
+144,4707,sparse,hotspot,Greedy+local,17,4,0.0011781810001139
+144,4707,sparse,hotspot,LP + rounding,17,17,0.0832732890000897
+144,4707,sparse,hotspot,Raw MILP,17,17,0.0137733700000808
+144,4707,layered,uniform,Dijkstra,62,0,0.0640963790001478
+144,4707,layered,uniform,ECMP,10,0,0.0163410899999689
+144,4707,layered,uniform,Greedy+local,6,4,0.0018416870000237
+144,4707,layered,uniform,LP + rounding,6,4,2.1153095210001998
+144,4707,layered,uniform,Raw MILP,6,4,2.2045845130001
+144,4707,layered,hotspot,Dijkstra,63,0,0.0649339120000149
+144,4707,layered,hotspot,ECMP,12,0,0.0205634789999749
+144,4707,layered,hotspot,Greedy+local,6,4,0.0018607629999678
+144,4707,layered,hotspot,LP + rounding,6,4,2.1104632189999397
+144,4707,layered,hotspot,Raw MILP,6,4,2.277312610999843
+144,4708,grid,uniform,Dijkstra,16,0,0.0143355759998939
+144,4708,grid,uniform,ECMP,17,0,0.0176060880000932
+144,4708,grid,uniform,Greedy+local,9,7,0.001715944000125
+144,4708,grid,uniform,LP + rounding,8,8,0.6693300300000828
+144,4708,grid,uniform,Raw MILP,9,8,2.0381385500002125
+144,4708,grid,hotspot,Dijkstra,18,0,0.0147717620000094
+144,4708,grid,hotspot,ECMP,18,0,0.0188820470000337
+144,4708,grid,hotspot,Greedy+local,9,7,0.0016944730000432
+144,4708,grid,hotspot,LP + rounding,8,8,0.8279014420002113
+144,4708,grid,hotspot,Raw MILP,9,8,2.043593266000016
+144,4708,geometric,uniform,Dijkstra,47,0,0.0294512810000924
+144,4708,geometric,uniform,ECMP,40,0,0.018179782000061
+144,4708,geometric,uniform,Greedy+local,27,5,0.0012689109998973
+144,4708,geometric,uniform,LP + rounding,27,27,0.1317555309999534
+144,4708,geometric,uniform,Raw MILP,27,27,0.0760493199998109
+144,4708,geometric,hotspot,Dijkstra,48,0,0.0281842959998357
+144,4708,geometric,hotspot,ECMP,40,0,0.0141499180001574
+144,4708,geometric,hotspot,Greedy+local,30,5,0.001414380000142
+144,4708,geometric,hotspot,LP + rounding,30,30,0.1254493030000958
+144,4708,geometric,hotspot,Raw MILP,30,30,0.0721258670000679
+144,4708,sparse,uniform,Dijkstra,23,0,0.0183574469999712
+144,4708,sparse,uniform,ECMP,21,0,0.009584727000174
+144,4708,sparse,uniform,Greedy+local,12,3,0.0009642410000196
+144,4708,sparse,uniform,LP + rounding,11,11,0.073932317000299
+144,4708,sparse,uniform,Raw MILP,11,11,0.0165139790001376
+144,4708,sparse,hotspot,Dijkstra,16,0,0.0205726940000658
+144,4708,sparse,hotspot,ECMP,18,0,0.0099267529999451
+144,4708,sparse,hotspot,Greedy+local,13,3,0.0007385210001302
+144,4708,sparse,hotspot,LP + rounding,12,12,0.0699139910002486
+144,4708,sparse,hotspot,Raw MILP,12,12,0.0132502760004626
+144,4708,layered,uniform,Dijkstra,56,0,0.0591785629999321
+144,4708,layered,uniform,ECMP,10,0,0.0151641539998763
+144,4708,layered,uniform,Greedy+local,5,4,0.0014393370001926
+144,4708,layered,uniform,LP + rounding,5,4,2.106908701000293
+144,4708,layered,uniform,Raw MILP,5,4,2.194850907000045
+144,4708,layered,hotspot,Dijkstra,65,0,0.0712653210000553
+144,4708,layered,hotspot,ECMP,9,0,0.0168242710001322
+144,4708,layered,hotspot,Greedy+local,6,4,0.0021906309998485
+144,4708,layered,hotspot,LP + rounding,6,4,2.1213106519996927
+144,4708,layered,hotspot,Raw MILP,6,4,2.212039208999613
+144,4709,grid,uniform,Dijkstra,17,0,0.0160016909999285
+144,4709,grid,uniform,ECMP,17,0,0.0259846419999121
+144,4709,grid,uniform,Greedy+local,9,7,0.0015852510000513
+144,4709,grid,uniform,LP + rounding,8,8,0.8749663169999167
+144,4709,grid,uniform,Raw MILP,9,8,2.062989007999932
+144,4709,grid,hotspot,Dijkstra,25,0,0.0173869420000301
+144,4709,grid,hotspot,ECMP,21,0,0.0209058290001848
+144,4709,grid,hotspot,Greedy+local,10,7,0.0021113760001298
+144,4709,grid,hotspot,LP + rounding,9,9,0.4287072690001423
+144,4709,grid,hotspot,Raw MILP,9,9,0.7869721770002798
+144,4709,geometric,uniform,Dijkstra,46,0,0.0398825810000289
+144,4709,geometric,uniform,ECMP,41,0,0.0180159609999464
+144,4709,geometric,uniform,Greedy+local,30,5,0.0025327559999368
+144,4709,geometric,uniform,LP + rounding,30,30,0.1295970839998972
+144,4709,geometric,uniform,Raw MILP,30,30,0.0667942039997342
+144,4709,geometric,hotspot,Dijkstra,34,0,0.0256969290001052
+144,4709,geometric,hotspot,ECMP,32,0,0.0135888639999848
+144,4709,geometric,hotspot,Greedy+local,21,4,0.0023173750000751
+144,4709,geometric,hotspot,LP + rounding,21,21,0.1315577109999139
+144,4709,geometric,hotspot,Raw MILP,21,21,0.0797138509999513
+144,4709,sparse,uniform,Dijkstra,17,0,0.0182433179998042
+144,4709,sparse,uniform,ECMP,18,0,0.0090796160000081
+144,4709,sparse,uniform,Greedy+local,14,3,0.0008982930000911
+144,4709,sparse,uniform,LP + rounding,14,14,0.0608983889999308
+144,4709,sparse,uniform,Raw MILP,14,14,0.0120419639999909
+144,4709,sparse,hotspot,Dijkstra,19,0,0.0212306989999433
+144,4709,sparse,hotspot,ECMP,16,0,0.0090663690000383
+144,4709,sparse,hotspot,Greedy+local,12,3,0.0009091659999285
+144,4709,sparse,hotspot,LP + rounding,12,12,0.0650760050000371
+144,4709,sparse,hotspot,Raw MILP,12,12,0.0132482710000658
+144,4709,layered,uniform,Dijkstra,59,0,0.0517228060000434
+144,4709,layered,uniform,ECMP,8,0,0.0138459469999361
+144,4709,layered,uniform,Greedy+local,5,3,0.0013920190001499
+144,4709,layered,uniform,LP + rounding,5,3,2.1119180790001337
+144,4709,layered,uniform,Raw MILP,5,3,2.168692279000197
+144,4709,layered,hotspot,Dijkstra,54,0,0.0472153169998819
+144,4709,layered,hotspot,ECMP,9,0,0.0123362970000471
+144,4709,layered,hotspot,Greedy+local,5,3,0.0012874269998519
+144,4709,layered,hotspot,LP + rounding,5,3,2.077514810999901
+144,4709,layered,hotspot,Raw MILP,5,3,2.142485438999984
+64,4710,grid,uniform,Dijkstra,11,0,0.0030157740002323
+64,4710,grid,uniform,ECMP,11,0,0.0048126709998541
+64,4710,grid,uniform,Greedy+local,6,5,0.0003637999998318
+64,4710,grid,uniform,LP + rounding,6,6,0.0721560350002619
+64,4710,grid,uniform,Raw MILP,6,6,0.0952571289999468
+64,4710,grid,hotspot,Dijkstra,14,0,0.0032643739996274
+64,4710,grid,hotspot,ECMP,17,0,0.0047372429999086
+64,4710,grid,hotspot,Greedy+local,7,5,0.0003360250002515
+64,4710,grid,hotspot,LP + rounding,6,6,0.0530403190005017
+64,4710,grid,hotspot,Raw MILP,6,6,0.1367209980007828
+64,4710,geometric,uniform,Dijkstra,10,0,0.0069519349999609
+64,4710,geometric,uniform,ECMP,9,0,0.0036878470000374
+64,4710,geometric,uniform,Greedy+local,7,2,0.0003745030007848
+64,4710,geometric,uniform,LP + rounding,7,7,0.0288150510004925
+64,4710,geometric,uniform,Raw MILP,7,7,0.0238047270004244
+64,4710,geometric,hotspot,Dijkstra,12,0,0.00616976099991
+64,4710,geometric,hotspot,ECMP,7,0,0.0030401530002563
+64,4710,geometric,hotspot,Greedy+local,6,2,0.0002620179993755
+64,4710,geometric,hotspot,LP + rounding,6,6,0.0244336669993572
+64,4710,geometric,hotspot,Raw MILP,6,6,0.0153561299985085
+64,4710,sparse,uniform,Dijkstra,18,0,0.003967571999965
+64,4710,sparse,uniform,ECMP,17,0,0.0031956470002114
+64,4710,sparse,uniform,Greedy+local,13,3,0.0002491920004104
+64,4710,sparse,uniform,LP + rounding,13,13,0.0235995029997866
+64,4710,sparse,uniform,Raw MILP,13,13,0.0049566670004423
+64,4710,sparse,hotspot,Dijkstra,13,0,0.0046580460002587
+64,4710,sparse,hotspot,ECMP,11,0,0.0045391230005407
+64,4710,sparse,hotspot,Greedy+local,9,3,0.0002936950004368
+64,4710,sparse,hotspot,LP + rounding,9,9,0.0331620280003335
+64,4710,sparse,hotspot,Raw MILP,9,9,0.0101561520004906
+64,4710,layered,uniform,Dijkstra,32,0,0.0111436130000583
+64,4710,layered,uniform,ECMP,7,0,0.0054528969994862
+64,4710,layered,uniform,Greedy+local,4,3,0.0003286709998064
+64,4710,layered,uniform,LP + rounding,4,4,0.2102913360004095
+64,4710,layered,uniform,Raw MILP,4,4,0.3363382509996881
+64,4710,layered,hotspot,Dijkstra,24,0,0.0083709579994319
+64,4710,layered,hotspot,ECMP,8,0,0.0034467619998395
+64,4710,layered,hotspot,Greedy+local,3,2,0.0003871730004902
+64,4710,layered,hotspot,LP + rounding,3,3,0.1499165010000069
+64,4710,layered,hotspot,Raw MILP,3,3,0.5928889070000878
+64,4711,grid,uniform,Dijkstra,11,0,0.0026035330001832
+64,4711,grid,uniform,ECMP,12,0,0.005109841000376
+64,4711,grid,uniform,Greedy+local,6,4,0.0005357230002118
+64,4711,grid,uniform,LP + rounding,5,5,0.0536925649994373
+64,4711,grid,uniform,Raw MILP,5,5,0.1470981699994809
+64,4711,grid,hotspot,Dijkstra,13,0,0.0029815500001859
+64,4711,grid,hotspot,ECMP,14,0,0.0052048900006411
+64,4711,grid,hotspot,Greedy+local,7,5,0.0005856380003024
+64,4711,grid,hotspot,LP + rounding,7,7,0.0655114110004433
+64,4711,grid,hotspot,Raw MILP,7,7,0.0421276530005343
+64,4711,geometric,uniform,Dijkstra,10,0,0.0063995280006565
+64,4711,geometric,uniform,ECMP,8,0,0.0041785909997997
+64,4711,geometric,uniform,Greedy+local,6,3,0.0002937400004157
+64,4711,geometric,uniform,LP + rounding,5,5,0.0300614590005352
+64,4711,geometric,uniform,Raw MILP,5,5,0.0216391359999761
+64,4711,geometric,hotspot,Dijkstra,14,0,0.0059771350006485
+64,4711,geometric,hotspot,ECMP,10,0,0.0040491319996363
+64,4711,geometric,hotspot,Greedy+local,7,3,0.0003495929995551
+64,4711,geometric,hotspot,LP + rounding,6,6,0.0306692480007768
+64,4711,geometric,hotspot,Raw MILP,6,6,0.0198359919995709
+64,4711,sparse,uniform,Dijkstra,10,0,0.0032756040000094
+64,4711,sparse,uniform,ECMP,10,0,0.0030580160000681
+64,4711,sparse,uniform,Greedy+local,7,3,0.0003134629996566
+64,4711,sparse,uniform,LP + rounding,7,7,0.0252544180002587
+64,4711,sparse,uniform,Raw MILP,7,7,0.0067894320009145
+64,4711,sparse,hotspot,Dijkstra,9,0,0.0040779770006338
+64,4711,sparse,hotspot,ECMP,10,0,0.0033320780003123
+64,4711,sparse,hotspot,Greedy+local,9,3,0.0002789150003081
+64,4711,sparse,hotspot,LP + rounding,9,9,0.0228579419999732
+64,4711,sparse,hotspot,Raw MILP,9,9,0.0058279170007153
+64,4711,layered,uniform,Dijkstra,24,0,0.0065851119998114
+64,4711,layered,uniform,ECMP,5,0,0.003250544000366
+64,4711,layered,uniform,Greedy+local,3,2,0.0003757920003408
+64,4711,layered,uniform,LP + rounding,3,3,0.1410981180006274
+64,4711,layered,uniform,Raw MILP,3,3,0.3660721930009458
+64,4711,layered,hotspot,Dijkstra,28,0,0.0063945929996407
+64,4711,layered,hotspot,ECMP,7,0,0.0042957960004059
+64,4711,layered,hotspot,Greedy+local,4,2,0.0002993630005221
+64,4711,layered,hotspot,LP + rounding,4,4,0.1632586090008772
+64,4711,layered,hotspot,Raw MILP,4,4,0.3441865720014903
+64,4712,grid,uniform,Dijkstra,9,0,0.0030346530002134
+64,4712,grid,uniform,ECMP,14,0,0.0045887480000601
+64,4712,grid,uniform,Greedy+local,6,5,0.0004019340003651
+64,4712,grid,uniform,LP + rounding,6,5,0.0595916519996535
+64,4712,grid,uniform,Raw MILP,5,5,0.3818617040005847
+64,4712,grid,hotspot,Dijkstra,19,0,0.0038151369999468
+64,4712,grid,hotspot,ECMP,16,0,0.0054857450004419
+64,4712,grid,hotspot,Greedy+local,8,5,0.0003712520001499
+64,4712,grid,hotspot,LP + rounding,7,7,0.0686228869999467
+64,4712,grid,hotspot,Raw MILP,7,7,0.239289760000247
+64,4712,geometric,uniform,Dijkstra,20,0,0.0052138580003884
+64,4712,geometric,uniform,ECMP,17,0,0.0044758450003428
+64,4712,geometric,uniform,Greedy+local,13,3,0.0004546860000118
+64,4712,geometric,uniform,LP + rounding,12,12,0.0331781969998701
+64,4712,geometric,uniform,Raw MILP,12,12,0.0194154539994997
+64,4712,geometric,hotspot,Dijkstra,23,0,0.0062444120003419
+64,4712,geometric,hotspot,ECMP,17,0,0.0038985290002528
+64,4712,geometric,hotspot,Greedy+local,15,3,0.0003400599998713
+64,4712,geometric,hotspot,LP + rounding,14,14,0.0324153629999273
+64,4712,geometric,hotspot,Raw MILP,14,14,0.0129113459997824
+64,4712,sparse,uniform,Dijkstra,8,0,0.005689414999324
+64,4712,sparse,uniform,ECMP,9,0,0.0029298230001586
+64,4712,sparse,uniform,Greedy+local,6,3,0.0003514429999995
+64,4712,sparse,uniform,LP + rounding,6,6,0.025335391000226
+64,4712,sparse,uniform,Raw MILP,6,6,0.0057251860007454
+64,4712,sparse,hotspot,Dijkstra,10,0,0.0037174380004216
+64,4712,sparse,hotspot,ECMP,10,0,0.00329939599942
+64,4712,sparse,hotspot,Greedy+local,6,3,0.00028152699997
+64,4712,sparse,hotspot,LP + rounding,6,6,0.0267679740009043
+64,4712,sparse,hotspot,Raw MILP,6,6,0.0057873260002452
+64,4712,layered,uniform,Dijkstra,30,0,0.0071408169997084
+64,4712,layered,uniform,ECMP,7,0,0.0037093840001034
+64,4712,layered,uniform,Greedy+local,4,2,0.0003082739995079
+64,4712,layered,uniform,LP + rounding,4,4,0.1619255499990686
+64,4712,layered,uniform,Raw MILP,4,4,0.2782578679989456
+64,4712,layered,hotspot,Dijkstra,29,0,0.0075375559999883
+64,4712,layered,hotspot,ECMP,6,0,0.0037902969997958
+64,4712,layered,hotspot,Greedy+local,4,2,0.0003870150003422
+64,4712,layered,hotspot,LP + rounding,4,4,0.2161902309999277
+64,4712,layered,hotspot,Raw MILP,4,4,0.2419829410000602
+64,4713,grid,uniform,Dijkstra,12,0,0.0028844919997936
+64,4713,grid,uniform,ECMP,14,0,0.0042736219993457
+64,4713,grid,uniform,Greedy+local,6,5,0.0003710900000442
+64,4713,grid,uniform,LP + rounding,6,6,0.0616092149994074
+64,4713,grid,uniform,Raw MILP,6,6,0.046601594999629
+64,4713,grid,hotspot,Dijkstra,16,0,0.0041247300005125
+64,4713,grid,hotspot,ECMP,14,0,0.0053848289999223
+64,4713,grid,hotspot,Greedy+local,7,5,0.0004280160001144
+64,4713,grid,hotspot,LP + rounding,7,7,0.0989790080002421
+64,4713,grid,hotspot,Raw MILP,7,7,0.1644447520002359
+64,4713,geometric,uniform,Dijkstra,12,0,0.0056969520001075
+64,4713,geometric,uniform,ECMP,12,0,0.0037377959997684
+64,4713,geometric,uniform,Greedy+local,12,2,0.0003348929994899
+64,4713,geometric,uniform,LP + rounding,12,12,0.0252646259996254
+64,4713,geometric,uniform,Raw MILP,12,12,0.016851838000548
+64,4713,geometric,hotspot,Dijkstra,10,0,0.0058313680001447
+64,4713,geometric,hotspot,ECMP,12,0,0.0036756159997821
+64,4713,geometric,hotspot,Greedy+local,9,3,0.0008278519999294
+64,4713,geometric,hotspot,LP + rounding,9,9,0.0309321349996025
+64,4713,geometric,hotspot,Raw MILP,9,9,0.026493006000237
+64,4713,sparse,uniform,Dijkstra,18,0,0.0032682840001143
+64,4713,sparse,uniform,ECMP,18,0,0.0042135399999096
+64,4713,sparse,uniform,Greedy+local,13,3,0.0003758439997909
+64,4713,sparse,uniform,LP + rounding,13,13,0.0215075850001085
+64,4713,sparse,uniform,Raw MILP,13,13,0.0052541489994837
+64,4713,sparse,hotspot,Dijkstra,18,0,0.0038079139994806
+64,4713,sparse,hotspot,ECMP,13,0,0.0041827909999483
+64,4713,sparse,hotspot,Greedy+local,11,3,0.0003309710000394
+64,4713,sparse,hotspot,LP + rounding,11,11,0.0236683439998159
+64,4713,sparse,hotspot,Raw MILP,11,11,0.006258357999286
+64,4713,layered,uniform,Dijkstra,22,0,0.0073904779992517
+64,4713,layered,uniform,ECMP,6,0,0.0034366480003882
+64,4713,layered,uniform,Greedy+local,3,2,0.0003518539997457
+64,4713,layered,uniform,LP + rounding,3,3,0.1656540599988147
+64,4713,layered,uniform,Raw MILP,3,3,0.1972404559992355
+64,4713,layered,hotspot,Dijkstra,27,0,0.0064526300002398
+64,4713,layered,hotspot,ECMP,5,0,0.0029602300000988
+64,4713,layered,hotspot,Greedy+local,4,2,0.0003524970006765
+64,4713,layered,hotspot,LP + rounding,4,4,0.0853974170004221
+64,4713,layered,hotspot,Raw MILP,4,4,0.1400676830007796
+64,4714,grid,uniform,Dijkstra,10,0,0.0031073459995241
+64,4714,grid,uniform,ECMP,13,0,0.0048687569997127
+64,4714,grid,uniform,Greedy+local,6,5,0.000446259000455
+64,4714,grid,uniform,LP + rounding,6,6,0.0797324770010163
+64,4714,grid,uniform,Raw MILP,6,6,0.0483317600010195
+64,4714,grid,hotspot,Dijkstra,13,0,0.0036131800006842
+64,4714,grid,hotspot,ECMP,15,0,0.0044478330000856
+64,4714,grid,hotspot,Greedy+local,8,4,0.0004703479999079
+64,4714,grid,hotspot,LP + rounding,6,6,0.0480416689997582
+64,4714,grid,hotspot,Raw MILP,6,6,0.0248107340003116
+64,4714,geometric,uniform,Dijkstra,18,0,0.0037691719999202
+64,4714,geometric,uniform,ECMP,16,0,0.0036988530000598
+64,4714,geometric,uniform,Greedy+local,16,3,0.0002760759998636
+64,4714,geometric,uniform,LP + rounding,16,16,0.0350410780001766
+64,4714,geometric,uniform,Raw MILP,16,16,0.0118464829993172
+64,4714,geometric,hotspot,Dijkstra,34,0,0.0059890140000788
+64,4714,geometric,hotspot,ECMP,31,0,0.0041255429996454
+64,4714,geometric,hotspot,Greedy+local,22,3,0.0002752159998635
+64,4714,geometric,hotspot,LP + rounding,22,22,0.0316593079996891
+64,4714,geometric,hotspot,Raw MILP,22,22,0.0135608569999021
+64,4714,sparse,uniform,Dijkstra,18,0,0.0034472099996492
+64,4714,sparse,uniform,ECMP,15,0,0.0032112079998114
+64,4714,sparse,uniform,Greedy+local,9,3,0.0002801529999487
+64,4714,sparse,uniform,LP + rounding,8,8,0.0244978720002109
+64,4714,sparse,uniform,Raw MILP,8,8,0.0063048800002434
+64,4714,sparse,hotspot,Dijkstra,11,0,0.0035105209999528
+64,4714,sparse,hotspot,ECMP,11,0,0.0028982789999645
+64,4714,sparse,hotspot,Greedy+local,8,3,0.0003059740001845
+64,4714,sparse,hotspot,LP + rounding,8,8,0.02336695699978
+64,4714,sparse,hotspot,Raw MILP,8,8,0.0055164089999379
+64,4714,layered,uniform,Dijkstra,26,0,0.0079765440004848
+64,4714,layered,uniform,ECMP,6,0,0.0038945229998716
+64,4714,layered,uniform,Greedy+local,4,2,0.0003146939998259
+64,4714,layered,uniform,LP + rounding,4,4,0.1943009339993295
+64,4714,layered,uniform,Raw MILP,4,4,0.3673945050004477
+64,4714,layered,hotspot,Dijkstra,23,0,0.0068791139992754
+64,4714,layered,hotspot,ECMP,6,0,0.0045871279999119
+64,4714,layered,hotspot,Greedy+local,3,2,0.0003446529999564
+64,4714,layered,hotspot,LP + rounding,3,3,0.1851329119990623
+64,4714,layered,hotspot,Raw MILP,3,3,0.4556072979994496
+64,4715,grid,uniform,Dijkstra,12,0,0.0032974529995044
+64,4715,grid,uniform,ECMP,17,0,0.0050529999998616
+64,4715,grid,uniform,Greedy+local,8,5,0.0004386779992273
+64,4715,grid,uniform,LP + rounding,7,6,0.0701158259989824
+64,4715,grid,uniform,Raw MILP,6,6,0.1773400989986839
+64,4715,grid,hotspot,Dijkstra,12,0,0.0025598430001991
+64,4715,grid,hotspot,ECMP,16,0,0.0051295930006745
+64,4715,grid,hotspot,Greedy+local,7,4,0.0004542340002444
+64,4715,grid,hotspot,LP + rounding,6,6,0.0509239339999112
+64,4715,grid,hotspot,Raw MILP,6,6,0.0384257149999029
+64,4715,geometric,uniform,Dijkstra,12,0,0.0052932210001017
+64,4715,geometric,uniform,ECMP,13,0,0.0044266810000408
+64,4715,geometric,uniform,Greedy+local,12,3,0.0004113479999432
+64,4715,geometric,uniform,LP + rounding,12,12,0.0308437419998881
+64,4715,geometric,uniform,Raw MILP,12,12,0.0162520390003919
+64,4715,geometric,hotspot,Dijkstra,18,0,0.0054911480001464
+64,4715,geometric,hotspot,ECMP,18,0,0.0042313990006732
+64,4715,geometric,hotspot,Greedy+local,17,3,0.0003677380000226
+64,4715,geometric,hotspot,LP + rounding,17,17,0.0327837280010498
+64,4715,geometric,hotspot,Raw MILP,17,17,0.0153001320004477
+64,4715,sparse,uniform,Dijkstra,17,0,0.0040078880001601
+64,4715,sparse,uniform,ECMP,9,0,0.0030980270003055
+64,4715,sparse,uniform,Greedy+local,9,2,0.0002885250005419
+64,4715,sparse,uniform,LP + rounding,8,8,0.0223236530000576
+64,4715,sparse,uniform,Raw MILP,8,8,0.0058585759998095
+64,4715,sparse,hotspot,Dijkstra,9,0,0.0038287380002657
+64,4715,sparse,hotspot,ECMP,9,0,0.0031493839996983
+64,4715,sparse,hotspot,Greedy+local,9,2,0.0003974109995397
+64,4715,sparse,hotspot,LP + rounding,9,9,0.0285434959996564
+64,4715,sparse,hotspot,Raw MILP,9,9,0.0049444149999544
+64,4715,layered,uniform,Dijkstra,32,0,0.0074643449997893
+64,4715,layered,uniform,ECMP,6,0,0.004291786000067
+64,4715,layered,uniform,Greedy+local,4,2,0.000318831000186
+64,4715,layered,uniform,LP + rounding,4,4,0.1442852410009436
+64,4715,layered,uniform,Raw MILP,4,4,0.2300906130003568
+64,4715,layered,hotspot,Dijkstra,30,0,0.008107321999887
+64,4715,layered,hotspot,ECMP,8,0,0.0041034689993466
+64,4715,layered,hotspot,Greedy+local,4,3,0.0003090899999733
+64,4715,layered,hotspot,LP + rounding,4,4,0.2185852309994516
+64,4715,layered,hotspot,Raw MILP,4,4,0.3684164480000618
+64,4716,grid,uniform,Dijkstra,11,0,0.0027898210000785
+64,4716,grid,uniform,ECMP,11,0,0.0048954989997582
+64,4716,grid,uniform,Greedy+local,6,5,0.0006122270006017
+64,4716,grid,uniform,LP + rounding,6,5,0.063965500001359
+64,4716,grid,uniform,Raw MILP,5,5,0.9612923130016496
+64,4716,grid,hotspot,Dijkstra,18,0,0.0027921760001845
+64,4716,grid,hotspot,ECMP,12,0,0.0047455860003537
+64,4716,grid,hotspot,Greedy+local,7,4,0.0003797140007009
+64,4716,grid,hotspot,LP + rounding,6,6,0.0495030810006937
+64,4716,grid,hotspot,Raw MILP,6,6,0.0249776550008391
+64,4716,geometric,uniform,Dijkstra,17,0,0.0052213030003258
+64,4716,geometric,uniform,ECMP,17,0,0.0038767739997638
+64,4716,geometric,uniform,Greedy+local,14,3,0.0003592100001696
+64,4716,geometric,uniform,LP + rounding,14,14,0.0330576289998134
+64,4716,geometric,uniform,Raw MILP,14,14,0.0152640679989417
+64,4716,geometric,hotspot,Dijkstra,18,0,0.0058016470002257
+64,4716,geometric,hotspot,ECMP,15,0,0.0040155010001399
+64,4716,geometric,hotspot,Greedy+local,9,3,0.0004154810003456
+64,4716,geometric,hotspot,LP + rounding,8,8,0.0365502560007371
+64,4716,geometric,hotspot,Raw MILP,8,8,0.0282074599999759
+64,4716,sparse,uniform,Dijkstra,19,0,0.008436563000032
+64,4716,sparse,uniform,ECMP,18,0,0.0039173750001282
+64,4716,sparse,uniform,Greedy+local,15,3,0.0002430399999866
+64,4716,sparse,uniform,LP + rounding,15,15,0.023107780999453
+64,4716,sparse,uniform,Raw MILP,15,15,0.0058132459989792
+64,4716,sparse,hotspot,Dijkstra,20,0,0.0038964659997873
+64,4716,sparse,hotspot,ECMP,18,0,0.0031933459995343
+64,4716,sparse,hotspot,Greedy+local,12,3,0.0002766400002656
+64,4716,sparse,hotspot,LP + rounding,12,12,0.0231878589993357
+64,4716,sparse,hotspot,Raw MILP,12,12,0.0051971059992865
+64,4716,layered,uniform,Dijkstra,25,0,0.0064488060006624
+64,4716,layered,uniform,ECMP,7,0,0.0034249600003022
+64,4716,layered,uniform,Greedy+local,3,2,0.0003491149991532
+64,4716,layered,uniform,LP + rounding,3,3,0.1423798009991514
+64,4716,layered,uniform,Raw MILP,3,3,1.000313670999276
+64,4716,layered,hotspot,Dijkstra,28,0,0.0076789220001955
+64,4716,layered,hotspot,ECMP,7,0,0.003921889000594
+64,4716,layered,hotspot,Greedy+local,4,3,0.0002822810001816
+64,4716,layered,hotspot,LP + rounding,4,4,0.1991477239998857
+64,4716,layered,hotspot,Raw MILP,4,4,0.2429216370001086
+64,4717,grid,uniform,Dijkstra,13,0,0.0030299279997052
+64,4717,grid,uniform,ECMP,12,0,0.0056356949999099
+64,4717,grid,uniform,Greedy+local,6,5,0.0003328780003357
+64,4717,grid,uniform,LP + rounding,6,5,0.0718044620007276
+64,4717,grid,uniform,Raw MILP,5,5,0.5974166960004368
+64,4717,grid,hotspot,Dijkstra,11,0,0.0032251789998554
+64,4717,grid,hotspot,ECMP,16,0,0.0062904679998609
+64,4717,grid,hotspot,Greedy+local,7,5,0.0006795689996579
+64,4717,grid,hotspot,LP + rounding,6,6,0.0655039469993425
+64,4717,grid,hotspot,Raw MILP,6,6,0.1683882179995635
+64,4717,geometric,uniform,Dijkstra,12,0,0.0055399540005964
+64,4717,geometric,uniform,ECMP,12,0,0.0037292840006557
+64,4717,geometric,uniform,Greedy+local,10,3,0.0003920760000255
+64,4717,geometric,uniform,LP + rounding,10,10,0.0303068809998876
+64,4717,geometric,uniform,Raw MILP,10,10,0.0155933240002923
+64,4717,geometric,hotspot,Dijkstra,14,0,0.0057090310001512
+64,4717,geometric,hotspot,ECMP,13,0,0.0045697240002482
+64,4717,geometric,hotspot,Greedy+local,11,3,0.0005151410005055
+64,4717,geometric,hotspot,LP + rounding,11,11,0.034320000999287
+64,4717,geometric,hotspot,Raw MILP,11,11,0.0180724120000377
+64,4717,sparse,uniform,Dijkstra,19,0,0.003994663999947
+64,4717,sparse,uniform,ECMP,13,0,0.00363909600037
+64,4717,sparse,uniform,Greedy+local,10,3,0.0002483219996065
+64,4717,sparse,uniform,LP + rounding,10,10,0.0263398959996266
+64,4717,sparse,uniform,Raw MILP,10,10,0.005671369999618
+64,4717,sparse,hotspot,Dijkstra,15,0,0.0031696330006525
+64,4717,sparse,hotspot,ECMP,17,0,0.0041576589992473
+64,4717,sparse,hotspot,Greedy+local,12,3,0.0002399810000497
+64,4717,sparse,hotspot,LP + rounding,12,12,0.0240684370010058
+64,4717,sparse,hotspot,Raw MILP,12,12,0.0051050420006504
+64,4717,layered,uniform,Dijkstra,30,0,0.0082007159999193
+64,4717,layered,uniform,ECMP,7,0,0.0041430410001339
+64,4717,layered,uniform,Greedy+local,4,3,0.0004477590000533
+64,4717,layered,uniform,LP + rounding,4,4,0.2379387809996842
+64,4717,layered,uniform,Raw MILP,4,4,0.5364819449996503
+64,4717,layered,hotspot,Dijkstra,30,0,0.0078334509998967
+64,4717,layered,hotspot,ECMP,7,0,0.0050334610004938
+64,4717,layered,hotspot,Greedy+local,4,3,0.0004468759998417
+64,4717,layered,hotspot,LP + rounding,4,4,0.2380905670006541
+64,4717,layered,hotspot,Raw MILP,4,4,0.3308958260004147
+64,4718,grid,uniform,Dijkstra,11,0,0.0029843009997421
+64,4718,grid,uniform,ECMP,12,0,0.0052489809995677
+64,4718,grid,uniform,Greedy+local,6,5,0.0003297069997643
+64,4718,grid,uniform,LP + rounding,5,5,0.0698221569991801
+64,4718,grid,uniform,Raw MILP,5,5,0.4787230539996017
+64,4718,grid,hotspot,Dijkstra,12,0,0.0030179759996826
+64,4718,grid,hotspot,ECMP,11,0,0.0062478979998559
+64,4718,grid,hotspot,Greedy+local,7,5,0.0003649420004876
+64,4718,grid,hotspot,LP + rounding,6,6,0.0656485570007134
+64,4718,grid,hotspot,Raw MILP,6,6,0.1564469060012925
+64,4718,geometric,uniform,Dijkstra,14,0,0.0057413009999436
+64,4718,geometric,uniform,ECMP,13,0,0.0037290000000211
+64,4718,geometric,uniform,Greedy+local,11,3,0.0002713760004553
+64,4718,geometric,uniform,LP + rounding,10,10,0.0300843160002841
+64,4718,geometric,uniform,Raw MILP,10,10,0.0133377800002563
+64,4718,geometric,hotspot,Dijkstra,20,0,0.0061504600007538
+64,4718,geometric,hotspot,ECMP,22,0,0.0047999279995565
+64,4718,geometric,hotspot,Greedy+local,11,4,0.0004129720000491
+64,4718,geometric,hotspot,LP + rounding,11,11,0.0362883739999233
+64,4718,geometric,hotspot,Raw MILP,11,11,0.0166582719994039
+64,4718,sparse,uniform,Dijkstra,12,0,0.0032873999998628
+64,4718,sparse,uniform,ECMP,9,0,0.0027648570003293
+64,4718,sparse,uniform,Greedy+local,7,3,0.0002343919995837
+64,4718,sparse,uniform,LP + rounding,7,7,0.0226317750002635
+64,4718,sparse,uniform,Raw MILP,7,7,0.0056638309997651
+64,4718,sparse,hotspot,Dijkstra,9,0,0.003087155000685
+64,4718,sparse,hotspot,ECMP,11,0,0.0029471779998857
+64,4718,sparse,hotspot,Greedy+local,8,2,0.0002734929994403
+64,4718,sparse,hotspot,LP + rounding,8,8,0.0212251869988904
+64,4718,sparse,hotspot,Raw MILP,8,8,0.0049876219991347
+64,4718,layered,uniform,Dijkstra,24,0,0.0069559780004055
+64,4718,layered,uniform,ECMP,6,0,0.0034111660006601
+64,4718,layered,uniform,Greedy+local,3,2,0.000306616000671
+64,4718,layered,uniform,LP + rounding,3,3,0.1444788040007552
+64,4718,layered,uniform,Raw MILP,3,3,0.2678793990016856
+64,4718,layered,hotspot,Dijkstra,33,0,0.0078519669996239
+64,4718,layered,hotspot,ECMP,10,0,0.0037314920000426
+64,4718,layered,hotspot,Greedy+local,4,3,0.0003734490001079
+64,4718,layered,hotspot,LP + rounding,4,4,0.2225761489999058
+64,4718,layered,hotspot,Raw MILP,4,4,0.4570108959997014
+64,4719,grid,uniform,Dijkstra,10,0,0.0034861340000134
+64,4719,grid,uniform,ECMP,13,0,0.0051898990004701
+64,4719,grid,uniform,Greedy+local,6,5,0.0004498819998843
+64,4719,grid,uniform,LP + rounding,6,5,0.0796358050001799
+64,4719,grid,uniform,Raw MILP,5,5,0.4630690840003808
+64,4719,grid,hotspot,Dijkstra,13,0,0.0029337279993342
+64,4719,grid,hotspot,ECMP,14,0,0.0053183439995336
+64,4719,grid,hotspot,Greedy+local,7,5,0.0008804019998933
+64,4719,grid,hotspot,LP + rounding,6,6,0.0658819700001913
+64,4719,grid,hotspot,Raw MILP,6,6,0.1281885610005702
+64,4719,geometric,uniform,Dijkstra,13,0,0.0056870490006986
+64,4719,geometric,uniform,ECMP,11,0,0.0032373659996665
+64,4719,geometric,uniform,Greedy+local,5,2,0.0003095939991908
+64,4719,geometric,uniform,LP + rounding,4,4,0.0371610049987793
+64,4719,geometric,uniform,Raw MILP,4,4,0.0339527829983126
+64,4719,geometric,hotspot,Dijkstra,11,0,0.0054764780006735
+64,4719,geometric,hotspot,ECMP,10,0,0.0029016329999649
+64,4719,geometric,hotspot,Greedy+local,7,2,0.0003055349998248
+64,4719,geometric,hotspot,LP + rounding,7,7,0.0227431410003191
+64,4719,geometric,hotspot,Raw MILP,7,7,0.0111352980002266
+64,4719,sparse,uniform,Dijkstra,12,0,0.0050607220000529
+64,4719,sparse,uniform,ECMP,8,0,0.003223474999686
+64,4719,sparse,uniform,Greedy+local,8,3,0.0002480160001141
+64,4719,sparse,uniform,LP + rounding,7,7,0.0260251830004563
+64,4719,sparse,uniform,Raw MILP,7,7,0.0058093380002901
+64,4719,sparse,hotspot,Dijkstra,11,0,0.0032812139997986
+64,4719,sparse,hotspot,ECMP,8,0,0.003869078000207
+64,4719,sparse,hotspot,Greedy+local,8,3,0.0003992940000898
+64,4719,sparse,hotspot,LP + rounding,8,8,0.0251179860006232
+64,4719,sparse,hotspot,Raw MILP,8,8,0.006030241001099
+64,4719,layered,uniform,Dijkstra,29,0,0.0084886730001016
+64,4719,layered,uniform,ECMP,6,0,0.0039088000003175
+64,4719,layered,uniform,Greedy+local,4,3,0.0004007140005342
+64,4719,layered,uniform,LP + rounding,4,4,0.2170467090008969
+64,4719,layered,uniform,Raw MILP,4,4,0.3666472520008028
+64,4719,layered,hotspot,Dijkstra,32,0,0.0083973609998793
+64,4719,layered,hotspot,ECMP,8,0,0.0044265210008234
+64,4719,layered,hotspot,Greedy+local,4,3,0.0003905600005964
+64,4719,layered,hotspot,LP + rounding,4,4,0.3124821460014573
+64,4719,layered,hotspot,Raw MILP,4,4,0.3621993990000192
+64,4720,grid,uniform,Dijkstra,11,0,0.0053511770001932
+64,4720,grid,uniform,ECMP,14,0,0.0064143740000872
+64,4720,grid,uniform,Greedy+local,7,6,0.000485013000798
+64,4720,grid,uniform,LP + rounding,7,6,0.0954527030007739
+64,4720,grid,uniform,Raw MILP,6,6,0.8656844180004555
+64,4720,grid,hotspot,Dijkstra,10,0,0.003450242999861
+64,4720,grid,hotspot,ECMP,15,0,0.0047748839997439
+64,4720,grid,hotspot,Greedy+local,6,4,0.0003553289998308
+64,4720,grid,hotspot,LP + rounding,5,5,0.055225507000614
+64,4720,grid,hotspot,Raw MILP,5,5,0.1274939660006566
+64,4720,geometric,uniform,Dijkstra,13,0,0.0046089060006124
+64,4720,geometric,uniform,ECMP,12,0,0.0043293740000081
+64,4720,geometric,uniform,Greedy+local,10,3,0.0003370920003362
+64,4720,geometric,uniform,LP + rounding,9,9,0.0324629380002079
+64,4720,geometric,uniform,Raw MILP,9,9,0.0173407460006274
+64,4720,geometric,hotspot,Dijkstra,13,0,0.0049921970003197
+64,4720,geometric,hotspot,ECMP,16,0,0.0039444450003429
+64,4720,geometric,hotspot,Greedy+local,11,3,0.0003671899994515
+64,4720,geometric,hotspot,LP + rounding,11,11,0.0302926289987226
+64,4720,geometric,hotspot,Raw MILP,11,11,0.0125825929999336
+64,4720,sparse,uniform,Dijkstra,9,0,0.0045064409996484
+64,4720,sparse,uniform,ECMP,9,0,0.0034100759994544
+64,4720,sparse,uniform,Greedy+local,6,3,0.0003699899998537
+64,4720,sparse,uniform,LP + rounding,6,6,0.0251362139997581
+64,4720,sparse,uniform,Raw MILP,6,6,0.0065139009993799
+64,4720,sparse,hotspot,Dijkstra,17,0,0.003659315000732
+64,4720,sparse,hotspot,ECMP,16,0,0.0033271230004174
+64,4720,sparse,hotspot,Greedy+local,11,3,0.0003138330002911
+64,4720,sparse,hotspot,LP + rounding,11,11,0.0297110540004723
+64,4720,sparse,hotspot,Raw MILP,11,11,0.0059490200001164
+64,4720,layered,uniform,Dijkstra,31,0,0.0070847770002728
+64,4720,layered,uniform,ECMP,9,0,0.0036994590000176
+64,4720,layered,uniform,Greedy+local,4,2,0.0003106049998677
+64,4720,layered,uniform,LP + rounding,4,4,0.1456686940000509
+64,4720,layered,uniform,Raw MILP,4,4,0.3071674169996186
+64,4720,layered,hotspot,Dijkstra,28,0,0.0061410799999066
+64,4720,layered,hotspot,ECMP,7,0,0.0040757360002317
+64,4720,layered,hotspot,Greedy+local,4,2,0.0003955199999836
+64,4720,layered,hotspot,LP + rounding,4,4,0.1456102560005092
+64,4720,layered,hotspot,Raw MILP,4,4,0.2511700529994414
+64,4721,grid,uniform,Dijkstra,11,0,0.0027965979998043
+64,4721,grid,uniform,ECMP,10,0,0.0044517430005726
+64,4721,grid,uniform,Greedy+local,6,5,0.000442180000391
+64,4721,grid,uniform,LP + rounding,5,5,0.0670499090010707
+64,4721,grid,uniform,Raw MILP,5,5,0.7725353220012039
+64,4721,grid,hotspot,Dijkstra,15,0,0.0030871469998601
+64,4721,grid,hotspot,ECMP,15,0,0.0050224679998791
+64,4721,grid,hotspot,Greedy+local,7,5,0.0003643260006356
+64,4721,grid,hotspot,LP + rounding,6,6,0.0679918480000196
+64,4721,grid,hotspot,Raw MILP,6,6,0.2061506150002969
+64,4721,geometric,uniform,Dijkstra,21,0,0.0047748520000823
+64,4721,geometric,uniform,ECMP,21,0,0.004296205999708
+64,4721,geometric,uniform,Greedy+local,15,3,0.0004553239996312
+64,4721,geometric,uniform,LP + rounding,13,13,0.0338550759997815
+64,4721,geometric,uniform,Raw MILP,13,13,0.0171701259996552
+64,4721,geometric,hotspot,Dijkstra,26,0,0.0057015019992832
+64,4721,geometric,hotspot,ECMP,31,0,0.0039618189994143
+64,4721,geometric,hotspot,Greedy+local,19,3,0.0003436659999351
+64,4721,geometric,hotspot,LP + rounding,17,17,0.0336317430001145
+64,4721,geometric,hotspot,Raw MILP,17,17,0.0160116509996441
+64,4721,sparse,uniform,Dijkstra,13,0,0.0031243439998434
+64,4721,sparse,uniform,ECMP,15,0,0.0035328029998709
+64,4721,sparse,uniform,Greedy+local,9,2,0.0003798819998337
+64,4721,sparse,uniform,LP + rounding,9,9,0.0221513749993391
+64,4721,sparse,uniform,Raw MILP,9,9,0.0049148159996548
+64,4721,sparse,hotspot,Dijkstra,15,0,0.0034445829996911
+64,4721,sparse,hotspot,ECMP,14,0,0.0041169890000674
+64,4721,sparse,hotspot,Greedy+local,10,3,0.0002910509992943
+64,4721,sparse,hotspot,LP + rounding,10,10,0.0262178669981949
+64,4721,sparse,hotspot,Raw MILP,10,10,0.0063394379985766
+64,4721,layered,uniform,Dijkstra,27,0,0.0076651450008284
+64,4721,layered,uniform,ECMP,7,0,0.0036035979992448
+64,4721,layered,uniform,Greedy+local,4,2,0.0003832600004898
+64,4721,layered,uniform,LP + rounding,4,4,0.1623107140003412
+64,4721,layered,uniform,Raw MILP,4,4,0.3158811080002124
+64,4721,layered,hotspot,Dijkstra,25,0,0.0075899070006926
+64,4721,layered,hotspot,ECMP,6,0,0.0032883530002436
+64,4721,layered,hotspot,Greedy+local,3,2,0.0002818000002662
+64,4721,layered,hotspot,LP + rounding,3,3,0.1107991359995139
+64,4721,layered,hotspot,Raw MILP,3,3,0.1621963659999892
+64,4722,grid,uniform,Dijkstra,8,0,0.0029459090001182
+64,4722,grid,uniform,ECMP,12,0,0.0046427830002357
+64,4722,grid,uniform,Greedy+local,6,4,0.0004352209998614
+64,4722,grid,uniform,LP + rounding,6,5,0.0613844640001843
+64,4722,grid,uniform,Raw MILP,5,5,0.1057605229998444
+64,4722,grid,hotspot,Dijkstra,10,0,0.0024832779999997
+64,4722,grid,hotspot,ECMP,13,0,0.0051760070000455
+64,4722,grid,hotspot,Greedy+local,6,4,0.0005157539999345
+64,4722,grid,hotspot,LP + rounding,6,6,0.0477987920003215
+64,4722,grid,hotspot,Raw MILP,6,6,0.0270490540005994
+64,4722,geometric,uniform,Dijkstra,23,0,0.0048760290001155
+64,4722,geometric,uniform,ECMP,24,0,0.0048638099997333
+64,4722,geometric,uniform,Greedy+local,22,3,0.0004651150002246
+64,4722,geometric,uniform,LP + rounding,22,22,0.0330294770001273
+64,4722,geometric,uniform,Raw MILP,22,22,0.0128795570008151
+64,4722,geometric,hotspot,Dijkstra,13,0,0.0057208560001527
+64,4722,geometric,hotspot,ECMP,15,0,0.0040058170006886
+64,4722,geometric,hotspot,Greedy+local,13,3,0.000316455999382
+64,4722,geometric,hotspot,LP + rounding,13,13,0.0355701239996051
+64,4722,geometric,hotspot,Raw MILP,13,13,0.0194924929992339
+64,4722,sparse,uniform,Dijkstra,13,0,0.0033930300005522
+64,4722,sparse,uniform,ECMP,12,0,0.0038329330000124
+64,4722,sparse,uniform,Greedy+local,8,3,0.0003470589999778
+64,4722,sparse,uniform,LP + rounding,8,8,0.0262628820000827
+64,4722,sparse,uniform,Raw MILP,8,8,0.0066193389993713
+64,4722,sparse,hotspot,Dijkstra,16,0,0.0038361839997378
+64,4722,sparse,hotspot,ECMP,15,0,0.0032212059995799
+64,4722,sparse,hotspot,Greedy+local,10,3,0.0003167889999531
+64,4722,sparse,hotspot,LP + rounding,10,10,0.0268273709998538
+64,4722,sparse,hotspot,Raw MILP,10,10,0.0050908110006275
+64,4722,layered,uniform,Dijkstra,31,0,0.0065563440002733
+64,4722,layered,uniform,ECMP,7,0,0.0045049350001136
+64,4722,layered,uniform,Greedy+local,4,2,0.0003968650007664
+64,4722,layered,uniform,LP + rounding,4,4,0.1599238110011356
+64,4722,layered,uniform,Raw MILP,4,4,0.1960242450013538
+64,4722,layered,hotspot,Dijkstra,32,0,0.0082973970002058
+64,4722,layered,hotspot,ECMP,9,0,0.0041242099996452
+64,4722,layered,hotspot,Greedy+local,4,3,0.0003633180003816
+64,4722,layered,hotspot,LP + rounding,4,4,0.3125604730003033
+64,4722,layered,hotspot,Raw MILP,4,4,0.8067541850005
+64,4723,grid,uniform,Dijkstra,12,0,0.0032518999996682
+64,4723,grid,uniform,ECMP,14,0,0.0048263190001307
+64,4723,grid,uniform,Greedy+local,6,5,0.0003846039999189
+64,4723,grid,uniform,LP + rounding,6,6,0.0680309589997705
+64,4723,grid,uniform,Raw MILP,6,6,0.0443853400001899
+64,4723,grid,hotspot,Dijkstra,16,0,0.0033806459996412
+64,4723,grid,hotspot,ECMP,18,0,0.0069875029994364
+64,4723,grid,hotspot,Greedy+local,9,5,0.0004963310002494
+64,4723,grid,hotspot,LP + rounding,7,7,0.0640772920005474
+64,4723,grid,hotspot,Raw MILP,7,7,0.1843779880000511
+64,4723,geometric,uniform,Dijkstra,13,0,0.0053561579998131
+64,4723,geometric,uniform,ECMP,16,0,0.003630164000242
+64,4723,geometric,uniform,Greedy+local,11,3,0.0003327469994474
+64,4723,geometric,uniform,LP + rounding,11,11,0.0291597840005124
+64,4723,geometric,uniform,Raw MILP,11,11,0.0156053869995957
+64,4723,geometric,hotspot,Dijkstra,16,0,0.0056059349999486
+64,4723,geometric,hotspot,ECMP,12,0,0.0035205789999963
+64,4723,geometric,hotspot,Greedy+local,9,3,0.0004748339997604
+64,4723,geometric,hotspot,LP + rounding,9,9,0.0339078669994705
+64,4723,geometric,hotspot,Raw MILP,9,9,0.0235371839999061
+64,4723,sparse,uniform,Dijkstra,12,0,0.003786878000028
+64,4723,sparse,uniform,ECMP,11,0,0.003144286000861
+64,4723,sparse,uniform,Greedy+local,7,3,0.0002463709997755
+64,4723,sparse,uniform,LP + rounding,6,6,0.0251352229988697
+64,4723,sparse,uniform,Raw MILP,6,6,0.0062651850003021
+64,4723,sparse,hotspot,Dijkstra,8,0,0.002956023000479
+64,4723,sparse,hotspot,ECMP,11,0,0.0031817520002732
+64,4723,sparse,hotspot,Greedy+local,6,2,0.0003243749997636
+64,4723,sparse,hotspot,LP + rounding,6,6,0.0227959089997966
+64,4723,sparse,hotspot,Raw MILP,6,6,0.0053120900001886
+64,4723,layered,uniform,Dijkstra,28,0,0.0073255669994978
+64,4723,layered,uniform,ECMP,6,0,0.0039554640006826
+64,4723,layered,uniform,Greedy+local,4,2,0.0004533169994829
+64,4723,layered,uniform,LP + rounding,4,4,0.2319030589997055
+64,4723,layered,uniform,Raw MILP,4,4,0.3401533010001003
+64,4723,layered,hotspot,Dijkstra,32,0,0.0079895409999153
+64,4723,layered,hotspot,ECMP,6,0,0.0037253949994919
+64,4723,layered,hotspot,Greedy+local,4,2,0.0003445549991738
+64,4723,layered,hotspot,LP + rounding,4,4,0.1881129349994807
+64,4723,layered,hotspot,Raw MILP,4,4,0.2706627999987177
+64,4724,grid,uniform,Dijkstra,12,0,0.0024549999998271
+64,4724,grid,uniform,ECMP,12,0,0.0050680529993769
+64,4724,grid,uniform,Greedy+local,6,4,0.0003974740002377
+64,4724,grid,uniform,LP + rounding,5,5,0.0502416669996819
+64,4724,grid,uniform,Raw MILP,5,5,0.1644782410003245
+64,4724,grid,hotspot,Dijkstra,11,0,0.0033953069996641
+64,4724,grid,hotspot,ECMP,12,0,0.005461791000016
+64,4724,grid,hotspot,Greedy+local,7,5,0.0003207530007784
+64,4724,grid,hotspot,LP + rounding,6,6,0.0873228130003553
+64,4724,grid,hotspot,Raw MILP,6,6,0.3802803550006501
+64,4724,geometric,uniform,Dijkstra,18,0,0.0059831770004166
+64,4724,geometric,uniform,ECMP,15,0,0.0036824930002694
+64,4724,geometric,uniform,Greedy+local,10,3,0.0003861040004267
+64,4724,geometric,uniform,LP + rounding,10,10,0.0314014079995104
+64,4724,geometric,uniform,Raw MILP,10,10,0.0156381589995362
+64,4724,geometric,hotspot,Dijkstra,16,0,0.0045075850002831
+64,4724,geometric,hotspot,ECMP,17,0,0.0033601470004214
+64,4724,geometric,hotspot,Greedy+local,11,3,0.0004035989995827
+64,4724,geometric,hotspot,LP + rounding,11,11,0.026018305999969
+64,4724,geometric,hotspot,Raw MILP,11,11,0.0109218210000108
+64,4724,sparse,uniform,Dijkstra,16,0,0.0036208280007485
+64,4724,sparse,uniform,ECMP,12,0,0.003233244000512
+64,4724,sparse,uniform,Greedy+local,9,3,0.0002854929998648
+64,4724,sparse,uniform,LP + rounding,8,8,0.0257417170005282
+64,4724,sparse,uniform,Raw MILP,8,8,0.0057636230003481
+64,4724,sparse,hotspot,Dijkstra,11,0,0.0032518779999008
+64,4724,sparse,hotspot,ECMP,10,0,0.0034962609997819
+64,4724,sparse,hotspot,Greedy+local,7,3,0.0003193229995304
+64,4724,sparse,hotspot,LP + rounding,7,7,0.0239781689997471
+64,4724,sparse,hotspot,Raw MILP,7,7,0.0058338339986221
+64,4724,layered,uniform,Dijkstra,35,0,0.0083141050008634
+64,4724,layered,uniform,ECMP,7,0,0.0044794649993491
+64,4724,layered,uniform,Greedy+local,5,3,0.0003311829996164
+64,4724,layered,uniform,LP + rounding,5,5,0.2813423839997995
+64,4724,layered,uniform,Raw MILP,5,5,0.4404844359996787
+64,4724,layered,hotspot,Dijkstra,26,0,0.0072695910002948
+64,4724,layered,hotspot,ECMP,6,0,0.0036443440003495
+64,4724,layered,hotspot,Greedy+local,4,2,0.0004597830002239
+64,4724,layered,hotspot,LP + rounding,4,4,0.1901998909997928
+64,4724,layered,hotspot,Raw MILP,4,4,0.2482167149992165
+64,4725,grid,uniform,Dijkstra,11,0,0.0028536159998111
+64,4725,grid,uniform,ECMP,14,0,0.0053506060003201
+64,4725,grid,uniform,Greedy+local,6,5,0.0003915819997928
+64,4725,grid,uniform,LP + rounding,6,6,0.0614754539992645
+64,4725,grid,uniform,Raw MILP,6,6,0.0965302909999081
+64,4725,grid,hotspot,Dijkstra,14,0,0.0027181850000488
+64,4725,grid,hotspot,ECMP,13,0,0.0044825089998994
+64,4725,grid,hotspot,Greedy+local,7,5,0.000367603000086
+64,4725,grid,hotspot,LP + rounding,6,6,0.0530808370003796
+64,4725,grid,hotspot,Raw MILP,6,6,0.1338292820000788
+64,4725,geometric,uniform,Dijkstra,14,0,0.0065688730001056
+64,4725,geometric,uniform,ECMP,8,0,0.0041138699998555
+64,4725,geometric,uniform,Greedy+local,7,2,0.0004162670002187
+64,4725,geometric,uniform,LP + rounding,6,6,0.0303428370007168
+64,4725,geometric,uniform,Raw MILP,6,6,0.0318147150001095
+64,4725,geometric,hotspot,Dijkstra,11,0,0.007447164000041
+64,4725,geometric,hotspot,ECMP,9,0,0.0030807829998593
+64,4725,geometric,hotspot,Greedy+local,4,2,0.0003409540004213
+64,4725,geometric,hotspot,LP + rounding,4,4,0.0297557650010276
+64,4725,geometric,hotspot,Raw MILP,4,4,0.0276164190008785
+64,4725,sparse,uniform,Dijkstra,11,0,0.0041920989997379
+64,4725,sparse,uniform,ECMP,12,0,0.0038285109994831
+64,4725,sparse,uniform,Greedy+local,10,3,0.0002405599998382
+64,4725,sparse,uniform,LP + rounding,10,10,0.0236564639999414
+64,4725,sparse,uniform,Raw MILP,10,10,0.0056940750000649
+64,4725,sparse,hotspot,Dijkstra,10,0,0.0033100020000347
+64,4725,sparse,hotspot,ECMP,11,0,0.0029791280003337
+64,4725,sparse,hotspot,Greedy+local,7,2,0.0003341999999975
+64,4725,sparse,hotspot,LP + rounding,7,7,0.0248426469997866
+64,4725,sparse,hotspot,Raw MILP,7,7,0.0049097199998868
+64,4725,layered,uniform,Dijkstra,27,0,0.0069920579999234
+64,4725,layered,uniform,ECMP,6,0,0.0041388569998161
+64,4725,layered,uniform,Greedy+local,4,2,0.0003055910001421
+64,4725,layered,uniform,LP + rounding,4,4,0.1579568409997591
+64,4725,layered,uniform,Raw MILP,4,4,0.2394017799997527
+64,4725,layered,hotspot,Dijkstra,27,0,0.0065847089999806
+64,4725,layered,hotspot,ECMP,6,0,0.004359757000202
+64,4725,layered,hotspot,Greedy+local,4,2,0.0005438150001282
+64,4725,layered,hotspot,LP + rounding,4,4,0.1464915130000008
+64,4725,layered,hotspot,Raw MILP,4,4,0.4320632040007695
+64,4726,grid,uniform,Dijkstra,11,0,0.0029751319998467
+64,4726,grid,uniform,ECMP,11,0,0.0049953319994529
+64,4726,grid,uniform,Greedy+local,6,5,0.0006028890002198
+64,4726,grid,uniform,LP + rounding,5,5,0.0755879280004592
+64,4726,grid,uniform,Raw MILP,5,5,0.1279950240013931
+64,4726,grid,hotspot,Dijkstra,12,0,0.0034808370000973
+64,4726,grid,hotspot,ECMP,14,0,0.0051725450002777
+64,4726,grid,hotspot,Greedy+local,8,5,0.0003656050002973
+64,4726,grid,hotspot,LP + rounding,7,7,0.062934273000792
+64,4726,grid,hotspot,Raw MILP,7,7,0.1009901759998683
+64,4726,geometric,uniform,Dijkstra,10,0,0.0059315560001778
+64,4726,geometric,uniform,ECMP,9,0,0.0036139389994787
+64,4726,geometric,uniform,Greedy+local,4,2,0.0003755279994948
+64,4726,geometric,uniform,LP + rounding,4,4,0.0279215889986517
+64,4726,geometric,uniform,Raw MILP,4,4,0.0244773539989182
+64,4726,geometric,hotspot,Dijkstra,16,0,0.0070063630000731
+64,4726,geometric,hotspot,ECMP,10,0,0.0031631829997422
+64,4726,geometric,hotspot,Greedy+local,4,2,0.0004249500007063
+64,4726,geometric,hotspot,LP + rounding,4,4,0.0269735660003789
+64,4726,geometric,hotspot,Raw MILP,4,4,0.0287056799998026
+64,4726,sparse,uniform,Dijkstra,9,0,0.0040706429999772
+64,4726,sparse,uniform,ECMP,11,0,0.0032174099997064
+64,4726,sparse,uniform,Greedy+local,7,3,0.0003325549996588
+64,4726,sparse,uniform,LP + rounding,7,7,0.0230610869994052
+64,4726,sparse,uniform,Raw MILP,7,7,0.0055993989999478
+64,4726,sparse,hotspot,Dijkstra,10,0,0.003956327999731
+64,4726,sparse,hotspot,ECMP,9,0,0.0031680230003985
+64,4726,sparse,hotspot,Greedy+local,8,3,0.0003571449997252
+64,4726,sparse,hotspot,LP + rounding,8,8,0.0237962099990909
+64,4726,sparse,hotspot,Raw MILP,8,8,0.0058894759995382
+64,4726,layered,uniform,Dijkstra,24,0,0.0067567650003184
+64,4726,layered,uniform,ECMP,5,0,0.0035659519999171
+64,4726,layered,uniform,Greedy+local,3,2,0.0003008480007338
+64,4726,layered,uniform,LP + rounding,3,3,0.1517876030002298
+64,4726,layered,uniform,Raw MILP,3,3,0.3125601470001129
+64,4726,layered,hotspot,Dijkstra,32,0,0.0082354989999657
+64,4726,layered,hotspot,ECMP,8,0,0.0052810109991696
+64,4726,layered,hotspot,Greedy+local,4,3,0.0003331950001665
+64,4726,layered,hotspot,LP + rounding,4,4,0.3062230750001617
+64,4726,layered,hotspot,Raw MILP,4,4,1.55164133100061
+64,4727,grid,uniform,Dijkstra,9,0,0.0033490579999124
+64,4727,grid,uniform,ECMP,10,0,0.0053016189995105
+64,4727,grid,uniform,Greedy+local,7,5,0.0004736419996334
+64,4727,grid,uniform,LP + rounding,6,6,0.0568300679988169
+64,4727,grid,uniform,Raw MILP,6,6,0.0707471879995864
+64,4727,grid,hotspot,Dijkstra,12,0,0.0027271409999229
+64,4727,grid,hotspot,ECMP,11,0,0.0045916310000393
+64,4727,grid,hotspot,Greedy+local,7,5,0.0003690599996843
+64,4727,grid,hotspot,LP + rounding,6,6,0.0661235849993318
+64,4727,grid,hotspot,Raw MILP,6,6,0.1719998419985131
+64,4727,geometric,uniform,Dijkstra,17,0,0.0049870880002345
+64,4727,geometric,uniform,ECMP,10,0,0.0037282009998307
+64,4727,geometric,uniform,Greedy+local,8,3,0.0003126430001429
+64,4727,geometric,uniform,LP + rounding,8,8,0.0319515229994067
+64,4727,geometric,uniform,Raw MILP,8,8,0.0201081490004071
+64,4727,geometric,hotspot,Dijkstra,13,0,0.0034609519998411
+64,4727,geometric,hotspot,ECMP,14,0,0.0029723950001425
+64,4727,geometric,hotspot,Greedy+local,11,2,0.0002780849999908
+64,4727,geometric,hotspot,LP + rounding,11,11,0.0250756969999201
+64,4727,geometric,hotspot,Raw MILP,11,11,0.0123733230002471
+64,4727,sparse,uniform,Dijkstra,9,0,0.0035572620008679
+64,4727,sparse,uniform,ECMP,9,0,0.003175812000336
+64,4727,sparse,uniform,Greedy+local,6,3,0.0003334150005684
+64,4727,sparse,uniform,LP + rounding,5,5,0.0245220770011656
+64,4727,sparse,uniform,Raw MILP,5,5,0.0055884950006657
+64,4727,sparse,hotspot,Dijkstra,14,0,0.0032339949993911
+64,4727,sparse,hotspot,ECMP,11,0,0.0032740910000939
+64,4727,sparse,hotspot,Greedy+local,7,3,0.0003227810002499
+64,4727,sparse,hotspot,LP + rounding,7,7,0.0238919210005406
+64,4727,sparse,hotspot,Raw MILP,7,7,0.0055305740006588
+64,4727,layered,uniform,Dijkstra,25,0,0.0071557089995621
+64,4727,layered,uniform,ECMP,5,0,0.0035195590007788
+64,4727,layered,uniform,Greedy+local,3,2,0.0003007420000358
+64,4727,layered,uniform,LP + rounding,3,3,0.1820029149994297
+64,4727,layered,uniform,Raw MILP,3,3,0.3008738349999476
+64,4727,layered,hotspot,Dijkstra,26,0,0.0068371500001376
+64,4727,layered,hotspot,ECMP,6,0,0.0035414269996181
+64,4727,layered,hotspot,Greedy+local,3,2,0.000279761999991
+64,4727,layered,hotspot,LP + rounding,3,3,0.1747391359995163
+64,4727,layered,hotspot,Raw MILP,3,3,0.2956960599995
+64,4728,grid,uniform,Dijkstra,11,0,0.003030053000657
+64,4728,grid,uniform,ECMP,13,0,0.0049459550000392
+64,4728,grid,uniform,Greedy+local,7,5,0.0003365630000189
+64,4728,grid,uniform,LP + rounding,6,6,0.0635181959996771
+64,4728,grid,uniform,Raw MILP,6,6,0.1741093359996739
+64,4728,grid,hotspot,Dijkstra,12,0,0.0030533210001522
+64,4728,grid,hotspot,ECMP,12,0,0.0047452829994654
+64,4728,grid,hotspot,Greedy+local,7,5,0.0004431469997143
+64,4728,grid,hotspot,LP + rounding,6,6,0.0540750729996943
+64,4728,grid,hotspot,Raw MILP,6,6,0.2573500859998603
+64,4728,geometric,uniform,Dijkstra,8,0,0.0075160300002607
+64,4728,geometric,uniform,ECMP,9,0,0.0037163910001254
+64,4728,geometric,uniform,Greedy+local,8,3,0.0003931669998564
+64,4728,geometric,uniform,LP + rounding,8,8,0.0315159270003277
+64,4728,geometric,uniform,Raw MILP,8,8,0.033004114000505
+64,4728,geometric,hotspot,Dijkstra,13,0,0.0067355259998294
+64,4728,geometric,hotspot,ECMP,9,0,0.0036958939999749
+64,4728,geometric,hotspot,Greedy+local,8,2,0.0006234209995454
+64,4728,geometric,hotspot,LP + rounding,8,8,0.0321262669995121
+64,4728,geometric,hotspot,Raw MILP,8,8,0.0328765779995592
+64,4728,sparse,uniform,Dijkstra,12,0,0.0039216920004037
+64,4728,sparse,uniform,ECMP,8,0,0.0028848900001321
+64,4728,sparse,uniform,Greedy+local,7,3,0.0002576480001152
+64,4728,sparse,uniform,LP + rounding,7,7,0.0257364160006545
+64,4728,sparse,uniform,Raw MILP,7,7,0.006294837000496
+64,4728,sparse,hotspot,Dijkstra,13,0,0.0037513620000027
+64,4728,sparse,hotspot,ECMP,13,0,0.0028091209997
+64,4728,sparse,hotspot,Greedy+local,12,2,0.0002838370000972
+64,4728,sparse,hotspot,LP + rounding,12,12,0.0241071049995298
+64,4728,sparse,hotspot,Raw MILP,12,12,0.0063763169991943
+64,4728,layered,uniform,Dijkstra,27,0,0.0070739220000177
+64,4728,layered,uniform,ECMP,6,0,0.00477234400023
+64,4728,layered,uniform,Greedy+local,4,2,0.0003128030002699
+64,4728,layered,uniform,LP + rounding,4,4,0.17133881799964
+64,4728,layered,uniform,Raw MILP,4,4,0.2287964730003295
+64,4728,layered,hotspot,Dijkstra,24,0,0.0061482720002459
+64,4728,layered,hotspot,ECMP,5,0,0.0039304049996644
+64,4728,layered,hotspot,Greedy+local,3,2,0.0003838329994323
+64,4728,layered,hotspot,LP + rounding,3,3,0.0738885560003836
+64,4728,layered,hotspot,Raw MILP,3,3,0.169623976999901
+64,4729,grid,uniform,Dijkstra,10,0,0.0028099289993406
+64,4729,grid,uniform,ECMP,14,0,0.0047393429995281
+64,4729,grid,uniform,Greedy+local,6,5,0.0004008870000689
+64,4729,grid,uniform,LP + rounding,6,5,0.0551046780001343
+64,4729,grid,uniform,Raw MILP,5,5,0.0842640079990815
+64,4729,grid,hotspot,Dijkstra,16,0,0.0031436749995918
+64,4729,grid,hotspot,ECMP,16,0,0.0059393299998191
+64,4729,grid,hotspot,Greedy+local,7,5,0.000377849999495
+64,4729,grid,hotspot,LP + rounding,6,6,0.0761306599997624
+64,4729,grid,hotspot,Raw MILP,6,6,0.2308491899993896
+64,4729,geometric,uniform,Dijkstra,14,0,0.004444214000614
+64,4729,geometric,uniform,ECMP,15,0,0.0045513350005421
+64,4729,geometric,uniform,Greedy+local,12,3,0.0005114479999974
+64,4729,geometric,uniform,LP + rounding,12,12,0.0318601699991631
+64,4729,geometric,uniform,Raw MILP,12,12,0.0133195369990062
+64,4729,geometric,hotspot,Dijkstra,13,0,0.0050454170004741
+64,4729,geometric,hotspot,ECMP,16,0,0.0038745540005038
+64,4729,geometric,hotspot,Greedy+local,11,3,0.0004135569997743
+64,4729,geometric,hotspot,LP + rounding,11,11,0.0316074380007194
+64,4729,geometric,hotspot,Raw MILP,11,11,0.0175189179999506
+64,4729,sparse,uniform,Dijkstra,14,0,0.0033096560000558
+64,4729,sparse,uniform,ECMP,11,0,0.0028887400003441
+64,4729,sparse,uniform,Greedy+local,10,2,0.0002809689995046
+64,4729,sparse,uniform,LP + rounding,9,9,0.024051839999629
+64,4729,sparse,uniform,Raw MILP,9,9,0.0060284529999989
+64,4729,sparse,hotspot,Dijkstra,16,0,0.0034017500001937
+64,4729,sparse,hotspot,ECMP,15,0,0.0035509110002749
+64,4729,sparse,hotspot,Greedy+local,10,2,0.0003242550001232
+64,4729,sparse,hotspot,LP + rounding,10,10,0.0232680619992606
+64,4729,sparse,hotspot,Raw MILP,10,10,0.0059382939989518
+64,4729,layered,uniform,Dijkstra,27,0,0.0088009889996101
+64,4729,layered,uniform,ECMP,6,0,0.0039083560004655
+64,4729,layered,uniform,Greedy+local,4,2,0.0003308619998279
+64,4729,layered,uniform,LP + rounding,4,4,0.1812235209999926
+64,4729,layered,uniform,Raw MILP,4,4,0.3967570490003709
+64,4729,layered,hotspot,Dijkstra,38,0,0.0111974020001071
+64,4729,layered,hotspot,ECMP,11,0,0.0046885890005796
+64,4729,layered,hotspot,Greedy+local,5,3,0.0004337340005804
+64,4729,layered,hotspot,LP + rounding,5,5,0.4248237450001397
+64,4729,layered,hotspot,Raw MILP,5,5,0.6558300880005845
+144,4710,grid,uniform,Dijkstra,15,0,0.0129462560007596
+144,4710,grid,uniform,ECMP,19,0,0.015154755000367
+144,4710,grid,uniform,Greedy+local,9,7,0.0019495089991323
+144,4710,grid,uniform,LP + rounding,8,8,0.7685640069994406
+144,4710,grid,uniform,Raw MILP,8,8,1.5224608499993335
+144,4710,grid,hotspot,Dijkstra,20,0,0.0120331899997836
+144,4710,grid,hotspot,ECMP,17,0,0.0148850619998484
+144,4710,grid,hotspot,Greedy+local,10,7,0.0022947269999349
+144,4710,grid,hotspot,LP + rounding,9,9,0.4318419439996432
+144,4710,grid,hotspot,Raw MILP,9,9,1.9894761909999945
+144,4710,geometric,uniform,Dijkstra,22,0,0.0353313660007188
+144,4710,geometric,uniform,ECMP,26,0,0.0109653419995083
+144,4710,geometric,uniform,Greedy+local,16,4,0.0025028879999808
+144,4710,geometric,uniform,LP + rounding,16,16,0.0959438020008747
+144,4710,geometric,uniform,Raw MILP,16,16,0.0814892400003373
+144,4710,geometric,hotspot,Dijkstra,25,0,0.0353609069998128
+144,4710,geometric,hotspot,ECMP,27,0,0.0125918120002097
+144,4710,geometric,hotspot,Greedy+local,17,4,0.0016582349999225
+144,4710,geometric,hotspot,LP + rounding,17,17,0.1072500829986893
+144,4710,geometric,hotspot,Raw MILP,17,17,0.0853961729999355
+144,4710,sparse,uniform,Dijkstra,18,0,0.0184538860003158
+144,4710,sparse,uniform,ECMP,15,0,0.0100919849992351
+144,4710,sparse,uniform,Greedy+local,10,3,0.000868867000463
+144,4710,sparse,uniform,LP + rounding,9,9,0.065012960999411
+144,4710,sparse,uniform,Raw MILP,9,9,0.015310896000301
+144,4710,sparse,hotspot,Dijkstra,15,0,0.0178777500004798
+144,4710,sparse,hotspot,ECMP,15,0,0.0087222160000237
+144,4710,sparse,hotspot,Greedy+local,11,3,0.0008892890000424
+144,4710,sparse,hotspot,LP + rounding,10,10,0.0592156900002009
+144,4710,sparse,hotspot,Raw MILP,10,10,0.0139076660007049
+144,4710,layered,uniform,Dijkstra,57,0,0.0485972960004801
+144,4710,layered,uniform,ECMP,8,0,0.013182556999709
+144,4710,layered,uniform,Greedy+local,5,3,0.0019650720005301
+144,4710,layered,uniform,LP + rounding,5,3,2.092709592000574
+144,4710,layered,uniform,Raw MILP,5,3,2.152282947000458
+144,4710,layered,hotspot,Dijkstra,63,0,0.0465685470007883
+144,4710,layered,hotspot,ECMP,11,0,0.0129174830008196
+144,4710,layered,hotspot,Greedy+local,6,3,0.0018889089997173
+144,4710,layered,hotspot,LP + rounding,6,3,2.0965765660002944
+144,4710,layered,hotspot,Raw MILP,6,3,2.1541305009995995
+144,4711,grid,uniform,Dijkstra,16,0,0.0144696409997777
+144,4711,grid,uniform,ECMP,19,0,0.0171907839994673
+144,4711,grid,uniform,Greedy+local,9,7,0.0018591859998196
+144,4711,grid,uniform,LP + rounding,8,8,1.0173465359994225
+144,4711,grid,uniform,Raw MILP,9,8,2.075235395999698
+144,4711,grid,hotspot,Dijkstra,18,0,0.0151567900002191
+144,4711,grid,hotspot,ECMP,20,0,0.0182683689999976
+144,4711,grid,hotspot,Greedy+local,10,7,0.0021441379994939
+144,4711,grid,hotspot,LP + rounding,9,9,0.6113468079993254
+144,4711,grid,hotspot,Raw MILP,10,9,2.046458532999168
+144,4711,geometric,uniform,Dijkstra,32,0,0.0283377010000549
+144,4711,geometric,uniform,ECMP,26,0,0.0124175609998928
+144,4711,geometric,uniform,Greedy+local,17,4,0.001319887000136
+144,4711,geometric,uniform,LP + rounding,16,16,0.0998794719989746
+144,4711,geometric,uniform,Raw MILP,16,16,0.0726597489992855
+144,4711,geometric,hotspot,Dijkstra,41,0,0.030771714000366
+144,4711,geometric,hotspot,ECMP,38,0,0.0131976089996896
+144,4711,geometric,hotspot,Greedy+local,22,5,0.0013615420002679
+144,4711,geometric,hotspot,LP + rounding,22,22,0.1033648760012511
+144,4711,geometric,hotspot,Raw MILP,22,22,0.068572607000533
+144,4711,sparse,uniform,Dijkstra,24,0,0.0184410899992144
+144,4711,sparse,uniform,ECMP,20,0,0.0096440550005354
+144,4711,sparse,uniform,Greedy+local,15,3,0.0011374400000931
+144,4711,sparse,uniform,LP + rounding,13,13,0.0599486390001402
+144,4711,sparse,uniform,Raw MILP,13,13,0.0121220389992231
+144,4711,sparse,hotspot,Dijkstra,20,0,0.0196201769995241
+144,4711,sparse,hotspot,ECMP,21,0,0.009675430000243
+144,4711,sparse,hotspot,Greedy+local,18,3,0.0008150599996952
+144,4711,sparse,hotspot,LP + rounding,17,17,0.0569711299995105
+144,4711,sparse,hotspot,Raw MILP,17,17,0.0105139449997295
+144,4711,layered,uniform,Dijkstra,54,0,0.04984214399974
+144,4711,layered,uniform,ECMP,11,0,0.0142086320001908
+144,4711,layered,uniform,Greedy+local,5,3,0.0017261699995287
+144,4711,layered,uniform,LP + rounding,5,3,2.153542541999741
+144,4711,layered,uniform,Raw MILP,5,3,2.207048603999283
+144,4711,layered,hotspot,Dijkstra,61,0,0.0496971889997439
+144,4711,layered,hotspot,ECMP,9,0,0.013860637000107
+144,4711,layered,hotspot,Greedy+local,5,3,0.0019376310001462
+144,4711,layered,hotspot,LP + rounding,5,3,2.0923638140002367
+144,4711,layered,hotspot,Raw MILP,5,3,2.1517558930008818
+144,4712,grid,uniform,Dijkstra,17,0,0.0165171589997044
+144,4712,grid,uniform,ECMP,28,0,0.0184109020001415
+144,4712,grid,uniform,Greedy+local,9,8,0.0012496059998738
+144,4712,grid,uniform,LP + rounding,9,9,0.655238344999816
+144,4712,grid,uniform,Raw MILP,9,9,1.0708221570002934
+144,4712,grid,hotspot,Dijkstra,20,0,0.0218313799996394
+144,4712,grid,hotspot,ECMP,21,0,0.0182620829991719
+144,4712,grid,hotspot,Greedy+local,9,8,0.0018539599996074
+144,4712,grid,hotspot,LP + rounding,9,8,0.6406776659996467
+144,4712,grid,hotspot,Raw MILP,9,8,2.0945215100000496
+144,4712,geometric,uniform,Dijkstra,25,0,0.031346991000646
+144,4712,geometric,uniform,ECMP,18,0,0.0131227919991943
+144,4712,geometric,uniform,Greedy+local,10,4,0.0027303299993945
+144,4712,geometric,uniform,LP + rounding,10,10,0.1279668810002476
+144,4712,geometric,uniform,Raw MILP,10,10,0.1123785609997867
+144,4712,geometric,hotspot,Dijkstra,29,0,0.0291039369994905
+144,4712,geometric,hotspot,ECMP,23,0,0.012678066999797
+144,4712,geometric,hotspot,Greedy+local,10,4,0.0012894750007035
+144,4712,geometric,hotspot,LP + rounding,9,9,0.1230813050005963
+144,4712,geometric,hotspot,Raw MILP,9,9,0.1038853140007631
+144,4712,sparse,uniform,Dijkstra,15,0,0.019304708999698
+144,4712,sparse,uniform,ECMP,13,0,0.0087969309997788
+144,4712,sparse,uniform,Greedy+local,11,3,0.0010422039995319
+144,4712,sparse,uniform,LP + rounding,9,9,0.0580842149993259
+144,4712,sparse,uniform,Raw MILP,9,9,0.0142780189989935
+144,4712,sparse,hotspot,Dijkstra,20,0,0.0187678689999302
+144,4712,sparse,hotspot,ECMP,21,0,0.0097814060000018
+144,4712,sparse,hotspot,Greedy+local,13,3,0.0010332560004826
+144,4712,sparse,hotspot,LP + rounding,13,13,0.0577522920002593
+144,4712,sparse,hotspot,Raw MILP,13,13,0.0135982689998854
+144,4712,layered,uniform,Dijkstra,60,0,0.0497557810003854
+144,4712,layered,uniform,ECMP,9,0,0.0132889719998274
+144,4712,layered,uniform,Greedy+local,5,4,0.0012954509993505
+144,4712,layered,uniform,LP + rounding,5,4,2.0990106119988923
+144,4712,layered,uniform,Raw MILP,5,4,2.156453040998713
+144,4712,layered,hotspot,Dijkstra,66,0,0.0519569830003092
+144,4712,layered,hotspot,ECMP,11,0,0.0147915890001968
+144,4712,layered,hotspot,Greedy+local,6,4,0.0013430950002657
+144,4712,layered,hotspot,LP + rounding,6,4,2.101024001000951
+144,4712,layered,hotspot,Raw MILP,6,4,2.161870669000564
+144,4713,grid,uniform,Dijkstra,17,0,0.0168542580004213
+144,4713,grid,uniform,ECMP,24,0,0.019424367999818
+144,4713,grid,uniform,Greedy+local,9,8,0.0031436369999937
+144,4713,grid,uniform,LP + rounding,9,8,0.8576055220009948
+144,4713,grid,uniform,Raw MILP,9,8,2.0440767440004493
+144,4713,grid,hotspot,Dijkstra,20,0,0.0161748410000655
+144,4713,grid,hotspot,ECMP,26,0,0.0200914040005955
+144,4713,grid,hotspot,Greedy+local,10,8,0.0020973979999325
+144,4713,grid,hotspot,LP + rounding,10,10,0.7296411890010859
+144,4713,grid,hotspot,Raw MILP,10,10,1.4838649200000873
+144,4713,geometric,uniform,Dijkstra,29,0,0.0281895709995296
+144,4713,geometric,uniform,ECMP,25,0,0.0135766989997136
+144,4713,geometric,uniform,Greedy+local,18,5,0.0017645969992372
+144,4713,geometric,uniform,LP + rounding,15,15,0.1142913429994223
+144,4713,geometric,uniform,Raw MILP,15,15,0.1016970589989796
+144,4713,geometric,hotspot,Dijkstra,28,0,0.0273610770000232
+144,4713,geometric,hotspot,ECMP,21,0,0.0128850729997793
+144,4713,geometric,hotspot,Greedy+local,15,5,0.0011902779997399
+144,4713,geometric,hotspot,LP + rounding,15,15,0.1062862439994205
+144,4713,geometric,hotspot,Raw MILP,15,15,0.0878219520000129
+144,4713,sparse,uniform,Dijkstra,25,0,0.0187248390002423
+144,4713,sparse,uniform,ECMP,23,0,0.0089524779996281
+144,4713,sparse,uniform,Greedy+local,11,3,0.0007388019994323
+144,4713,sparse,uniform,LP + rounding,10,10,0.062054872999397
+144,4713,sparse,uniform,Raw MILP,10,10,0.0113722189989857
+144,4713,sparse,hotspot,Dijkstra,17,0,0.0198769369999354
+144,4713,sparse,hotspot,ECMP,18,0,0.0107459450000533
+144,4713,sparse,hotspot,Greedy+local,14,3,0.0008781030001046
+144,4713,sparse,hotspot,LP + rounding,13,13,0.0615956319998076
+144,4713,sparse,hotspot,Raw MILP,13,13,0.0171175429995855
+144,4713,layered,uniform,Dijkstra,52,0,0.0530100639998636
+144,4713,layered,uniform,ECMP,9,0,0.0134203059997162
+144,4713,layered,uniform,Greedy+local,5,3,0.0012259599998287
+144,4713,layered,uniform,LP + rounding,5,3,2.091536690000794
+144,4713,layered,uniform,Raw MILP,5,3,2.1409201890000986
+144,4713,layered,hotspot,Dijkstra,60,0,0.0468755000001692
+144,4713,layered,hotspot,ECMP,10,0,0.0127798929997879
+144,4713,layered,hotspot,Greedy+local,5,3,0.0018037840000033
+144,4713,layered,hotspot,LP + rounding,5,3,2.094277801999852
+144,4713,layered,hotspot,Raw MILP,5,3,2.1504693399992902
+144,4714,grid,uniform,Dijkstra,21,0,0.0169222770000487
+144,4714,grid,uniform,ECMP,24,0,0.023098896999727
+144,4714,grid,uniform,Greedy+local,10,8,0.0019456620002529
+144,4714,grid,uniform,LP + rounding,10,9,1.0944213309994666
+144,4714,grid,uniform,Raw MILP,10,8,2.029349490000641
+144,4714,grid,hotspot,Dijkstra,19,0,0.0153087620001315
+144,4714,grid,hotspot,ECMP,25,0,0.0189202969995676
+144,4714,grid,hotspot,Greedy+local,10,8,0.0018600100002004
+144,4714,grid,hotspot,LP + rounding,9,9,0.5371837080001569
+144,4714,grid,hotspot,Raw MILP,9,9,1.5861455089998344
+144,4714,geometric,uniform,Dijkstra,24,0,0.0350174750001315
+144,4714,geometric,uniform,ECMP,17,0,0.0122903170004065
+144,4714,geometric,uniform,Greedy+local,10,3,0.0019997789995613
+144,4714,geometric,uniform,LP + rounding,10,10,0.1071029049999197
+144,4714,geometric,uniform,Raw MILP,10,10,0.1064123410005777
+144,4714,geometric,hotspot,Dijkstra,18,0,0.0379313109997383
+144,4714,geometric,hotspot,ECMP,15,0,0.0126736550000714
+144,4714,geometric,hotspot,Greedy+local,12,3,0.0014400390000446
+144,4714,geometric,hotspot,LP + rounding,11,11,0.1182318969995321
+144,4714,geometric,hotspot,Raw MILP,11,11,0.1984156129992698
+144,4714,sparse,uniform,Dijkstra,24,0,0.0194137759999648
+144,4714,sparse,uniform,ECMP,19,0,0.0092294579999361
+144,4714,sparse,uniform,Greedy+local,11,3,0.0007399359992632
+144,4714,sparse,uniform,LP + rounding,11,11,0.0630262959984975
+144,4714,sparse,uniform,Raw MILP,11,11,0.0115190529986648
+144,4714,sparse,hotspot,Dijkstra,27,0,0.018344930999774
+144,4714,sparse,hotspot,ECMP,25,0,0.0096646510000937
+144,4714,sparse,hotspot,Greedy+local,19,3,0.0007452779991581
+144,4714,sparse,hotspot,LP + rounding,18,18,0.0560891149998497
+144,4714,sparse,hotspot,Raw MILP,18,18,0.0106919659992854
+144,4714,layered,uniform,Dijkstra,66,0,0.0544717020002281
+144,4714,layered,uniform,ECMP,11,0,0.0145535510000627
+144,4714,layered,uniform,Greedy+local,6,4,0.0016192120001505
+144,4714,layered,uniform,LP + rounding,6,4,2.113278001999788
+144,4714,layered,uniform,Raw MILP,6,4,2.1880685179994543
+144,4714,layered,hotspot,Dijkstra,70,0,0.0561173839996627
+144,4714,layered,hotspot,ECMP,12,0,0.0150138290000541
+144,4714,layered,hotspot,Greedy+local,6,4,0.0019211500002711
+144,4714,layered,hotspot,LP + rounding,6,4,2.1150980480006183
+144,4714,layered,hotspot,Raw MILP,6,4,2.1814209980011583
+144,4715,grid,uniform,Dijkstra,14,0,0.0136110729999927
+144,4715,grid,uniform,ECMP,15,0,0.0168795669997052
+144,4715,grid,uniform,Greedy+local,9,7,0.0016431450003437
+144,4715,grid,uniform,LP + rounding,8,8,0.4261088740004197
+144,4715,grid,uniform,Raw MILP,8,8,1.1050427720001608
+144,4715,grid,hotspot,Dijkstra,17,0,0.0251025060006213
+144,4715,grid,hotspot,ECMP,19,0,0.0258654500003103
+144,4715,grid,hotspot,Greedy+local,10,8,0.0022483949996967
+144,4715,grid,hotspot,LP + rounding,9,9,1.254954394000379
+144,4715,grid,hotspot,Raw MILP,10,8,2.140293794000172
+144,4715,geometric,uniform,Dijkstra,28,0,0.0259367470007418
+144,4715,geometric,uniform,ECMP,27,0,0.013318111999979
+144,4715,geometric,uniform,Greedy+local,22,5,0.0014254000006985
+144,4715,geometric,uniform,LP + rounding,22,22,0.112241492000976
+144,4715,geometric,uniform,Raw MILP,22,22,0.0912753940010588
+144,4715,geometric,hotspot,Dijkstra,34,0,0.0275871599997117
+144,4715,geometric,hotspot,ECMP,28,0,0.013709462999941
+144,4715,geometric,hotspot,Greedy+local,19,5,0.0015300980003303
+144,4715,geometric,hotspot,LP + rounding,18,18,0.1154474430004484
+144,4715,geometric,hotspot,Raw MILP,18,18,0.0811815059996661
+144,4715,sparse,uniform,Dijkstra,15,0,0.0186585370001921
+144,4715,sparse,uniform,ECMP,14,0,0.0096117949997278
+144,4715,sparse,uniform,Greedy+local,11,3,0.0009098620002987
+144,4715,sparse,uniform,LP + rounding,11,11,0.062457717000143
+144,4715,sparse,uniform,Raw MILP,11,11,0.0137786770001184
+144,4715,sparse,hotspot,Dijkstra,19,0,0.0196427299997594
+144,4715,sparse,hotspot,ECMP,16,0,0.0086825039998075
+144,4715,sparse,hotspot,Greedy+local,11,3,0.001321347999692
+144,4715,sparse,hotspot,LP + rounding,11,11,0.064550510999652
+144,4715,sparse,hotspot,Raw MILP,11,11,0.0132427909993566
+144,4715,layered,uniform,Dijkstra,62,0,0.0604343700006211
+144,4715,layered,uniform,ECMP,10,0,0.0148785549999956
+144,4715,layered,uniform,Greedy+local,6,4,0.0014109630001257
+144,4715,layered,uniform,LP + rounding,6,4,2.102180765000412
+144,4715,layered,uniform,Raw MILP,6,4,2.1709491709998474
+144,4715,layered,hotspot,Dijkstra,64,0,0.0531672600000092
+144,4715,layered,hotspot,ECMP,10,0,0.0145827440001085
+144,4715,layered,hotspot,Greedy+local,6,4,0.0014947270001357
+144,4715,layered,hotspot,LP + rounding,6,4,2.1085751620003066
+144,4715,layered,hotspot,Raw MILP,6,4,2.1792818249996344
+144,4716,grid,uniform,Dijkstra,17,0,0.0164611629998034
+144,4716,grid,uniform,ECMP,24,0,0.0181956360002004
+144,4716,grid,uniform,Greedy+local,10,8,0.0017126149996329
+144,4716,grid,uniform,LP + rounding,9,9,0.8695278189998135
+144,4716,grid,uniform,Raw MILP,10,9,2.0832432519991926
+144,4716,grid,hotspot,Dijkstra,19,0,0.0150255079997805
+144,4716,grid,hotspot,ECMP,23,0,0.0175136460002249
+144,4716,grid,hotspot,Greedy+local,10,7,0.0019416189998082
+144,4716,grid,hotspot,LP + rounding,9,9,0.5158211199996003
+144,4716,grid,hotspot,Raw MILP,10,9,2.093876398998873
+144,4716,geometric,uniform,Dijkstra,31,0,0.0269475980003335
+144,4716,geometric,uniform,ECMP,27,0,0.0151958040005411
+144,4716,geometric,uniform,Greedy+local,26,5,0.0016225230001509
+144,4716,geometric,uniform,LP + rounding,19,19,0.1302924600004189
+144,4716,geometric,uniform,Raw MILP,19,19,0.0861323470007846
+144,4716,geometric,hotspot,Dijkstra,43,0,0.0310969560005105
+144,4716,geometric,hotspot,ECMP,43,0,0.015113442999791
+144,4716,geometric,hotspot,Greedy+local,36,5,0.001423001999683
+144,4716,geometric,hotspot,LP + rounding,35,35,0.1322616179995748
+144,4716,geometric,hotspot,Raw MILP,35,35,0.081224051999925
+144,4716,sparse,uniform,Dijkstra,23,0,0.0165772360005576
+144,4716,sparse,uniform,ECMP,13,0,0.0088021299998217
+144,4716,sparse,uniform,Greedy+local,10,3,0.0008800969999356
+144,4716,sparse,uniform,LP + rounding,10,10,0.058675807000327
+144,4716,sparse,uniform,Raw MILP,10,10,0.0120501950004836
+144,4716,sparse,hotspot,Dijkstra,24,0,0.0191506339997431
+144,4716,sparse,hotspot,ECMP,18,0,0.0093903360002514
+144,4716,sparse,hotspot,Greedy+local,12,3,0.00074604800011
+144,4716,sparse,hotspot,LP + rounding,11,11,0.0602122880000024
+144,4716,sparse,hotspot,Raw MILP,11,11,0.017388896999364
+144,4716,layered,uniform,Dijkstra,59,0,0.0582675330006168
+144,4716,layered,uniform,ECMP,10,0,0.0165241150007204
+144,4716,layered,uniform,Greedy+local,5,3,0.0013669459995071
+144,4716,layered,uniform,LP + rounding,5,3,2.101599575998989
+144,4716,layered,uniform,Raw MILP,5,3,2.169523589000164
+144,4716,layered,hotspot,Dijkstra,64,0,0.0535339839998414
+144,4716,layered,hotspot,ECMP,10,0,0.0148677010001847
+144,4716,layered,hotspot,Greedy+local,6,4,0.0014994229995863
+144,4716,layered,hotspot,LP + rounding,6,4,2.1086329049994674
+144,4716,layered,hotspot,Raw MILP,6,4,2.192052616999717
+144,4717,grid,uniform,Dijkstra,17,0,0.0166413340002691
+144,4717,grid,uniform,ECMP,19,0,0.0188405010003407
+144,4717,grid,uniform,Greedy+local,9,8,0.002044924999609
+144,4717,grid,uniform,LP + rounding,9,8,1.2345878629985236
+144,4717,grid,uniform,Raw MILP,9,8,2.0688238119992093
+144,4717,grid,hotspot,Dijkstra,22,0,0.0180643069998041
+144,4717,grid,hotspot,ECMP,22,0,0.0202516520002973
+144,4717,grid,hotspot,Greedy+local,11,8,0.0017674099999567
+144,4717,grid,hotspot,LP + rounding,10,9,0.8361152900006346
+144,4717,grid,hotspot,Raw MILP,10,9,2.1275312970001323
+144,4717,geometric,uniform,Dijkstra,21,0,0.0393832650006515
+144,4717,geometric,uniform,ECMP,18,0,0.0111575750006522
+144,4717,geometric,uniform,Greedy+local,10,4,0.002071206000437
+144,4717,geometric,uniform,LP + rounding,10,10,0.1084127750009429
+144,4717,geometric,uniform,Raw MILP,10,10,0.1047969230003218
+144,4717,geometric,hotspot,Dijkstra,32,0,0.0381779130002541
+144,4717,geometric,hotspot,ECMP,28,0,0.0105887820000134
+144,4717,geometric,hotspot,Greedy+local,16,3,0.0018318359998374
+144,4717,geometric,hotspot,LP + rounding,16,16,0.10622238400083
+144,4717,geometric,hotspot,Raw MILP,16,16,0.0932849010005156
+144,4717,sparse,uniform,Dijkstra,24,0,0.0226376840000739
+144,4717,sparse,uniform,ECMP,17,0,0.009341836999738
+144,4717,sparse,uniform,Greedy+local,12,3,0.000909798000066
+144,4717,sparse,uniform,LP + rounding,11,11,0.0652513520008142
+144,4717,sparse,uniform,Raw MILP,11,11,0.0152733990007618
+144,4717,sparse,hotspot,Dijkstra,20,0,0.0183815640002649
+144,4717,sparse,hotspot,ECMP,17,0,0.0095754520007176
+144,4717,sparse,hotspot,Greedy+local,11,3,0.0009126499999183
+144,4717,sparse,hotspot,LP + rounding,10,10,0.0612721190000229
+144,4717,sparse,hotspot,Raw MILP,10,10,0.0144977269992523
+144,4717,layered,uniform,Dijkstra,65,0,0.0530259550005212
+144,4717,layered,uniform,ECMP,11,0,0.0149316309998539
+144,4717,layered,uniform,Greedy+local,6,4,0.0016714250004952
+144,4717,layered,uniform,LP + rounding,6,4,2.1143001629998253
+144,4717,layered,uniform,Raw MILP,6,4,2.19209079400116
+144,4717,layered,hotspot,Dijkstra,69,0,0.0536539149998134
+144,4717,layered,hotspot,ECMP,10,0,0.0153039110000463
+144,4717,layered,hotspot,Greedy+local,6,4,0.001464572000259
+144,4717,layered,hotspot,LP + rounding,6,4,2.126059494999936
+144,4717,layered,hotspot,Raw MILP,6,4,2.202596968999387
+144,4718,grid,uniform,Dijkstra,16,0,0.014671152000119
+144,4718,grid,uniform,ECMP,20,0,0.0183537889997751
+144,4718,grid,uniform,Greedy+local,9,7,0.001963128999705
+144,4718,grid,uniform,LP + rounding,9,8,0.6770938549998391
+144,4718,grid,uniform,Raw MILP,9,8,2.0516404469999543
+144,4718,grid,hotspot,Dijkstra,19,0,0.0152131429995279
+144,4718,grid,hotspot,ECMP,28,0,0.0172857340003247
+144,4718,grid,hotspot,Greedy+local,11,7,0.0021585489994322
+144,4718,grid,hotspot,LP + rounding,10,10,0.5791399329991691
+144,4718,grid,hotspot,Raw MILP,10,10,1.2233473910000612
+144,4718,geometric,uniform,Dijkstra,30,0,0.025700137000058
+144,4718,geometric,uniform,ECMP,30,0,0.0142509200004496
+144,4718,geometric,uniform,Greedy+local,26,5,0.0018714850002652
+144,4718,geometric,uniform,LP + rounding,24,24,0.1183387030014273
+144,4718,geometric,uniform,Raw MILP,24,24,0.0628507250003167
+144,4718,geometric,hotspot,Dijkstra,34,0,0.0293626120001135
+144,4718,geometric,hotspot,ECMP,34,0,0.0144553950003682
+144,4718,geometric,hotspot,Greedy+local,34,5,0.0013770679997833
+144,4718,geometric,hotspot,LP + rounding,33,33,0.1211093840001922
+144,4718,geometric,hotspot,Raw MILP,33,33,0.0511536469994098
+144,4718,sparse,uniform,Dijkstra,16,0,0.0195543489999181
+144,4718,sparse,uniform,ECMP,16,0,0.0091346990002421
+144,4718,sparse,uniform,Greedy+local,12,3,0.0016531969995412
+144,4718,sparse,uniform,LP + rounding,11,11,0.0652588299999479
+144,4718,sparse,uniform,Raw MILP,11,11,0.0168309909995514
+144,4718,sparse,hotspot,Dijkstra,21,0,0.0184653730002537
+144,4718,sparse,hotspot,ECMP,21,0,0.0084678090006491
+144,4718,sparse,hotspot,Greedy+local,18,3,0.0008816169993224
+144,4718,sparse,hotspot,LP + rounding,17,17,0.0668334089996278
+144,4718,sparse,hotspot,Raw MILP,17,17,0.0127140219992725
+144,4718,layered,uniform,Dijkstra,59,0,0.0485207459996672
+144,4718,layered,uniform,ECMP,10,0,0.0148247240003911
+144,4718,layered,uniform,Greedy+local,5,4,0.0020080500007679
+144,4718,layered,uniform,LP + rounding,5,4,2.103146914000717
+144,4718,layered,uniform,Raw MILP,5,4,2.1666068250015087
+144,4718,layered,hotspot,Dijkstra,59,0,0.0479700410005534
+144,4718,layered,hotspot,ECMP,8,0,0.0139192440001352
+144,4718,layered,hotspot,Greedy+local,5,3,0.0013745779997407
+144,4718,layered,hotspot,LP + rounding,5,3,2.1423207619991445
+144,4718,layered,hotspot,Raw MILP,5,3,2.198885498999516
+144,4719,grid,uniform,Dijkstra,17,0,0.014297419000286
+144,4719,grid,uniform,ECMP,17,0,0.0164898530001664
+144,4719,grid,uniform,Greedy+local,9,7,0.0024787299998934
+144,4719,grid,uniform,LP + rounding,9,8,0.457895539000674
+144,4719,grid,uniform,Raw MILP,9,8,2.0380558000006204
+144,4719,grid,hotspot,Dijkstra,20,0,0.0136389489998691
+144,4719,grid,hotspot,ECMP,21,0,0.016342426999472
+144,4719,grid,hotspot,Greedy+local,10,7,0.0019531069992808
+144,4719,grid,hotspot,LP + rounding,9,9,0.4060336959992128
+144,4719,grid,hotspot,Raw MILP,9,9,1.0070426729989777
+144,4719,geometric,uniform,Dijkstra,23,0,0.0324005610000313
+144,4719,geometric,uniform,ECMP,20,0,0.0128671590000521
+144,4719,geometric,uniform,Greedy+local,13,4,0.0015513200005443
+144,4719,geometric,uniform,LP + rounding,11,11,0.1223333679999996
+144,4719,geometric,uniform,Raw MILP,11,11,0.1183685989999503
+144,4719,geometric,hotspot,Dijkstra,26,0,0.0364069239994933
+144,4719,geometric,hotspot,ECMP,28,0,0.013501849000022
+144,4719,geometric,hotspot,Greedy+local,20,4,0.0017266129998461
+144,4719,geometric,hotspot,LP + rounding,19,19,0.1142700099999274
+144,4719,geometric,hotspot,Raw MILP,19,19,0.0922060299999429
+144,4719,sparse,uniform,Dijkstra,15,0,0.0180448129995056
+144,4719,sparse,uniform,ECMP,13,0,0.0086640700001225
+144,4719,sparse,uniform,Greedy+local,11,3,0.0008665409995955
+144,4719,sparse,uniform,LP + rounding,10,10,0.0602016319999165
+144,4719,sparse,uniform,Raw MILP,10,10,0.0127924329999586
+144,4719,sparse,hotspot,Dijkstra,20,0,0.0167388790005134
+144,4719,sparse,hotspot,ECMP,20,0,0.0078978320007081
+144,4719,sparse,hotspot,Greedy+local,15,3,0.0010110990006069
+144,4719,sparse,hotspot,LP + rounding,15,15,0.0606557610008167
+144,4719,sparse,hotspot,Raw MILP,15,15,0.0119209470012719
+144,4719,layered,uniform,Dijkstra,63,0,0.0504307289993448
+144,4719,layered,uniform,ECMP,9,0,0.0137021539994748
+144,4719,layered,uniform,Greedy+local,6,4,0.0020539839997582
+144,4719,layered,uniform,LP + rounding,6,4,2.105182865999268
+144,4719,layered,uniform,Raw MILP,6,4,2.1689490689987
+144,4719,layered,hotspot,Dijkstra,64,0,0.0512319940007728
+144,4719,layered,hotspot,ECMP,9,0,0.0139064389995837
+144,4719,layered,hotspot,Greedy+local,6,4,0.0015675279992137
+144,4719,layered,hotspot,LP + rounding,6,4,2.118921992999276
+144,4719,layered,hotspot,Raw MILP,6,4,2.194955038999069
+144,4720,grid,uniform,Dijkstra,19,0,0.0178435269999681
+144,4720,grid,uniform,ECMP,19,0,0.0200390350000816
+144,4720,grid,uniform,Greedy+local,9,8,0.0018260389997521
+144,4720,grid,uniform,LP + rounding,9,9,0.9394963260001532
+144,4720,grid,uniform,Raw MILP,9,9,2.027998763000141
+144,4720,grid,hotspot,Dijkstra,21,0,0.015293837000172
+144,4720,grid,hotspot,ECMP,23,0,0.0170316770008867
+144,4720,grid,hotspot,Greedy+local,10,7,0.0015607129998898
+144,4720,grid,hotspot,LP + rounding,10,9,0.4769549319998987
+144,4720,grid,hotspot,Raw MILP,10,9,2.0730135439998776
+144,4720,geometric,uniform,Dijkstra,32,0,0.03105352700004
+144,4720,geometric,uniform,ECMP,26,0,0.0136904310002137
+144,4720,geometric,uniform,Greedy+local,24,5,0.0014994570001363
+144,4720,geometric,uniform,LP + rounding,22,22,0.1180494440004622
+144,4720,geometric,uniform,Raw MILP,22,22,0.0746337290001974
+144,4720,geometric,hotspot,Dijkstra,31,0,0.0292863459999352
+144,4720,geometric,hotspot,ECMP,25,0,0.0133756729992455
+144,4720,geometric,hotspot,Greedy+local,22,4,0.0011984460006715
+144,4720,geometric,hotspot,LP + rounding,21,21,0.0990345470008833
+144,4720,geometric,hotspot,Raw MILP,21,21,0.0572480620003261
+144,4720,sparse,uniform,Dijkstra,14,0,0.0191965770000024
+144,4720,sparse,uniform,ECMP,16,0,0.0108006020000175
+144,4720,sparse,uniform,Greedy+local,10,3,0.0007627109998793
+144,4720,sparse,uniform,LP + rounding,9,9,0.0599527579997811
+144,4720,sparse,uniform,Raw MILP,9,9,0.0131849700001112
+144,4720,sparse,hotspot,Dijkstra,17,0,0.0172317919996203
+144,4720,sparse,hotspot,ECMP,21,0,0.0114159699996889
+144,4720,sparse,hotspot,Greedy+local,13,3,0.0007640939993507
+144,4720,sparse,hotspot,LP + rounding,11,11,0.059604330998809
+144,4720,sparse,hotspot,Raw MILP,11,11,0.0128984729990406
+144,4720,layered,uniform,Dijkstra,58,0,0.0622207389997129
+144,4720,layered,uniform,ECMP,8,0,0.0136911219997273
+144,4720,layered,uniform,Greedy+local,5,3,0.0013716820003537
+144,4720,layered,uniform,LP + rounding,5,3,2.096366689000206
+144,4720,layered,uniform,Raw MILP,5,3,2.1591406450006616
+144,4720,layered,hotspot,Dijkstra,76,0,0.0605104689993822
+144,4720,layered,hotspot,ECMP,11,0,0.0168109470005219
+144,4720,layered,hotspot,Greedy+local,7,4,0.0016687900006218
+144,4720,layered,hotspot,LP + rounding,7,4,2.1399280530004035
+144,4720,layered,hotspot,Raw MILP,7,4,2.2321734380002454
+144,4721,grid,uniform,Dijkstra,18,0,0.014997749000031
+144,4721,grid,uniform,ECMP,20,0,0.0184309159994882
+144,4721,grid,uniform,Greedy+local,10,8,0.0015504570001212
+144,4721,grid,uniform,LP + rounding,9,8,1.060928927000532
+144,4721,grid,uniform,Raw MILP,9,8,2.057493696000165
+144,4721,grid,hotspot,Dijkstra,20,0,0.0156514749996858
+144,4721,grid,hotspot,ECMP,22,0,0.018167149999499
+144,4721,grid,hotspot,Greedy+local,10,7,0.0019236799998907
+144,4721,grid,hotspot,LP + rounding,9,9,0.550995879999391
+144,4721,grid,hotspot,Raw MILP,10,9,2.0713926489997903
+144,4721,geometric,uniform,Dijkstra,23,0,0.0315818819999549
+144,4721,geometric,uniform,ECMP,19,0,0.0125228240003707
+144,4721,geometric,uniform,Greedy+local,14,4,0.001470813999731
+144,4721,geometric,uniform,LP + rounding,13,13,0.1079854850004267
+144,4721,geometric,uniform,Raw MILP,13,13,0.0841637619996618
+144,4721,geometric,hotspot,Dijkstra,19,0,0.0313957399994251
+144,4721,geometric,hotspot,ECMP,16,0,0.011799790000623
+144,4721,geometric,hotspot,Greedy+local,12,4,0.0016057060001912
+144,4721,geometric,hotspot,LP + rounding,12,12,0.0994149579992154
+144,4721,geometric,hotspot,Raw MILP,12,12,0.0833054720005748
+144,4721,sparse,uniform,Dijkstra,20,0,0.019077675000517
+144,4721,sparse,uniform,ECMP,16,0,0.0095854669998516
+144,4721,sparse,uniform,Greedy+local,10,3,0.0010587079996184
+144,4721,sparse,uniform,LP + rounding,10,10,0.0625843729994812
+144,4721,sparse,uniform,Raw MILP,10,10,0.0146399420000307
+144,4721,sparse,hotspot,Dijkstra,19,0,0.0186049659996569
+144,4721,sparse,hotspot,ECMP,17,0,0.0095375740002054
+144,4721,sparse,hotspot,Greedy+local,14,3,0.0011169989993504
+144,4721,sparse,hotspot,LP + rounding,14,14,0.0633841600001687
+144,4721,sparse,hotspot,Raw MILP,14,14,0.0125300540003081
+144,4721,layered,uniform,Dijkstra,61,0,0.0568722959997103
+144,4721,layered,uniform,ECMP,11,0,0.0159189039995908
+144,4721,layered,uniform,Greedy+local,6,4,0.0014673519999632
+144,4721,layered,uniform,LP + rounding,6,4,2.114452137000626
+144,4721,layered,uniform,Raw MILP,6,4,2.181291292000424
+144,4721,layered,hotspot,Dijkstra,56,0,0.0513503880001735
+144,4721,layered,hotspot,ECMP,11,0,0.0137089519994333
+144,4721,layered,hotspot,Greedy+local,5,3,0.0019673070000862
+144,4721,layered,hotspot,LP + rounding,5,3,2.098804358000052
+144,4721,layered,hotspot,Raw MILP,5,3,2.163539287000276
+144,4722,grid,uniform,Dijkstra,13,0,0.0149987049999253
+144,4722,grid,uniform,ECMP,18,0,0.0171893110000382
+144,4722,grid,uniform,Greedy+local,9,7,0.0014807210000071
+144,4722,grid,uniform,LP + rounding,8,8,0.7849384569999529
+144,4722,grid,uniform,Raw MILP,9,8,2.0512868649993834
+144,4722,grid,hotspot,Dijkstra,20,0,0.0159452259995305
+144,4722,grid,hotspot,ECMP,23,0,0.0179017940008634
+144,4722,grid,hotspot,Greedy+local,10,8,0.0020585089996529
+144,4722,grid,hotspot,LP + rounding,9,9,0.7420919539999886
+144,4722,grid,hotspot,Raw MILP,10,9,2.043843184000252
+144,4722,geometric,uniform,Dijkstra,25,0,0.031267790000129
+144,4722,geometric,uniform,ECMP,24,0,0.0152827949996208
+144,4722,geometric,uniform,Greedy+local,22,5,0.0012583099996845
+144,4722,geometric,uniform,LP + rounding,20,20,0.1596763069992448
+144,4722,geometric,uniform,Raw MILP,20,20,0.0894579779987907
+144,4722,geometric,hotspot,Dijkstra,30,0,0.0257406749997244
+144,4722,geometric,hotspot,ECMP,26,0,0.0173228610001388
+144,4722,geometric,hotspot,Greedy+local,19,4,0.0027232239999648
+144,4722,geometric,hotspot,LP + rounding,18,18,0.1467245700005151
+144,4722,geometric,hotspot,Raw MILP,18,18,0.081285005000609
+144,4722,sparse,uniform,Dijkstra,17,0,0.0214929830008259
+144,4722,sparse,uniform,ECMP,15,0,0.0137468069997339
+144,4722,sparse,uniform,Greedy+local,11,3,0.0016357459999198
+144,4722,sparse,uniform,LP + rounding,9,9,0.0705523649994575
+144,4722,sparse,uniform,Raw MILP,9,9,0.0162299779995009
+144,4722,sparse,hotspot,Dijkstra,18,0,0.0195469150003191
+144,4722,sparse,hotspot,ECMP,18,0,0.0083789099999194
+144,4722,sparse,hotspot,Greedy+local,16,3,0.001037308999912
+144,4722,sparse,hotspot,LP + rounding,15,15,0.0700092819997735
+144,4722,sparse,hotspot,Raw MILP,15,15,0.0141709059998902
+144,4722,layered,uniform,Dijkstra,68,0,0.0518381009997028
+144,4722,layered,uniform,ECMP,9,0,0.0137754569996104
+144,4722,layered,uniform,Greedy+local,6,3,0.0014628629996877
+144,4722,layered,uniform,LP + rounding,6,3,2.103597786999672
+144,4722,layered,uniform,Raw MILP,6,3,2.207992185999501
+144,4722,layered,hotspot,Dijkstra,69,0,0.0564884380000876
+144,4722,layered,hotspot,ECMP,10,0,0.0154795939997711
+144,4722,layered,hotspot,Greedy+local,6,4,0.002129032999619
+144,4722,layered,hotspot,LP + rounding,6,4,2.1176744919994235
+144,4722,layered,hotspot,Raw MILP,6,4,2.193236641998737
+144,4723,grid,uniform,Dijkstra,17,0,0.0151470400005564
+144,4723,grid,uniform,ECMP,20,0,0.018722427999819
+144,4723,grid,uniform,Greedy+local,9,8,0.0018372209997323
+144,4723,grid,uniform,LP + rounding,9,8,0.8040219479989901
+144,4723,grid,uniform,Raw MILP,9,8,2.0394145599993863
+144,4723,grid,hotspot,Dijkstra,17,0,0.0147298259998933
+144,4723,grid,hotspot,ECMP,21,0,0.017372988999341
+144,4723,grid,hotspot,Greedy+local,10,7,0.0026968160000251
+144,4723,grid,hotspot,LP + rounding,9,9,0.5916095560005488
+144,4723,grid,hotspot,Raw MILP,10,9,2.0601530840012856
+144,4723,geometric,uniform,Dijkstra,20,0,0.0311190050006189
+144,4723,geometric,uniform,ECMP,18,0,0.0135142210001504
+144,4723,geometric,uniform,Greedy+local,16,5,0.0014287089998106
+144,4723,geometric,uniform,LP + rounding,15,15,0.1182228859997849
+144,4723,geometric,uniform,Raw MILP,15,15,0.0716694729999289
+144,4723,geometric,hotspot,Dijkstra,33,0,0.0294694190006339
+144,4723,geometric,hotspot,ECMP,28,0,0.0127394529999946
+144,4723,geometric,hotspot,Greedy+local,18,5,0.0014229270000214
+144,4723,geometric,hotspot,LP + rounding,18,18,0.1104287739999563
+144,4723,geometric,hotspot,Raw MILP,18,18,0.0720344990004377
+144,4723,sparse,uniform,Dijkstra,19,0,0.0198025500003495
+144,4723,sparse,uniform,ECMP,14,0,0.0116805309999108
+144,4723,sparse,uniform,Greedy+local,14,3,0.000926900000195
+144,4723,sparse,uniform,LP + rounding,14,14,0.0617673699998704
+144,4723,sparse,uniform,Raw MILP,14,14,0.0112645090002843
+144,4723,sparse,hotspot,Dijkstra,16,0,0.0183576620001986
+144,4723,sparse,hotspot,ECMP,13,0,0.0080900529992504
+144,4723,sparse,hotspot,Greedy+local,9,3,0.0010029420000137
+144,4723,sparse,hotspot,LP + rounding,9,9,0.0597139450001122
+144,4723,sparse,hotspot,Raw MILP,9,9,0.0130619610008579
+144,4723,layered,uniform,Dijkstra,60,0,0.0493321419999119
+144,4723,layered,uniform,ECMP,10,0,0.0144033950000448
+144,4723,layered,uniform,Greedy+local,5,4,0.0014317990007839
+144,4723,layered,uniform,LP + rounding,5,4,2.10418476400082
+144,4723,layered,uniform,Raw MILP,5,4,2.17360951199953
+144,4723,layered,hotspot,Dijkstra,62,0,0.0494837490005011
+144,4723,layered,hotspot,ECMP,9,0,0.015468268999939
+144,4723,layered,hotspot,Greedy+local,5,4,0.0014445550004893
+144,4723,layered,hotspot,LP + rounding,5,4,2.10799867500009
+144,4723,layered,hotspot,Raw MILP,5,4,2.2010861720009416
+144,4724,grid,uniform,Dijkstra,20,0,0.0174938150003072
+144,4724,grid,uniform,ECMP,23,0,0.0172437560004254
+144,4724,grid,uniform,Greedy+local,9,7,0.0030138649999571
+144,4724,grid,uniform,LP + rounding,8,8,1.0962304020004012
+144,4724,grid,uniform,Raw MILP,9,8,2.051034253999205
+144,4724,grid,hotspot,Dijkstra,17,0,0.0144057930001508
+144,4724,grid,hotspot,ECMP,21,0,0.0303608739995979
+144,4724,grid,hotspot,Greedy+local,9,7,0.0034889980006482
+144,4724,grid,hotspot,LP + rounding,8,8,1.1007785720003085
+144,4724,grid,hotspot,Raw MILP,9,8,2.0483550330009166
+144,4724,geometric,uniform,Dijkstra,31,0,0.027796658000625
+144,4724,geometric,uniform,ECMP,22,0,0.0137320719995841
+144,4724,geometric,uniform,Greedy+local,18,5,0.0015837040000405
+144,4724,geometric,uniform,LP + rounding,17,17,0.1095404489997236
+144,4724,geometric,uniform,Raw MILP,17,17,0.0728474609995828
+144,4724,geometric,hotspot,Dijkstra,25,0,0.0245328579994748
+144,4724,geometric,hotspot,ECMP,22,0,0.0134607910003978
+144,4724,geometric,hotspot,Greedy+local,16,4,0.0016579869998167
+144,4724,geometric,hotspot,LP + rounding,14,14,0.1122456659995805
+144,4724,geometric,hotspot,Raw MILP,14,14,0.1244550909996178
+144,4724,sparse,uniform,Dijkstra,20,0,0.0190966029995252
+144,4724,sparse,uniform,ECMP,16,0,0.0108055219998277
+144,4724,sparse,uniform,Greedy+local,11,3,0.0009298340000896
+144,4724,sparse,uniform,LP + rounding,11,11,0.0643755110013444
+144,4724,sparse,uniform,Raw MILP,11,11,0.0146887560013055
+144,4724,sparse,hotspot,Dijkstra,18,0,0.0185986789992966
+144,4724,sparse,hotspot,ECMP,19,0,0.0099828279999201
+144,4724,sparse,hotspot,Greedy+local,13,3,0.0008749120006541
+144,4724,sparse,hotspot,LP + rounding,11,11,0.06379510700026
+144,4724,sparse,hotspot,Raw MILP,11,11,0.0141694539997843
+144,4724,layered,uniform,Dijkstra,58,0,0.048838994000107
+144,4724,layered,uniform,ECMP,9,0,0.0139378879994183
+144,4724,layered,uniform,Greedy+local,5,3,0.0018794019997585
+144,4724,layered,uniform,LP + rounding,5,3,2.1003497949996017
+144,4724,layered,uniform,Raw MILP,5,3,2.1651346260005084
+144,4724,layered,hotspot,Dijkstra,65,0,0.0612891119999403
+144,4724,layered,hotspot,ECMP,10,0,0.0150638780005465
+144,4724,layered,hotspot,Greedy+local,6,4,0.0022352400001182
+144,4724,layered,hotspot,LP + rounding,6,4,2.11567358999946
+144,4724,layered,hotspot,Raw MILP,6,4,2.1860540979996586
+144,4725,grid,uniform,Dijkstra,15,0,0.0149484009998559
+144,4725,grid,uniform,ECMP,24,0,0.0259950939998816
+144,4725,grid,uniform,Greedy+local,9,7,0.0033104789999924
+144,4725,grid,uniform,LP + rounding,9,8,0.8062586400001237
+144,4725,grid,uniform,Raw MILP,9,8,2.0758004440003788
+144,4725,grid,hotspot,Dijkstra,24,0,0.0182949709997046
+144,4725,grid,hotspot,ECMP,19,0,0.0293867959999261
+144,4725,grid,hotspot,Greedy+local,9,8,0.0027734170007533
+144,4725,grid,hotspot,LP + rounding,8,8,0.9480136490010408
+144,4725,grid,hotspot,Raw MILP,9,8,2.053066848001436
+144,4725,geometric,uniform,Dijkstra,29,0,0.0311610489998201
+144,4725,geometric,uniform,ECMP,20,0,0.0140997139997125
+144,4725,geometric,uniform,Greedy+local,16,5,0.0017484549998698
+144,4725,geometric,uniform,LP + rounding,14,14,0.133205146000364
+144,4725,geometric,uniform,Raw MILP,14,14,0.1165751610005827
+144,4725,geometric,hotspot,Dijkstra,27,0,0.0300385419996018
+144,4725,geometric,hotspot,ECMP,25,0,0.0129383200001029
+144,4725,geometric,hotspot,Greedy+local,18,5,0.0013247689994386
+144,4725,geometric,hotspot,LP + rounding,16,16,0.1282888149999053
+144,4725,geometric,hotspot,Raw MILP,16,16,0.1068570600000384
+144,4725,sparse,uniform,Dijkstra,11,0,0.0182014840002011
+144,4725,sparse,uniform,ECMP,15,0,0.0087705659998391
+144,4725,sparse,uniform,Greedy+local,8,3,0.0013050440002189
+144,4725,sparse,uniform,LP + rounding,8,8,0.0612670460004665
+144,4725,sparse,uniform,Raw MILP,8,8,0.0106307740006741
+144,4725,sparse,hotspot,Dijkstra,20,0,0.0193686829998114
+144,4725,sparse,hotspot,ECMP,19,0,0.0097914349998973
+144,4725,sparse,hotspot,Greedy+local,17,3,0.0007301369996639
+144,4725,sparse,hotspot,LP + rounding,17,17,0.0617735159994481
+144,4725,sparse,hotspot,Raw MILP,17,17,0.0116448869994201
+144,4725,layered,uniform,Dijkstra,57,0,0.0554255229999398
+144,4725,layered,uniform,ECMP,11,0,0.0152963170003204
+144,4725,layered,uniform,Greedy+local,5,4,0.0020092439999643
+144,4725,layered,uniform,LP + rounding,5,4,2.105210475999229
+144,4725,layered,uniform,Raw MILP,5,4,2.172660649998761
+144,4725,layered,hotspot,Dijkstra,60,0,0.0502153549996364
+144,4725,layered,hotspot,ECMP,11,0,0.0138844009998138
+144,4725,layered,hotspot,Greedy+local,5,3,0.001417247000063
+144,4725,layered,hotspot,LP + rounding,5,3,2.1500141260003147
+144,4725,layered,hotspot,Raw MILP,5,3,2.2108643949995894
+144,4726,grid,uniform,Dijkstra,15,0,0.0148168099995018
+144,4726,grid,uniform,ECMP,21,0,0.0182243310000558
+144,4726,grid,uniform,Greedy+local,9,7,0.0014186199996402
+144,4726,grid,uniform,LP + rounding,8,8,0.5670269289994394
+144,4726,grid,uniform,Raw MILP,8,8,1.1815228989999014
+144,4726,grid,hotspot,Dijkstra,20,0,0.0149912629995014
+144,4726,grid,hotspot,ECMP,21,0,0.0177384839998921
+144,4726,grid,hotspot,Greedy+local,11,7,0.0016814930004329
+144,4726,grid,hotspot,LP + rounding,10,9,0.4704534470001817
+144,4726,grid,hotspot,Raw MILP,10,9,2.0506962620002014
+144,4726,geometric,uniform,Dijkstra,32,0,0.0300271880005311
+144,4726,geometric,uniform,ECMP,33,0,0.0134134770005402
+144,4726,geometric,uniform,Greedy+local,25,5,0.0010760320001281
+144,4726,geometric,uniform,LP + rounding,25,25,0.1133804449991657
+144,4726,geometric,uniform,Raw MILP,25,25,0.0808083239999177
+144,4726,geometric,hotspot,Dijkstra,29,0,0.0300620649995835
+144,4726,geometric,hotspot,ECMP,31,0,0.0131599870001082
+144,4726,geometric,hotspot,Greedy+local,19,5,0.001989618999687
+144,4726,geometric,hotspot,LP + rounding,19,19,0.1226659949998065
+144,4726,geometric,hotspot,Raw MILP,19,19,0.0902695729992046
+144,4726,sparse,uniform,Dijkstra,20,0,0.0193627420003394
+144,4726,sparse,uniform,ECMP,14,0,0.0112921330000972
+144,4726,sparse,uniform,Greedy+local,10,3,0.0010060439999506
+144,4726,sparse,uniform,LP + rounding,9,9,0.0618195930001093
+144,4726,sparse,uniform,Raw MILP,9,9,0.0169567359998836
+144,4726,sparse,hotspot,Dijkstra,20,0,0.0176396950000707
+144,4726,sparse,hotspot,ECMP,14,0,0.0095142079999277
+144,4726,sparse,hotspot,Greedy+local,12,3,0.000855099000546
+144,4726,sparse,hotspot,LP + rounding,11,11,0.0593457990007664
+144,4726,sparse,hotspot,Raw MILP,11,11,0.0140843320004933
+144,4726,layered,uniform,Dijkstra,63,0,0.0569393209998452
+144,4726,layered,uniform,ECMP,11,0,0.0144152439997924
+144,4726,layered,uniform,Greedy+local,6,4,0.00171107999995
+144,4726,layered,uniform,LP + rounding,6,4,2.110674407999795
+144,4726,layered,uniform,Raw MILP,6,4,2.179816777999804
+144,4726,layered,hotspot,Dijkstra,67,0,0.0593272070000239
+144,4726,layered,hotspot,ECMP,10,0,0.0153571230002853
+144,4726,layered,hotspot,Greedy+local,6,4,0.0015039449999676
+144,4726,layered,hotspot,LP + rounding,6,4,2.1106552690007447
+144,4726,layered,hotspot,Raw MILP,6,4,2.185227240000131
+144,4727,grid,uniform,Dijkstra,22,0,0.0165533350000259
+144,4727,grid,uniform,ECMP,21,0,0.0218303359997662
+144,4727,grid,uniform,Greedy+local,10,8,0.0022965839998505
+144,4727,grid,uniform,LP + rounding,9,9,1.0264544569999998
+144,4727,grid,uniform,Raw MILP,10,9,2.1949478510005065
+144,4727,grid,hotspot,Dijkstra,21,0,0.014546139000231
+144,4727,grid,hotspot,ECMP,17,0,0.0181248690005304
+144,4727,grid,hotspot,Greedy+local,9,7,0.0020680409998021
+144,4727,grid,hotspot,LP + rounding,9,8,0.5351985849993071
+144,4727,grid,hotspot,Raw MILP,8,8,1.9568839289995597
+144,4727,geometric,uniform,Dijkstra,27,0,0.0298540059993683
+144,4727,geometric,uniform,ECMP,16,0,0.0118613059994459
+144,4727,geometric,uniform,Greedy+local,13,4,0.0014124359995548
+144,4727,geometric,uniform,LP + rounding,12,12,0.1059096339995449
+144,4727,geometric,uniform,Raw MILP,12,12,0.1238970959993821
+144,4727,geometric,hotspot,Dijkstra,21,0,0.031136850000621
+144,4727,geometric,hotspot,ECMP,19,0,0.0125311299998429
+144,4727,geometric,hotspot,Greedy+local,14,4,0.0013665160004165
+144,4727,geometric,hotspot,LP + rounding,14,14,0.0980304580007214
+144,4727,geometric,hotspot,Raw MILP,14,14,0.0804302820006341
+144,4727,sparse,uniform,Dijkstra,14,0,0.0188848809993942
+144,4727,sparse,uniform,ECMP,17,0,0.0087522939993505
+144,4727,sparse,uniform,Greedy+local,12,3,0.000987145000181
+144,4727,sparse,uniform,LP + rounding,11,11,0.0637734000001728
+144,4727,sparse,uniform,Raw MILP,11,11,0.0137380649994156
+144,4727,sparse,hotspot,Dijkstra,16,0,0.0189616580000802
+144,4727,sparse,hotspot,ECMP,20,0,0.0085155649994703
+144,4727,sparse,hotspot,Greedy+local,15,3,0.0009878379996735
+144,4727,sparse,hotspot,LP + rounding,15,15,0.0614214380002522
+144,4727,sparse,hotspot,Raw MILP,15,15,0.0120325260004392
+144,4727,layered,uniform,Dijkstra,63,0,0.0514816249997238
+144,4727,layered,uniform,ECMP,9,0,0.0146118759994351
+144,4727,layered,uniform,Greedy+local,6,4,0.0015229299997372
+144,4727,layered,uniform,LP + rounding,6,4,2.107958167998732
+144,4727,layered,uniform,Raw MILP,6,4,2.1748406409997187
+144,4727,layered,hotspot,Dijkstra,61,0,0.0508099569997284
+144,4727,layered,hotspot,ECMP,9,0,0.0149315310000019
+144,4727,layered,hotspot,Greedy+local,6,4,0.0014462580002145
+144,4727,layered,hotspot,LP + rounding,6,4,2.109669565000331
+144,4727,layered,hotspot,Raw MILP,6,4,2.1738361850002548
+144,4728,grid,uniform,Dijkstra,21,0,0.0169924829997398
+144,4728,grid,uniform,ECMP,22,0,0.0210075790000701
+144,4728,grid,uniform,Greedy+local,10,8,0.0020032479997098
+144,4728,grid,uniform,LP + rounding,9,9,0.8743294690002585
+144,4728,grid,uniform,Raw MILP,10,9,2.05317713399927
+144,4728,grid,hotspot,Dijkstra,19,0,0.0147581669998544
+144,4728,grid,hotspot,ECMP,19,0,0.0193720540000867
+144,4728,grid,hotspot,Greedy+local,9,8,0.0027504760000738
+144,4728,grid,hotspot,LP + rounding,9,8,0.599109827000575
+144,4728,grid,hotspot,Raw MILP,9,8,2.040834164000444
+144,4728,geometric,uniform,Dijkstra,28,0,0.0261509960000694
+144,4728,geometric,uniform,ECMP,25,0,0.0136974299994108
+144,4728,geometric,uniform,Greedy+local,21,5,0.0011277009998593
+144,4728,geometric,uniform,LP + rounding,19,19,0.126922134999404
+144,4728,geometric,uniform,Raw MILP,19,19,0.0871145710007113
+144,4728,geometric,hotspot,Dijkstra,37,0,0.0244409159995484
+144,4728,geometric,hotspot,ECMP,27,0,0.0131627209993894
+144,4728,geometric,hotspot,Greedy+local,25,5,0.0012694759998339
+144,4728,geometric,hotspot,LP + rounding,23,23,0.1175142839992986
+144,4728,geometric,hotspot,Raw MILP,23,23,0.0752750909987298
+144,4728,sparse,uniform,Dijkstra,20,0,0.0181892220007284
+144,4728,sparse,uniform,ECMP,12,0,0.0083961820000695
+144,4728,sparse,uniform,Greedy+local,9,3,0.0012950069994985
+144,4728,sparse,uniform,LP + rounding,8,8,0.0666188349996446
+144,4728,sparse,uniform,Raw MILP,8,8,0.0148110419986551
+144,4728,sparse,hotspot,Dijkstra,23,0,0.0186549310001282
+144,4728,sparse,hotspot,ECMP,18,0,0.0108231740005066
+144,4728,sparse,hotspot,Greedy+local,14,3,0.0009612300000299
+144,4728,sparse,hotspot,LP + rounding,13,13,0.0598178319996804
+144,4728,sparse,hotspot,Raw MILP,13,13,0.0107434749997992
+144,4728,layered,uniform,Dijkstra,65,0,0.0536953549999452
+144,4728,layered,uniform,ECMP,10,0,0.0146735719999924
+144,4728,layered,uniform,Greedy+local,6,4,0.0019091919994025
+144,4728,layered,uniform,LP + rounding,6,4,2.1104603139992832
+144,4728,layered,uniform,Raw MILP,6,4,2.167972662999091
+144,4728,layered,hotspot,Dijkstra,54,0,0.0546794049996606
+144,4728,layered,hotspot,ECMP,13,0,0.013605775000542
+144,4728,layered,hotspot,Greedy+local,5,3,0.0014609380004912
+144,4728,layered,hotspot,LP + rounding,5,3,2.0873569369996403
+144,4728,layered,hotspot,Raw MILP,5,3,2.137528989999737
+144,4729,grid,uniform,Dijkstra,13,0,0.0147142189998703
+144,4729,grid,uniform,ECMP,17,0,0.0219670719998248
+144,4729,grid,uniform,Greedy+local,9,7,0.0013178180006434
+144,4729,grid,uniform,LP + rounding,8,8,0.8243778550013303
+144,4729,grid,uniform,Raw MILP,9,8,2.0376060410007995
+144,4729,grid,hotspot,Dijkstra,23,0,0.0145058079997397
+144,4729,grid,hotspot,ECMP,22,0,0.0162218680006844
+144,4729,grid,hotspot,Greedy+local,10,7,0.0016228940003202
+144,4729,grid,hotspot,LP + rounding,9,9,0.4600620490000437
+144,4729,grid,hotspot,Raw MILP,9,9,1.298663103999388
+144,4729,geometric,uniform,Dijkstra,25,0,0.0295813509992513
+144,4729,geometric,uniform,ECMP,25,0,0.0116898489995946
+144,4729,geometric,uniform,Greedy+local,22,4,0.0012084159998266
+144,4729,geometric,uniform,LP + rounding,22,22,0.1001882489999843
+144,4729,geometric,uniform,Raw MILP,22,22,0.0884052649998921
+144,4729,geometric,hotspot,Dijkstra,28,0,0.0333549200004199
+144,4729,geometric,hotspot,ECMP,26,0,0.0123297810005169
+144,4729,geometric,hotspot,Greedy+local,18,4,0.0016144829996846
+144,4729,geometric,hotspot,LP + rounding,16,16,0.110402167999382
+144,4729,geometric,hotspot,Raw MILP,16,16,0.0927183599997079
+144,4729,sparse,uniform,Dijkstra,22,0,0.0190057760000854
+144,4729,sparse,uniform,ECMP,17,0,0.0093735670006935
+144,4729,sparse,uniform,Greedy+local,11,3,0.0007467860004908
+144,4729,sparse,uniform,LP + rounding,11,11,0.0587830700005724
+144,4729,sparse,uniform,Raw MILP,11,11,0.0102041930003906
+144,4729,sparse,hotspot,Dijkstra,27,0,0.0176822549992721
+144,4729,sparse,hotspot,ECMP,23,0,0.0093746969996573
+144,4729,sparse,hotspot,Greedy+local,13,3,0.0007834399993953
+144,4729,sparse,hotspot,LP + rounding,13,13,0.0594921839992821
+144,4729,sparse,hotspot,Raw MILP,13,13,0.0142616269995414
+144,4729,layered,uniform,Dijkstra,57,0,0.049972112999967
+144,4729,layered,uniform,ECMP,9,0,0.014667301999907
+144,4729,layered,uniform,Greedy+local,5,3,0.0013821689999531
+144,4729,layered,uniform,LP + rounding,5,3,2.1024296320001667
+144,4729,layered,uniform,Raw MILP,5,3,2.1952156370007287
+144,4729,layered,hotspot,Dijkstra,66,0,0.0620817999997598
+144,4729,layered,hotspot,ECMP,10,0,0.0147739039994121
+144,4729,layered,hotspot,Greedy+local,6,4,0.0014589069996873
+144,4729,layered,hotspot,LP + rounding,6,4,2.112562431999322
+144,4729,layered,hotspot,Raw MILP,6,4,2.180307173000074

@@ -1,0 +1,9 @@
+cohort,setting,cases,available,optimal_routes,own_exact,own_numerical_only,mean_peak,median_elapsed_s,mean_elapsed_s,cutoffs,agrees_with_published_certificate_source
+confirmation,Complete,64,64,64,64,0,9.375,0.0225999665,0.058866359234375,0,64
+confirmation,Displacement disabled,64,64,64,64,0,9.375,0.023401086,0.063910032328125,0,64
+confirmation,Matching disabled,64,64,64,59,0,9.375,0.2031549315,0.3967863993125,5,12
+confirmation,Price bound disabled,64,64,64,53,10,9.375,0.02258331,0.153955380515625,0,53
+primary,Complete,64,64,64,64,0,9.375,0.022158469,0.070103471921875,0,64
+primary,Displacement disabled,64,64,62,62,0,9.40625,0.0245631645,0.1164286129375,1,62
+primary,Matching disabled,64,64,64,59,0,9.375,0.20250168600000001,0.401229180890625,5,15
+primary,Price bound disabled,64,64,64,51,12,9.375,0.0240677755,0.1765570228125,0,51

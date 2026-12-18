@@ -1,0 +1,5 @@
+setting,cases,optimal,exact,cutoff,mean_seconds
+Published settings,64,64,64,0,0.06235367953125
+Overload penalty 100,64,64,64,0,0.062799589359375
+Four construction passes,64,64,64,0,0.06252974246875
+Half displacement slices,64,64,64,0,0.049119631859375

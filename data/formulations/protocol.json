@@ -1,0 +1,737 @@
+{
+  "cpu": 2,
+  "networkx": "3.4.2",
+  "numpy": "2.2.6",
+  "os": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+  "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "schedule": [
+    [
+      [
+        "common sink",
+        256,
+        1,
+        475633
+      ],
+      "Destination",
+      2
+    ],
+    [
+      [
+        "uniform sparse",
+        256,
+        1,
+        475633
+      ],
+      "Ordered block",
+      2
+    ],
+    [
+      [
+        "shared branches",
+        1024,
+        4,
+        0
+      ],
+      "Reversible block",
+      30
+    ],
+    [
+      [
+        "shared branches",
+        1024,
+        4,
+        0
+      ],
+      "Reversible block",
+      10
+    ],
+    [
+      [
+        "uniform sparse",
+        256,
+        1,
+        475634
+      ],
+      "Ordered block",
+      2
+    ],
+    [
+      [
+        "shared branches",
+        1024,
+        4,
+        0
+      ],
+      "Destination",
+      2
+    ],
+    [
+      [
+        "common sink",
+        256,
+        1,
+        475633
+      ],
+      "Per-demand",
+      2
+    ],
+    [
+      [
+        "shared branches",
+        256,
+        4,
+        0
+      ],
+      "Destination",
+      2
+    ],
+    [
+      [
+        "shared branches",
+        256,
+        1,
+        0
+      ],
+      "Ordered block",
+      2
+    ],
+    [
+      [
+        "common sink",
+        256,
+        1,
+        475634
+      ],
+      "Ordered block",
+      2
+    ],
+    [
+      [
+        "uniform grid",
+        64,
+        4,
+        475633
+      ],
+      "Reversible block",
+      2
+    ],
+    [
+      [
+        "shared branches",
+        1024,
+        1,
+        0
+      ],
+      "Ordered block",
+      2
+    ],
+    [
+      [
+        "common sink",
+        256,
+        1,
+        475634
+      ],
+      "Reversible block",
+      2
+    ],
+    [
+      [
+        "uniform grid",
+        144,
+        1,
+        475633
+      ],
+      "Per-demand",
+      30
+    ],
+    [
+      [
+        "shared branches",
+        1024,
+        1,
+        0
+      ],
+      "Destination",
+      2
+    ],
+    [
+      [
+        "uniform sparse",
+        256,
+        1,
+        475634
+      ],
+      "Destination",
+      2
+    ],
+    [
+      [
+        "uniform grid",
+        144,
+        1,
+        475633
+      ],
+      "Ordered block",
+      10
+    ],
+    [
+      [
+        "uniform grid",
+        64,
+        1,
+        475634
+      ],
+      "Per-demand",
+      2
+    ],
+    [
+      [
+        "uniform grid",
+        144,
+        1,
+        475634
+      ],
+      "Per-demand",
+      2
+    ],
+    [
+      [
+        "uniform grid",
+        144,
+        1,
+        475633
+      ],
+      "Ordered block",
+      30
+    ],
+    [
+      [
+        "shared branches",
+        256,
+        1,
+        0
+      ],
+      "Reversible block",
+      2
+    ],
+    [
+      [
+        "shared branches",
+        256,
+        4,
+        0
+      ],
+      "Reversible block",
+      2
+    ],
+    [
+      [
+        "shared branches",
+        1024,
+        4,
+        0
+      ],
+      "Destination",
+      30
+    ],
+    [
+      [
+        "uniform grid",
+        144,
+        1,
+        475633
+      ],
+      "Reversible block",
+      10
+    ],
+    [
+      [
+        "uniform grid",
+        64,
+        1,
+        475633
+      ],
+      "Destination",
+      2
+    ],
+    [
+      [
+        "shared branches",
+        1024,
+        4,
+        0
+      ],
+      "Ordered block",
+      30
+    ],
+    [
+      [
+        "uniform grid",
+        64,
+        1,
+        475634
+      ],
+      "Ordered block",
+      2
+    ],
+    [
+      [
+        "uniform grid",
+        64,
+        1,
+        475633
+      ],
+      "Ordered block",
+      2
+    ],
+    [
+      [
+        "uniform grid",
+        64,
+        4,
+        475633
+      ],
+      "Per-demand",
+      2
+    ],
+    [
+      [
+        "shared branches",
+        256,
+        1,
+        0
+      ],
+      "Per-demand",
+      2
+    ],
+    [
+      [
+        "shared branches",
+        1024,
+        4,
+        0
+      ],
+      "Per-demand",
+      2
+    ],
+    [
+      [
+        "shared branches",
+        1024,
+        1,
+        0
+      ],
+      "Reversible block",
+      2
+    ],
+    [
+      [
+        "common sink",
+        256,
+        1,
+        475634
+      ],
+      "Per-demand",
+      2
+    ],
+    [
+      [
+        "uniform grid",
+        144,
+        1,
+        475633
+      ],
+      "Reversible block",
+      2
+    ],
+    [
+      [
+        "shared branches",
+        1024,
+        4,
+        0
+      ],
+      "Reversible block",
+      2
+    ],
+    [
+      [
+        "shared branches",
+        256,
+        4,
+        0
+      ],
+      "Per-demand",
+      2
+    ],
+    [
+      [
+        "common sink",
+        256,
+        1,
+        475633
+      ],
+      "Ordered block",
+      2
+    ],
+    [
+      [
+        "uniform grid",
+        64,
+        4,
+        475634
+      ],
+      "Ordered block",
+      2
+    ],
+    [
+      [
+        "uniform grid",
+        144,
+        1,
+        475633
+      ],
+      "Per-demand",
+      2
+    ],
+    [
+      [
+        "uniform sparse",
+        256,
+        1,
+        475633
+      ],
+      "Reversible block",
+      2
+    ],
+    [
+      [
+        "uniform grid",
+        144,
+        1,
+        475634
+      ],
+      "Reversible block",
+      2
+    ],
+    [
+      [
+        "uniform sparse",
+        256,
+        1,
+        475634
+      ],
+      "Per-demand",
+      2
+    ],
+    [
+      [
+        "uniform grid",
+        144,
+        1,
+        475634
+      ],
+      "Ordered block",
+      2
+    ],
+    [
+      [
+        "uniform grid",
+        64,
+        1,
+        475634
+      ],
+      "Destination",
+      2
+    ],
+    [
+      [
+        "common sink",
+        256,
+        1,
+        475634
+      ],
+      "Destination",
+      2
+    ],
+    [
+      [
+        "uniform sparse",
+        256,
+        1,
+        475633
+      ],
+      "Destination",
+      2
+    ],
+    [
+      [
+        "uniform sparse",
+        256,
+        1,
+        475633
+      ],
+      "Per-demand",
+      2
+    ],
+    [
+      [
+        "uniform sparse",
+        256,
+        1,
+        475634
+      ],
+      "Reversible block",
+      2
+    ],
+    [
+      [
+        "uniform grid",
+        144,
+        1,
+        475633
+      ],
+      "Destination",
+      10
+    ],
+    [
+      [
+        "shared branches",
+        1024,
+        4,
+        0
+      ],
+      "Per-demand",
+      30
+    ],
+    [
+      [
+        "uniform grid",
+        64,
+        4,
+        475633
+      ],
+      "Ordered block",
+      2
+    ],
+    [
+      [
+        "uniform grid",
+        144,
+        1,
+        475633
+      ],
+      "Destination",
+      2
+    ],
+    [
+      [
+        "uniform grid",
+        64,
+        1,
+        475633
+      ],
+      "Per-demand",
+      2
+    ],
+    [
+      [
+        "shared branches",
+        1024,
+        4,
+        0
+      ],
+      "Per-demand",
+      10
+    ],
+    [
+      [
+        "uniform grid",
+        144,
+        1,
+        475633
+      ],
+      "Reversible block",
+      30
+    ],
+    [
+      [
+        "shared branches",
+        1024,
+        4,
+        0
+      ],
+      "Ordered block",
+      10
+    ],
+    [
+      [
+        "uniform grid",
+        144,
+        1,
+        475633
+      ],
+      "Destination",
+      30
+    ],
+    [
+      [
+        "uniform grid",
+        64,
+        4,
+        475634
+      ],
+      "Reversible block",
+      2
+    ],
+    [
+      [
+        "uniform grid",
+        64,
+        4,
+        475633
+      ],
+      "Destination",
+      2
+    ],
+    [
+      [
+        "uniform grid",
+        64,
+        1,
+        475633
+      ],
+      "Reversible block",
+      2
+    ],
+    [
+      [
+        "shared branches",
+        256,
+        1,
+        0
+      ],
+      "Destination",
+      2
+    ],
+    [
+      [
+        "shared branches",
+        1024,
+        4,
+        0
+      ],
+      "Destination",
+      10
+    ],
+    [
+      [
+        "uniform grid",
+        64,
+        1,
+        475634
+      ],
+      "Reversible block",
+      2
+    ],
+    [
+      [
+        "shared branches",
+        256,
+        4,
+        0
+      ],
+      "Ordered block",
+      2
+    ],
+    [
+      [
+        "uniform grid",
+        144,
+        1,
+        475633
+      ],
+      "Per-demand",
+      10
+    ],
+    [
+      [
+        "uniform grid",
+        64,
+        4,
+        475634
+      ],
+      "Destination",
+      2
+    ],
+    [
+      [
+        "uniform grid",
+        144,
+        1,
+        475633
+      ],
+      "Ordered block",
+      2
+    ],
+    [
+      [
+        "uniform grid",
+        64,
+        4,
+        475634
+      ],
+      "Per-demand",
+      2
+    ],
+    [
+      [
+        "shared branches",
+        1024,
+        1,
+        0
+      ],
+      "Per-demand",
+      2
+    ],
+    [
+      [
+        "shared branches",
+        1024,
+        4,
+        0
+      ],
+      "Ordered block",
+      2
+    ],
+    [
+      [
+        "uniform grid",
+        144,
+        1,
+        475634
+      ],
+      "Destination",
+      2
+    ],
+    [
+      [
+        "common sink",
+        256,
+        1,
+        475633
+      ],
+      "Reversible block",
+      2
+    ]
+  ],
+  "scipy": "1.15.3",
+  "sources": {
+    "diagnostics/formulations.py": "81cda984e9c62c08a0c3831c67f7f983334f491334561ae675dce82d182a57b7",
+    "verify_structure.py": "d4de4b6e1185b7f2db3efe8b8085e3216bbcb3974191c7273c101592dcb82eb5",
+    "vertex_forwarding/core.py": "d15b85dba15de1c0b9f9fd5b826aeb254ec3772562bf083367a5753a1639a102",
+    "vertex_forwarding/formulations.py": "fe3faebc0e802a4a745ca857164a59ca258a5f2116ec1483c0814ea9fb9dac25",
+    "vertex_forwarding/runtime.py": "9fd2451f585f57c5057402082259394552c872009ceec4d73d2ac53df4c9b981"
+  }
+}
